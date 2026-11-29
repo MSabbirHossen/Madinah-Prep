@@ -1,25 +1,392 @@
+import { Search } from "lucide-react";
+import { useMemo, useState } from "react";
 import { useTranslation } from "react-i18next";
+import { useSearchParams } from "react-router";
+import { ChecklistDisclaimers } from "../components/checklist/ChecklistDisclaimers";
+import { ChecklistItemRow } from "../components/checklist/ChecklistItemRow";
+import { CustomItemForm } from "../components/forms/CustomItemForm";
+import { catalogCategories, catalogItems } from "../data/catalog";
+import { useAppPreferences } from "../hooks/useAppPreferences";
+import { useUserData } from "../hooks/useUserData";
+import type { PurchaseLocation, Requirement } from "../types";
+import {
+  calculateCategoryProgress,
+  calculateProgress,
+  getEffectiveCatalogRequirement,
+} from "../utils/progress";
+
+type StatusFilter = "all" | "remaining" | "completed";
 
 export function ChecklistPage() {
   const { t } = useTranslation();
+  const { language } = useAppPreferences();
+  const {
+    userData,
+    toggleCatalogItem,
+    setCatalogItemRequirementOverride,
+    addCustomItem,
+    updateCustomItem,
+    toggleCustomItem,
+    deleteCustomItem,
+  } = useUserData();
+
+  const [searchParams, setSearchParams] = useSearchParams();
+  const initialCategory = searchParams.get("category") ?? "all";
+  const [selectedCategory, setSelectedCategory] = useState<string>(
+    catalogCategories.some((c) => c.id === initialCategory) ? initialCategory : "all",
+  );
+  const [searchQuery, setSearchQuery] = useState("");
+  const [requirementFilter, setRequirementFilter] = useState<Requirement | "all">("all");
+  const [statusFilter, setStatusFilter] = useState<StatusFilter>("all");
+  const [locationFilter, setLocationFilter] = useState<PurchaseLocation | "all">("all");
+
+  const stateById = useMemo(
+    () => new Map(userData.checklistState.map((entry) => [entry.itemId, entry])),
+    [userData.checklistState],
+  );
+
+  const overallStats = useMemo(
+    () => calculateProgress(catalogItems, userData.checklistState, userData.customItems),
+    [userData.checklistState, userData.customItems],
+  );
+
+  const categoryStats = useMemo(
+    () =>
+      new Map(
+        calculateCategoryProgress(
+          catalogCategories,
+          catalogItems,
+          userData.checklistState,
+          userData.customItems,
+        ).map((stats) => [stats.categoryId, stats]),
+      ),
+    [userData.checklistState, userData.customItems],
+  );
+
+  const handleCategoryChange = (categoryId: string) => {
+    setSelectedCategory(categoryId);
+    if (categoryId === "all") {
+      setSearchParams({});
+    } else {
+      setSearchParams({ category: categoryId });
+    }
+  };
+
+  const normalizedQuery = searchQuery.trim().toLowerCase();
+
+  const groupedSections = useMemo(() => {
+    return catalogCategories
+      .filter((category) => selectedCategory === "all" || category.id === selectedCategory)
+      .map((category) => {
+        const customMatches = userData.customItems.filter((item) => {
+          if (item.categoryId !== category.id) {
+            return false;
+          }
+          if (requirementFilter !== "all" && item.requirement !== requirementFilter) {
+            return false;
+          }
+          if (statusFilter === "completed" && !item.completed) {
+            return false;
+          }
+          if (statusFilter === "remaining" && item.completed) {
+            return false;
+          }
+          if (locationFilter !== "all") {
+            return false;
+          }
+          if (normalizedQuery && !item.name.toLowerCase().includes(normalizedQuery)) {
+            return false;
+          }
+          return true;
+        });
+
+        const catalogMatches = catalogItems.filter((item) => {
+          if (!item.active || item.categoryId !== category.id) {
+            return false;
+          }
+          const entry = stateById.get(item.id);
+          const completed = entry?.completed ?? false;
+          const effectiveReq = getEffectiveCatalogRequirement(item, stateById);
+
+          if (requirementFilter !== "all" && effectiveReq !== requirementFilter) {
+            return false;
+          }
+          if (statusFilter === "completed" && !completed) {
+            return false;
+          }
+          if (statusFilter === "remaining" && completed) {
+            return false;
+          }
+          if (locationFilter !== "all" && item.purchaseLocation !== locationFilter) {
+            return false;
+          }
+          if (normalizedQuery) {
+            const haystack = [
+              item.name.en,
+              item.name.bn,
+              item.name.ar,
+              item.note?.en ?? "",
+              item.note?.bn ?? "",
+              item.note?.ar ?? "",
+            ]
+              .join(" ")
+              .toLowerCase();
+            if (!haystack.includes(normalizedQuery)) {
+              return false;
+            }
+          }
+          return true;
+        });
+
+        return {
+          category,
+          customMatches,
+          catalogMatches,
+        };
+      })
+      .filter((section) => section.customMatches.length > 0 || section.catalogMatches.length > 0);
+  }, [
+    locationFilter,
+    normalizedQuery,
+    requirementFilter,
+    selectedCategory,
+    stateById,
+    statusFilter,
+    userData.customItems,
+  ]);
+
+  const showMedicalDisclaimer = selectedCategory === "all" || selectedCategory === "medicine";
+  const showBaggageDisclaimer =
+    selectedCategory === "all" || selectedCategory === "food" || selectedCategory === "household";
 
   return (
     <section className="space-y-6">
       <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-xs dark:border-slate-800 dark:bg-slate-900">
-        <h1 className="text-2xl font-semibold tracking-tight text-slate-900 dark:text-slate-100">
-          {t("checklist.title")}
-        </h1>
-        <p className="mt-2 text-sm text-slate-600 dark:text-slate-300">{t("checklist.subtitle")}</p>
+        <div className="flex flex-wrap items-baseline justify-between gap-3">
+          <div>
+            <h1 className="text-2xl font-semibold tracking-tight text-slate-900 dark:text-slate-100">
+              {t("checklist.title")}
+            </h1>
+            <p className="mt-1 text-sm text-slate-600 dark:text-slate-300">
+              {t("checklist.subtitle")}
+            </p>
+          </div>
+          <div className="text-end">
+            <p className="text-xl font-semibold text-emerald-700 dark:text-emerald-400">
+              {overallStats.percentage === null
+                ? t("dashboard.notApplicable")
+                : `${overallStats.percentage}%`}
+            </p>
+            <p className="text-xs text-slate-600 dark:text-slate-400">
+              {t("dashboard.completedCount", {
+                completed: overallStats.completed,
+                total: overallStats.total,
+              })}
+            </p>
+          </div>
+        </div>
+
+        <div className="no-print mt-5 space-y-4 border-t border-slate-200 pt-4 dark:border-slate-800">
+          <div
+            className="flex flex-wrap gap-2"
+            role="group"
+            aria-label={t("checklist.categoryFilterLabel")}
+          >
+            <button
+              type="button"
+              onClick={() => handleCategoryChange("all")}
+              className={[
+                "rounded-full px-3 py-1.5 text-xs font-medium transition-colors",
+                "focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600",
+                selectedCategory === "all"
+                  ? "bg-blue-600 text-white"
+                  : "bg-slate-100 text-slate-700 hover:bg-slate-200 dark:bg-slate-800 dark:text-slate-200 dark:hover:bg-slate-700",
+              ].join(" ")}
+            >
+              {t("checklist.allCategories")}
+            </button>
+            {catalogCategories.map((category) => {
+              const stats = categoryStats.get(category.id);
+              const badge =
+                stats?.percentage === null || stats === undefined
+                  ? t("dashboard.notApplicable")
+                  : `${stats.percentage}%`;
+
+              return (
+                <button
+                  key={category.id}
+                  type="button"
+                  onClick={() => handleCategoryChange(category.id)}
+                  className={[
+                    "rounded-full px-3 py-1.5 text-xs font-medium transition-colors",
+                    "focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600",
+                    selectedCategory === category.id
+                      ? "bg-blue-600 text-white"
+                      : "bg-slate-100 text-slate-700 hover:bg-slate-200 dark:bg-slate-800 dark:text-slate-200 dark:hover:bg-slate-700",
+                  ].join(" ")}
+                >
+                  {category.name[language]} ({badge})
+                </button>
+              );
+            })}
+          </div>
+
+          <div className="grid gap-3 sm:grid-cols-12">
+            <div className="relative sm:col-span-5">
+              <label htmlFor="checklist-search" className="sr-only">
+                {t("checklist.searchLabel")}
+              </label>
+              <Search
+                className="pointer-events-none absolute start-3 top-2.5 h-4 w-4 text-slate-400"
+                aria-hidden="true"
+              />
+              <input
+                id="checklist-search"
+                type="search"
+                value={searchQuery}
+                onChange={(event) => setSearchQuery(event.target.value)}
+                placeholder={t("checklist.searchPlaceholder")}
+                className="w-full rounded-lg border border-slate-300 bg-white py-2 ps-9 pe-3 text-sm text-slate-900 placeholder:text-slate-400 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-100"
+              />
+            </div>
+
+            <div className="sm:col-span-2">
+              <label htmlFor="filter-requirement" className="sr-only">
+                {t("checklist.requirementFilterLabel")}
+              </label>
+              <select
+                id="filter-requirement"
+                aria-label={t("checklist.requirementFilterLabel")}
+                value={requirementFilter}
+                onChange={(event) =>
+                  setRequirementFilter(event.target.value as Requirement | "all")
+                }
+                className="w-full rounded-lg border border-slate-300 bg-white px-2.5 py-2 text-sm text-slate-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-100"
+              >
+                <option value="all">
+                  {t("checklist.requirementFilterLabel")}: {t("checklist.allOption")}
+                </option>
+                <option value="required">{t("checklist.requirements.required")}</option>
+                <option value="conditional">{t("checklist.requirements.conditional")}</option>
+                <option value="optional">{t("checklist.requirements.optional")}</option>
+              </select>
+            </div>
+
+            <div className="sm:col-span-2">
+              <label htmlFor="filter-status" className="sr-only">
+                {t("checklist.statusFilterLabel")}
+              </label>
+              <select
+                id="filter-status"
+                aria-label={t("checklist.statusFilterLabel")}
+                value={statusFilter}
+                onChange={(event) => setStatusFilter(event.target.value as StatusFilter)}
+                className="w-full rounded-lg border border-slate-300 bg-white px-2.5 py-2 text-sm text-slate-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-100"
+              >
+                <option value="all">
+                  {t("checklist.statusFilterLabel")}: {t("checklist.allOption")}
+                </option>
+                <option value="remaining">{t("checklist.statusRemaining")}</option>
+                <option value="completed">{t("checklist.statusCompleted")}</option>
+              </select>
+            </div>
+
+            <div className="sm:col-span-3">
+              <label htmlFor="filter-location" className="sr-only">
+                {t("checklist.locationFilterLabel")}
+              </label>
+              <select
+                id="filter-location"
+                aria-label={t("checklist.locationFilterLabel")}
+                value={locationFilter}
+                onChange={(event) =>
+                  setLocationFilter(event.target.value as PurchaseLocation | "all")
+                }
+                className="w-full rounded-lg border border-slate-300 bg-white px-2.5 py-2 text-sm text-slate-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-100"
+              >
+                <option value="all">
+                  {t("checklist.locationFilterLabel")}: {t("checklist.allOption")}
+                </option>
+                <option value="before-travel">{t("checklist.locations.before-travel")}</option>
+                <option value="saudi-arabia">{t("checklist.locations.saudi-arabia")}</option>
+                <option value="undetermined">{t("checklist.locations.undetermined")}</option>
+              </select>
+            </div>
+          </div>
+        </div>
       </div>
 
-      <div className="rounded-2xl border border-dashed border-slate-300 bg-white/70 p-6 text-start dark:border-slate-700 dark:bg-slate-900/50">
-        <h2 className="text-base font-medium text-slate-900 dark:text-slate-100">
-          {t("checklist.emptyTitle")}
-        </h2>
-        <p className="mt-1 text-sm text-slate-600 dark:text-slate-400">
-          {t("checklist.emptyDescription")}
-        </p>
-      </div>
+      <CustomItemForm defaultCategoryId={selectedCategory} onAdd={addCustomItem} />
+
+      <ChecklistDisclaimers
+        showMedical={showMedicalDisclaimer}
+        showBaggage={showBaggageDisclaimer}
+      />
+
+      {groupedSections.length === 0 ? (
+        <div className="rounded-2xl border border-dashed border-slate-300 bg-white/70 p-6 text-start dark:border-slate-700 dark:bg-slate-900/50">
+          <h2 className="text-base font-medium text-slate-900 dark:text-slate-100">
+            {t("checklist.emptyTitle")}
+          </h2>
+          <p className="mt-1 text-sm text-slate-600 dark:text-slate-400">
+            {t("checklist.emptyDescription")}
+          </p>
+        </div>
+      ) : (
+        <div className="space-y-6">
+          {groupedSections.map(({ category, customMatches, catalogMatches }) => {
+            const stats = categoryStats.get(category.id);
+            const badge =
+              stats?.percentage === null || stats === undefined
+                ? t("dashboard.notApplicable")
+                : `${stats.percentage}%`;
+
+            return (
+              <section key={category.id} className="space-y-3">
+                <div className="flex flex-wrap items-baseline justify-between gap-2">
+                  <h2 className="text-lg font-semibold text-slate-900 dark:text-slate-100">
+                    {category.name[language]}
+                  </h2>
+                  <p className="text-xs font-medium text-slate-600 dark:text-slate-400">
+                    {t("dashboard.completedCount", {
+                      completed: stats?.completed ?? 0,
+                      total: stats?.total ?? 0,
+                    })}{" "}
+                    · {badge}
+                  </p>
+                </div>
+
+                <ul className="space-y-2.5">
+                  {customMatches.map((item) => (
+                    <ChecklistItemRow
+                      key={item.id}
+                      kind="custom"
+                      item={item}
+                      onToggle={toggleCustomItem}
+                      onUpdate={updateCustomItem}
+                      onDelete={deleteCustomItem}
+                    />
+                  ))}
+                  {catalogMatches.map((item) => {
+                    const state = stateById.get(item.id);
+                    return (
+                      <ChecklistItemRow
+                        key={item.id}
+                        kind="catalog"
+                        item={item}
+                        completed={state?.completed ?? false}
+                        requirementOverride={state?.requirementOverride}
+                        onToggle={toggleCatalogItem}
+                        onSetRequirementOverride={setCatalogItemRequirementOverride}
+                      />
+                    );
+                  })}
+                </ul>
+              </section>
+            );
+          })}
+        </div>
+      )}
     </section>
   );
 }

@@ -1,0 +1,88 @@
+import { render, screen, within } from "@testing-library/react";
+import userEvent from "@testing-library/user-event";
+import { MemoryRouter } from "react-router";
+import { describe, expect, it } from "vitest";
+import "../i18n";
+import { AppPreferencesProvider } from "../app/providers/AppPreferencesProvider";
+import { AppRoutes } from "../app/router";
+
+function renderChecklist() {
+  return render(
+    <AppPreferencesProvider>
+      <MemoryRouter initialEntries={["/checklist"]}>
+        <AppRoutes />
+      </MemoryRouter>
+    </AppPreferencesProvider>,
+  );
+}
+
+describe("ChecklistPage Core Tracker", () => {
+  it("starts at 0% with no pre-checked items and persists completion across remount", async () => {
+    const user = userEvent.setup();
+    const { unmount } = renderChecklist();
+
+    expect(screen.getByText("0%")).toBeInTheDocument();
+
+    const photoCheckbox = screen.getByRole("checkbox", {
+      name: /Mark Passport-size photos complete/i,
+    });
+    expect(photoCheckbox).toHaveAttribute("aria-checked", "false");
+
+    await user.click(photoCheckbox);
+    expect(
+      screen.getByRole("checkbox", { name: /Mark Passport-size photos incomplete/i }),
+    ).toHaveAttribute("aria-checked", "true");
+
+    unmount();
+    renderChecklist();
+
+    expect(
+      screen.getByRole("checkbox", { name: /Mark Passport-size photos incomplete/i }),
+    ).toHaveAttribute("aria-checked", "true");
+  });
+
+  it("allows adding, editing, and deleting a custom item", async () => {
+    const user = userEvent.setup();
+    renderChecklist();
+
+    await user.type(screen.getByLabelText("Item name"), "Extra Ihram belt");
+    await user.click(screen.getByRole("button", { name: "Add item" }));
+
+    expect(screen.getByText("Extra Ihram belt")).toBeInTheDocument();
+    expect(screen.getByText("Custom")).toBeInTheDocument();
+
+    await user.click(screen.getByRole("button", { name: "Edit Extra Ihram belt" }));
+    const editInput = screen.getAllByLabelText("Item name").at(-1)!;
+    await user.clear(editInput);
+    await user.type(editInput, "Spare Ihram belt");
+    await user.click(screen.getByRole("button", { name: "Save" }));
+
+    expect(screen.getByText("Spare Ihram belt")).toBeInTheDocument();
+
+    await user.click(screen.getByRole("button", { name: "Delete Spare Ihram belt" }));
+    expect(screen.queryByText("Spare Ihram belt")).not.toBeInTheDocument();
+  });
+
+  it("excludes conditional items until explicitly treated as required", async () => {
+    const user = userEvent.setup();
+    renderChecklist();
+
+    const searchInput = screen.getByLabelText("Search items");
+    await user.type(searchInput, "Bicycle");
+
+    const bicycleCard = screen.getByText("Bicycle").closest("li")!;
+    expect(within(bicycleCard).getByText("Conditional")).toBeInTheDocument();
+
+    await user.click(within(bicycleCard).getByRole("button", { name: "Count as required" }));
+    expect(within(bicycleCard).getByText("Required")).toBeInTheDocument();
+    expect(
+      within(bicycleCard).getByRole("button", { name: "Reset to conditional" }),
+    ).toBeInTheDocument();
+  });
+
+  it("displays informational medical and source-attributed baggage disclaimers", () => {
+    renderChecklist();
+    expect(screen.getByText("Informational Medical List Only")).toBeInTheDocument();
+    expect(screen.getByText("Source PDF Baggage Note")).toBeInTheDocument();
+  });
+});
