@@ -122,6 +122,7 @@ export interface CatalogItem {
 }
 ```
 - `catalog-meta.json` tracks catalog version, source document identifier, and review metadata (`FR-023`).
+- `categories.json` stores the localized category registry (`id`, `name: Record<Language, string>`, and display order) matching the taxonomy in [CATALOG-REVIEW.md](./CATALOG-REVIEW.md#L34-L49).
 
 ### 4.2 Personal User Data Contract (`localStorage`)
 ```ts
@@ -165,13 +166,16 @@ export interface UserData {
 - **Applicable Required Set**:
   - Active catalog items where effective requirement (`requirementOverride ?? item.requirement`) is `"required"` (note: `"conditional"` items are excluded unless explicitly opted in as `"required"` by the user; `"optional"` items are excluded by default).
   - Custom items where `requirement === "required"`.
-- **Formula**: `percentage = totalRequired === 0 ? null : Math.round((completedRequired / totalRequired) * 100)` (or exact rounded display convention).
-- When `totalRequired === 0` for a category, UI renders `"N/A"` instead of `100%` (`FR-030`).
+- **Formula & Counts (`FR-026`)**:
+  - `remainingRequired = totalRequired - completedRequired`
+  - `percentage = totalRequired === 0 ? null : Math.round((completedRequired / totalRequired) * 100)`
+- When `totalRequired === 0` for a category, UI renders `"N/A"` instead of `100%` (`FR-030`). Always display completed/remaining counts alongside percentages.
 
 ### 5.2 Storage Service (`src/services/storage/`)
 - Reads and writes `UserData` safely under a versioned storage key.
 - Catches `SecurityError`, `QuotaExceededError`, and `JSON.parse` failures so unavailable or corrupted `localStorage` degrades gracefully.
 - Never stores secrets or sensitive identity fields.
+- Pairs with UI/onboarding notices explaining that data is browser-local, does not sync across devices, can be lost if site data is cleared, and should be backed up via JSON export (PRD Section 6.5).
 
 ### 5.3 Backup & Restore Service (`src/services/backup/`)
 - **Export**: Serializes `UserData` (including `schemaVersion`, excluding static catalog JSON) as a downloadable `.json` file.
@@ -193,12 +197,13 @@ export interface UserData {
 
 ---
 
-## 6. Localization, RTL & Theme Architecture
+## 6. Localization, RTL, Theme & Accessibility Architecture
 
 - **Languages (`src/i18n/`)**: `bn`, `en`, `ar`. Document attributes `lang` and `dir` (`dir="rtl"` for `ar`, `dir="ltr"` for `bn`/`en`) update reactively when language changes.
 - **RTL Layout Strategy**: Use Tailwind logical utilities (`ms-*`, `me-*`, `ps-*`, `pe-*`, `start-*`, `end-*`, `text-start`, `border-s-*`) and mirror directional icons in RTL where appropriate.
 - **Translation Guardrails**: Automated tests verify key parity across `bn.json`, `en.json`, and `ar.json`; missing keys are flagged in development/test mode and never leaked raw to end users.
-- **Themes**: Support `light`, `dark`, and `system` (via `prefers-color-scheme` listener) persisted in `UserPreferences`.
+- **Themes & Visual System**: Support `light`, `dark`, and `system` (via `prefers-color-scheme` listener) persisted in `UserPreferences`. Use a calm, minimal, neutral slate/gray foundation with restrained blue primary actions and muted green completion states.
+- **Accessibility & Mobile-First (`NFR-002`, `NFR-007`, Section 7)**: Enforce zero horizontal overflow on small screens, semantic headings and landmarks, keyboard operability with visible focus rings, `aria-label` on icon-only buttons, WCAG 2.2 AA-oriented contrast, and `prefers-reduced-motion` support.
 
 ---
 
