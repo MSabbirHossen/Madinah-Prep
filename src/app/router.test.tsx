@@ -17,15 +17,32 @@ function renderAtRoute(initialEntry: string) {
 }
 
 describe("AppRoutes & Foundation Shell", () => {
-  it("renders dashboard at /", () => {
+  it("supports free-text onboarding display name entry and later editing at /", async () => {
+    const user = userEvent.setup();
     renderAtRoute("/");
-    expect(screen.getByRole("heading", { name: "Preparation Dashboard" })).toBeInTheDocument();
+
+    expect(screen.getByRole("heading", { name: "Welcome to Madinah Prep" })).toBeInTheDocument();
+    expect(screen.getAllByText("0%")).toHaveLength(10);
+
+    await user.type(screen.getByLabelText("Display name"), "Tariq");
+    await user.click(screen.getByRole("button", { name: "Save name" }));
+
+    expect(screen.getByRole("heading", { name: "Assalamu Alaikum, Tariq" })).toBeInTheDocument();
+
+    await user.click(screen.getByRole("button", { name: "Edit name" }));
+    const editField = screen.getByLabelText("Display name");
+    await user.clear(editField);
+    await user.type(editField, "Tariqul Islam");
+    await user.click(screen.getByRole("button", { name: "Save name" }));
+
+    expect(
+      screen.getByRole("heading", { name: "Assalamu Alaikum, Tariqul Islam" }),
+    ).toBeInTheDocument();
   });
 
-  it("renders checklist shell at /checklist", () => {
+  it("renders checklist at /checklist", () => {
     renderAtRoute("/checklist");
     expect(screen.getByRole("heading", { name: "Preparation Checklist" })).toBeInTheDocument();
-    expect(screen.getByText(/0%/)).toBeInTheDocument();
   });
 
   it("renders read-only shared progress shell at /share/:token", () => {
@@ -61,7 +78,7 @@ describe("AppRoutes & Foundation Shell", () => {
     await user.selectOptions(screen.getByLabelText("Language"), "ar");
     expect(document.documentElement.lang).toBe("ar");
     expect(document.documentElement.dir).toBe("rtl");
-    expect(screen.getByRole("heading", { name: "لوحة متابعة الاستعداد" })).toBeInTheDocument();
+    expect(screen.getByRole("heading", { name: "مرحبًا بك في Madinah Prep" })).toBeInTheDocument();
 
     await user.selectOptions(screen.getByLabelText("المظهر"), "dark");
     expect(document.documentElement.classList.contains("dark")).toBe(true);
