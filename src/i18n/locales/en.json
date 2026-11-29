@@ -42,7 +42,8 @@
     "completedCount": "{{completed}} of {{total}} completed",
     "remainingCount": "{{count}} remaining",
     "notApplicable": "N/A",
-    "openChecklist": "Open Checklist"
+    "openChecklist": "Open Checklist",
+    "categorySummaryTitle": "Category Progress"
   },
   "checklist": {
     "title": "Preparation Checklist",
@@ -109,6 +110,20 @@
   "share": {
     "title": "Shared Progress Summary",
     "subtitle": "Read-only summary snapshot. Individual checklist items and custom notes are never shared.",
+    "cardTitle": "Share Progress Summary",
+    "cardDescription": "Create a read-only link containing only your display name and progress percentages/counts. Individual items, custom item names, and notes are never included, and snapshots do not update automatically.",
+    "generateButton": "Create share link",
+    "regenerateButton": "Refresh snapshot link",
+    "linkLabel": "Read-only share link",
+    "copyButton": "Copy link",
+    "copiedButton": "Copied",
+    "previewLink": "Preview shared view",
+    "snapshotBadge": "Read-only snapshot",
+    "snapshotCreatedAt": "Snapshot created: {{date}}",
+    "anonymousStudent": "Madinah Prep Student",
+    "categoryBreakdown": "Category Summary",
+    "errorTitle": "Invalid or unsupported share link",
+    "errorBody": "This shared progress snapshot could not be verified. It may be corrupted, truncated, or created with an unsupported format.",
     "startOwn": "Start Your Own Tracker"
   },
   "developer": {

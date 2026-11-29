@@ -42,7 +42,8 @@
     "completedCount": "تم إنجاز {{completed}} من {{total}}",
     "remainingCount": "المتبقي {{count}}",
     "notApplicable": "N/A",
-    "openChecklist": "فتح قائمة التحضير"
+    "openChecklist": "فتح قائمة التحضير",
+    "categorySummaryTitle": "تقدم الفئات"
   },
   "checklist": {
     "title": "قائمة التحضير",
@@ -109,6 +110,20 @@
   "share": {
     "title": "ملخص التقدم المشارَك",
     "subtitle": "ملخص للقراءة فقط. لا تتم مشاركة تفاصيل العناصر الفردية أو الملاحظات الخاصة أبدًا.",
+    "cardTitle": "مشاركة ملخص التقدم",
+    "cardDescription": "أنشئ رابطًا للقراءة فقط يحتوي على الاسم المعروض ونسب وأعداد التقدم فقط. لا يتضمن أسماء العناصر أو العناصر المخصصة أو الملاحظات، ولا يتحدث تلقائيًا.",
+    "generateButton": "إنشاء رابط مشاركة",
+    "regenerateButton": "تحديث رابط اللقطة",
+    "linkLabel": "رابط المشاركة للقراءة فقط",
+    "copyButton": "نسخ الرابط",
+    "copiedButton": "تم النسخ",
+    "previewLink": "معاينة الصفحة المشاركة",
+    "snapshotBadge": "لقطة للقراءة فقط",
+    "snapshotCreatedAt": "تاريخ إنشاء اللقطة: {{date}}",
+    "anonymousStudent": "طالب Madinah Prep",
+    "categoryBreakdown": "ملخص الفئات",
+    "errorTitle": "رابط مشاركة غير صالح أو غير مدعوم",
+    "errorBody": "تعذر التحقق من لقطة التقدم المشاركة هذه. قد يكون الرابط تالفًا أو غير مكتمل أو بتنسيق غير مدعوم.",
     "startOwn": "ابدأ متابعك الشخصي"
   },
   "developer": {
