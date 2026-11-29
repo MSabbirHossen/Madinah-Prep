@@ -56,10 +56,11 @@ All checks must pass after the final code edit before release tagging:
 - [ ] Tablet and Desktop viewports: clean responsive grid/layout and readable typography.
 - [ ] Long display names and long item labels wrap cleanly without breaking cards or buttons.
 
-### 3.2 Localization, RTL & Themes
+### 3.2 Localization, RTL, Themes & Accessibility
 - [ ] Bengali (`bn`), English (`en`), and Arabic (`ar`) text rendering verified (no clipped glyphs or raw translation keys).
 - [ ] Full Arabic RTL user journey tested (onboarding -> checklist -> custom item -> dashboard -> share -> backup -> developer page).
 - [ ] Light, Dark, and System theme contrast, focus rings, and completion indicators verified.
+- [ ] Keyboard-only navigation, visible focus states, icon-button accessible names, and `prefers-reduced-motion` behavior verified (`NFR-007`).
 
 ### 3.3 Persistence, Backup, Share & Export
 - [ ] Refresh browser on `/`, `/checklist`, and `/developer` — state remains intact.
