@@ -85,4 +85,25 @@ describe("AppRoutes & Foundation Shell", () => {
     await user.selectOptions(screen.getByLabelText("المظهر"), "dark");
     expect(document.documentElement.classList.contains("dark")).toBe(true);
   });
+
+  it("navigates across pages in Arabic RTL and switches cleanly to Bengali LTR", async () => {
+    const user = userEvent.setup();
+    renderAtRoute("/");
+
+    expect(screen.getByRole("link", { name: "Skip to main content" })).toHaveAttribute(
+      "href",
+      "#main-content",
+    );
+    expect(screen.getByRole("progressbar")).toHaveAttribute("aria-valuenow", "0");
+
+    await user.selectOptions(screen.getByLabelText("Language"), "ar");
+    expect(document.documentElement.dir).toBe("rtl");
+    await user.click(screen.getByRole("link", { name: "قائمة التحضير" }));
+    expect(screen.getByRole("heading", { name: "قائمة التحضير" })).toBeInTheDocument();
+
+    await user.selectOptions(screen.getByLabelText("اللغة"), "bn");
+    expect(document.documentElement.lang).toBe("bn");
+    expect(document.documentElement.dir).toBe("ltr");
+    expect(screen.getByRole("heading", { name: "প্রস্তুতি চেকলিস্ট" })).toBeInTheDocument();
+  });
 });

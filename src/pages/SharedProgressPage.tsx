@@ -82,7 +82,14 @@ export function SharedProgressPage() {
               {overallPercent}
             </span>
           </div>
-          <div className="mt-3 h-2.5 w-full overflow-hidden rounded-full bg-slate-200 dark:bg-slate-800">
+          <div
+            role="progressbar"
+            aria-label={t("dashboard.overallProgress")}
+            aria-valuemin={0}
+            aria-valuemax={100}
+            aria-valuenow={snapshot.overall.percentage ?? 0}
+            className="mt-3 h-2.5 w-full overflow-hidden rounded-full bg-slate-200 dark:bg-slate-800"
+          >
             <div
               className="h-full rounded-full bg-emerald-600 dark:bg-emerald-500"
               style={{ width: `${snapshot.overall.percentage ?? 0}%` }}
