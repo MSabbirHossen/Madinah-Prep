@@ -1,0 +1,2653 @@
+[
+  {
+    "id": "ess-money-exchange",
+    "categoryId": "essentials",
+    "name": {
+      "bn": "মানি এক্সচেঞ্জ",
+      "en": "Money exchange",
+      "ar": "صرافة العملات"
+    },
+    "requirement": "required",
+    "purchaseLocation": "before-travel",
+    "source": {
+      "page": [1],
+      "originalText": "–মানি এক্সচেঞ্জ ⬅",
+      "originalMarkers": ["⬅️"],
+      "verificationStatus": "needs-review"
+    },
+    "active": true
+  },
+  {
+    "id": "ess-bicycle",
+    "categoryId": "essentials",
+    "name": {
+      "bn": "সাইকেল",
+      "en": "Bicycle",
+      "ar": "دراجة هوائية"
+    },
+    "note": {
+      "bn": "কেনা লাগতে পারে",
+      "en": "May need to be purchased there",
+      "ar": "قد تحتاج إلى شرائها هناك"
+    },
+    "requirement": "conditional",
+    "purchaseLocation": "saudi-arabia",
+    "source": {
+      "page": [1],
+      "originalText": "–সাইকেল | –সাইকেল (কেনা লাগতে পারে) SA",
+      "originalMarkers": ["SA"],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "ess-luggage",
+    "categoryId": "essentials",
+    "name": {
+      "bn": "লাগেজ",
+      "en": "Luggage",
+      "ar": "حقائب سفر"
+    },
+    "quantity": {
+      "bn": "২টি",
+      "en": "2",
+      "ar": "2"
+    },
+    "requirement": "required",
+    "purchaseLocation": "before-travel",
+    "source": {
+      "page": [2],
+      "originalText": "–লাগেজ ২✅",
+      "originalMarkers": ["✅"],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "ess-hand-bag",
+    "categoryId": "essentials",
+    "name": {
+      "bn": "হাত ব্যাগ",
+      "en": "Hand bag / carry-on bag",
+      "ar": "حقيبة يد"
+    },
+    "requirement": "required",
+    "purchaseLocation": "before-travel",
+    "source": {
+      "page": [2],
+      "originalText": "–হাত ব্যাগ⬅",
+      "originalMarkers": ["⬅️"],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "ess-school-bag",
+    "categoryId": "essentials",
+    "name": {
+      "bn": "স্কুল ব্যাগ",
+      "en": "School bag / backpack",
+      "ar": "حقيبة دراسية (ظهر)"
+    },
+    "note": {
+      "bn": "মাস্ট",
+      "en": "Marked must in source list",
+      "ar": "محدد كضروري في القائمة الأصلية"
+    },
+    "requirement": "required",
+    "purchaseLocation": "before-travel",
+    "source": {
+      "page": [2],
+      "originalText": "–স্কুল ব্যাগ (মাস্ট)✅",
+      "originalMarkers": ["✅"],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "ess-padlock",
+    "categoryId": "essentials",
+    "name": {
+      "bn": "তালা",
+      "en": "Padlock",
+      "ar": "قفل"
+    },
+    "requirement": "required",
+    "purchaseLocation": "undetermined",
+    "source": {
+      "page": [4],
+      "originalText": "–তালা✅",
+      "originalMarkers": ["✅"],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "ess-watch",
+    "categoryId": "essentials",
+    "name": {
+      "bn": "ঘড়ি",
+      "en": "Wristwatch",
+      "ar": "ساعة يد"
+    },
+    "requirement": "required",
+    "purchaseLocation": "undetermined",
+    "source": {
+      "page": [4],
+      "originalText": "–ঘড়ি✅",
+      "originalMarkers": ["✅"],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "doc-nikahnama-translation",
+    "categoryId": "documents",
+    "name": {
+      "bn": "নিকাহনামা অনুবাদ",
+      "en": "Marriage certificate (Nikahnama) translation",
+      "ar": "ترجمة عقد الزواج"
+    },
+    "requirement": "required",
+    "purchaseLocation": "before-travel",
+    "source": {
+      "page": [1],
+      "originalText": "–নিকাহনামা অনুবাদ ✅",
+      "originalMarkers": ["✅"],
+      "verificationStatus": "needs-review"
+    },
+    "active": true
+  },
+  {
+    "id": "doc-nikahnama-attested",
+    "categoryId": "documents",
+    "name": {
+      "bn": "নিকাহনামা এটেস্টেড",
+      "en": "Attested marriage certificate (Nikahnama)",
+      "ar": "عقد زواج مصدق"
+    },
+    "requirement": "required",
+    "purchaseLocation": "before-travel",
+    "source": {
+      "page": [1],
+      "originalText": "–নিকাহনামা এটেস্টেড✅",
+      "originalMarkers": ["✅"],
+      "verificationStatus": "needs-review"
+    },
+    "active": true
+  },
+  {
+    "id": "doc-photos",
+    "categoryId": "documents",
+    "name": {
+      "bn": "ছবি",
+      "en": "Passport-size photos",
+      "ar": "صور شخصية"
+    },
+    "quantity": {
+      "bn": "৫০ কপি",
+      "en": "50 copies",
+      "ar": "50 نسخة"
+    },
+    "requirement": "required",
+    "purchaseLocation": "before-travel",
+    "source": {
+      "page": [1],
+      "originalText": "–ছবি ৫০ কপি ✅",
+      "originalMarkers": ["✅"],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "doc-photocopies",
+    "categoryId": "documents",
+    "name": {
+      "bn": "কাগজপত্র ফটোকপি",
+      "en": "Document photocopies",
+      "ar": "نسخ مصورة من الوثائق"
+    },
+    "note": {
+      "bn": "পর্যাপ্ত পরিমাণ সাথে রাখা",
+      "en": "Keep sufficient quantity with you",
+      "ar": "الاحتفاظ بكمية كافية معك"
+    },
+    "requirement": "required",
+    "purchaseLocation": "before-travel",
+    "source": {
+      "page": [1],
+      "originalText": "–কাগজপত্র ফটোকপি ✅ (পর্যাপ্ত পরিমাণ সাথে রাখা )",
+      "originalMarkers": ["✅"],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "book-misbah",
+    "categoryId": "books",
+    "name": {
+      "bn": "মিসবাহ",
+      "en": "মিসবাহ [Needs review]",
+      "ar": "মিসবাহ [قيد المراجعة]"
+    },
+    "requirement": "required",
+    "purchaseLocation": "undetermined",
+    "source": {
+      "page": [1],
+      "originalText": "–মিসবাহ",
+      "originalMarkers": [],
+      "verificationStatus": "needs-review"
+    },
+    "active": true
+  },
+  {
+    "id": "clo-jubbah",
+    "categoryId": "clothing",
+    "name": {
+      "bn": "জুব্বা",
+      "en": "Jubbah / Thobe",
+      "ar": "ثوب (جبة)"
+    },
+    "requirement": "required",
+    "purchaseLocation": "before-travel",
+    "source": {
+      "page": [2],
+      "originalText": "–জুব্বা✅",
+      "originalMarkers": ["✅"],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "clo-short-pajama",
+    "categoryId": "clothing",
+    "name": {
+      "bn": "ছোট পায়জামা (জুব্বার জন্য)",
+      "en": "Short pajama / under-trousers (for Jubbah)",
+      "ar": "سراويل قصيرة للثوب"
+    },
+    "requirement": "required",
+    "purchaseLocation": "before-travel",
+    "source": {
+      "page": [2],
+      "originalText": "–ছোট পায়জামা (জুব্বার জন্য)✅",
+      "originalMarkers": ["✅"],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "clo-panjabi",
+    "categoryId": "clothing",
+    "name": {
+      "bn": "পাঞ্জাবি",
+      "en": "Panjabi / Kurta",
+      "ar": "قميص طويل (بنجابي)"
+    },
+    "requirement": "required",
+    "purchaseLocation": "before-travel",
+    "source": {
+      "page": [2],
+      "originalText": "–পাঞ্জাবি✅",
+      "originalMarkers": ["✅"],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "clo-pajama",
+    "categoryId": "clothing",
+    "name": {
+      "bn": "পায়জামা",
+      "en": "Pajama trousers",
+      "ar": "بنطال (بيجاما)"
+    },
+    "requirement": "required",
+    "purchaseLocation": "before-travel",
+    "source": {
+      "page": [2],
+      "originalText": "–পায়জামা✅",
+      "originalMarkers": ["✅"],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "clo-tupi",
+    "categoryId": "clothing",
+    "name": {
+      "bn": "টুপি",
+      "en": "Prayer cap (Tupi / Kufi)",
+      "ar": "طاقية"
+    },
+    "note": {
+      "bn": "পছন্দ মতো",
+      "en": "As preferred",
+      "ar": "حسب الرغبة"
+    },
+    "requirement": "required",
+    "purchaseLocation": "before-travel",
+    "source": {
+      "page": [2],
+      "originalText": "–টুপি (পছন্দ মতো)✅",
+      "originalMarkers": ["✅"],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "clo-winter-wear",
+    "categoryId": "clothing",
+    "name": {
+      "bn": "শীতের পোষাক",
+      "en": "Winter clothing",
+      "ar": "ملابس شتوية"
+    },
+    "note": {
+      "bn": "জ্যাকেট, ফুলহাতা গেঞ্জি, মোটা ট্রাউজার ইত্যাদি",
+      "en": "Jacket, full-sleeve undershirt, thick trousers, etc.",
+      "ar": "سترة، قميص بأكمام طويلة، بنطال سميك إلخ"
+    },
+    "requirement": "required",
+    "purchaseLocation": "before-travel",
+    "source": {
+      "page": [2],
+      "originalText": "–শীতের পোষাক (জ্যাকেট, ফুলহাতা গেঞ্জি, মোটা ট্রাউজার ইত্যাদি)",
+      "originalMarkers": [],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "clo-blazer",
+    "categoryId": "clothing",
+    "name": {
+      "bn": "ব্লেজার",
+      "en": "Blazer",
+      "ar": "سترة رسمية (بليزر)"
+    },
+    "requirement": "required",
+    "purchaseLocation": "before-travel",
+    "source": {
+      "page": [2],
+      "originalText": "–ব্লেজার⬅",
+      "originalMarkers": ["⬅️"],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "clo-undershirt-tshirt",
+    "categoryId": "clothing",
+    "name": {
+      "bn": "গেঞ্জি, টি শার্ট",
+      "en": "Undershirts & T-shirts",
+      "ar": "قمصان داخلية وتيشيرتات"
+    },
+    "note": {
+      "bn": "সাদা ও অন্যান্য কালার",
+      "en": "White and other colors",
+      "ar": "أبيض وألوان أخرى"
+    },
+    "requirement": "required",
+    "purchaseLocation": "before-travel",
+    "source": {
+      "page": [2],
+      "originalText": "–গেঞ্জি, টি শার্ট (সাদা ও অন্যান্য কালার)✅",
+      "originalMarkers": ["✅"],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "clo-lungi",
+    "categoryId": "clothing",
+    "name": {
+      "bn": "লুঙ্গি",
+      "en": "Lungi",
+      "ar": "إزار (لونجي)"
+    },
+    "quantity": {
+      "bn": "২ পিস",
+      "en": "2 pieces",
+      "ar": "قطعتان"
+    },
+    "requirement": "required",
+    "purchaseLocation": "before-travel",
+    "source": {
+      "page": [2],
+      "originalText": "–লুঙ্গি ২ পিস✅",
+      "originalMarkers": ["✅"],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "clo-gamcha",
+    "categoryId": "clothing",
+    "name": {
+      "bn": "গামছা",
+      "en": "Gamcha (thin cotton towel)",
+      "ar": "منشفة قطنية تقليدية (غمتشا)"
+    },
+    "quantity": {
+      "bn": "২ পিস",
+      "en": "2 pieces",
+      "ar": "قطعتان"
+    },
+    "requirement": "required",
+    "purchaseLocation": "before-travel",
+    "source": {
+      "page": [2],
+      "originalText": "–গামছা ২ পিস H✅",
+      "originalMarkers": ["H", "✅"],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "clo-shirt-pant",
+    "categoryId": "clothing",
+    "name": {
+      "bn": "শার্ট প্যান্ট",
+      "en": "Shirts & trousers",
+      "ar": "قمصان وبناطيل"
+    },
+    "note": {
+      "bn": "প্রয়োজন মতো",
+      "en": "As needed",
+      "ar": "حسب الحاجة"
+    },
+    "requirement": "conditional",
+    "purchaseLocation": "before-travel",
+    "source": {
+      "page": [2],
+      "originalText": "–শার্ট প্যান্ট (প্রয়োজন মতো)✅",
+      "originalMarkers": ["✅"],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "clo-shoes",
+    "categoryId": "clothing",
+    "name": {
+      "bn": "সু-জুতা",
+      "en": "Closed shoes",
+      "ar": "حذاء مغلق"
+    },
+    "requirement": "required",
+    "purchaseLocation": "before-travel",
+    "source": {
+      "page": [3],
+      "originalText": "–সু-জুতা ✅",
+      "originalMarkers": ["✅"],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "clo-sandals",
+    "categoryId": "clothing",
+    "name": {
+      "bn": "স্যান্ডেল",
+      "en": "Sandals",
+      "ar": "صندل"
+    },
+    "requirement": "required",
+    "purchaseLocation": "before-travel",
+    "source": {
+      "page": [3],
+      "originalText": "–স্যান্ডেল✅",
+      "originalMarkers": ["✅"],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "clo-socks",
+    "categoryId": "clothing",
+    "name": {
+      "bn": "পায়ের মোজা",
+      "en": "Socks",
+      "ar": "جوارب"
+    },
+    "quantity": {
+      "bn": "কয়েক পিস",
+      "en": "Several pairs",
+      "ar": "عدة أزواج"
+    },
+    "requirement": "required",
+    "purchaseLocation": "before-travel",
+    "source": {
+      "page": [3],
+      "originalText": "–পায়ের মোজা (কয়েক পিস)✅",
+      "originalMarkers": ["✅"],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "clo-umbrella",
+    "categoryId": "clothing",
+    "name": {
+      "bn": "ছাতা",
+      "en": "Umbrella",
+      "ar": "مظلة"
+    },
+    "requirement": "required",
+    "purchaseLocation": "before-travel",
+    "source": {
+      "page": [3],
+      "originalText": "–ছাতা✅",
+      "originalMarkers": ["✅"],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "clo-face-mask",
+    "categoryId": "clothing",
+    "name": {
+      "bn": "মাস্ক",
+      "en": "Face masks",
+      "ar": "كمامات"
+    },
+    "requirement": "required",
+    "purchaseLocation": "before-travel",
+    "source": {
+      "page": [3],
+      "originalText": "–মাস্ক✅",
+      "originalMarkers": ["✅"],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "clo-handkerchief",
+    "categoryId": "clothing",
+    "name": {
+      "bn": "রোমাল",
+      "en": "Handkerchief",
+      "ar": "منديل قماشي"
+    },
+    "note": {
+      "bn": "প্রয়োজন হলে",
+      "en": "If needed",
+      "ar": "عند الحاجة"
+    },
+    "requirement": "conditional",
+    "purchaseLocation": "before-travel",
+    "source": {
+      "page": [3],
+      "originalText": "–রোমাল (প্রয়োজন হলে)✅",
+      "originalMarkers": ["✅"],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "clo-cap",
+    "categoryId": "clothing",
+    "name": {
+      "bn": "মাথার ক্যাপ",
+      "en": "Sun cap / hat",
+      "ar": "قبعة رأس"
+    },
+    "requirement": "required",
+    "purchaseLocation": "before-travel",
+    "source": {
+      "page": [3],
+      "originalText": "–মাথার ক্যাপ✅",
+      "originalMarkers": ["✅"],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "clo-sunglasses",
+    "categoryId": "clothing",
+    "name": {
+      "bn": "কালো চশমা / ফটোসান গ্লাস",
+      "en": "Sunglasses / photochromic glasses",
+      "ar": "نظارة شمسية / طبية متلونة"
+    },
+    "requirement": "required",
+    "purchaseLocation": "before-travel",
+    "source": {
+      "page": [3],
+      "originalText": "–কালো চশমা / ফটোসান গ্লাস✅",
+      "originalMarkers": ["✅"],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "clo-extra-eyeglasses",
+    "categoryId": "clothing",
+    "name": {
+      "bn": "এক্সট্রা চশমা (চশমাওয়ালাদের জন্য)",
+      "en": "Extra prescription eyeglasses (for glasses wearers)",
+      "ar": "نظارات طبية إضافية (لمن يرتدي النظارة)"
+    },
+    "quantity": {
+      "bn": "২-৩ পিস",
+      "en": "2–3 pairs",
+      "ar": "2–3 نظارات"
+    },
+    "requirement": "conditional",
+    "purchaseLocation": "before-travel",
+    "source": {
+      "page": [3],
+      "originalText": "–চশমাওয়ালাদের জন্য ২-৩ পিস এক্সট্রা চশমা✅",
+      "originalMarkers": ["✅"],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "clo-wallet",
+    "categoryId": "clothing",
+    "name": {
+      "bn": "মানিব্যাগ",
+      "en": "Wallet",
+      "ar": "محفظة نقود"
+    },
+    "requirement": "required",
+    "purchaseLocation": "before-travel",
+    "source": {
+      "page": [3],
+      "originalText": "–মানিব্যাগ✅",
+      "originalMarkers": ["✅"],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "clo-perfume-attar",
+    "categoryId": "clothing",
+    "name": {
+      "bn": "সেন্ট, আতর",
+      "en": "Perfume & Attar",
+      "ar": "عطر ومسك / دهن عود"
+    },
+    "requirement": "required",
+    "purchaseLocation": "before-travel",
+    "source": {
+      "page": [3],
+      "originalText": "–সেন্ট, আতর ✅",
+      "originalMarkers": ["✅"],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "sta-pens",
+    "categoryId": "stationery",
+    "name": {
+      "bn": "অনেকগুলো কলম (ম্যাটাডোর, নীল কালি)",
+      "en": "Plenty of pens (Matador, blue ink)",
+      "ar": "أقلام كثيرة (حبر أزرق)"
+    },
+    "requirement": "required",
+    "purchaseLocation": "before-travel",
+    "source": {
+      "page": [3],
+      "originalText": "–অনেকগুলো কলম: ম্যাটাডোর, নীল কালি✅",
+      "originalMarkers": ["✅"],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "sta-a4-paper",
+    "categoryId": "stationery",
+    "name": {
+      "bn": "পেপার A4 সাইজ",
+      "en": "A4 paper",
+      "ar": "ورق طباعة مقاس A4"
+    },
+    "quantity": {
+      "bn": "১ রিম",
+      "en": "1 ream",
+      "ar": "رزمة واحدة"
+    },
+    "requirement": "required",
+    "purchaseLocation": "before-travel",
+    "source": {
+      "page": [3],
+      "originalText": "–পেপার A4 সাইজ ১ রিম✅",
+      "originalMarkers": ["✅"],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "sta-khata",
+    "categoryId": "stationery",
+    "name": {
+      "bn": "খাতা",
+      "en": "Exercise notebooks (Khata)",
+      "ar": "دفاتر كتابة"
+    },
+    "requirement": "required",
+    "purchaseLocation": "before-travel",
+    "source": {
+      "page": [3],
+      "originalText": "–খাতা✅",
+      "originalMarkers": ["✅"],
+      "verificationStatus": "needs-review"
+    },
+    "active": true
+  },
+  {
+    "id": "sta-notebook-khata",
+    "categoryId": "stationery",
+    "name": {
+      "bn": "নোটবুক/খাতা",
+      "en": "Notebook / Khata",
+      "ar": "دفتر ملاحظات / كراسة"
+    },
+    "requirement": "required",
+    "purchaseLocation": "undetermined",
+    "source": {
+      "page": [3],
+      "originalText": "–নোটবুক/খাতা⬅",
+      "originalMarkers": ["⬅️"],
+      "verificationStatus": "needs-review"
+    },
+    "active": true
+  },
+  {
+    "id": "sta-diary",
+    "categoryId": "stationery",
+    "name": {
+      "bn": "ডাইরি",
+      "en": "Diary",
+      "ar": "مفكرة يومية"
+    },
+    "requirement": "required",
+    "purchaseLocation": "undetermined",
+    "source": {
+      "page": [4],
+      "originalText": "–ডাইরি⬅",
+      "originalMarkers": ["⬅️"],
+      "verificationStatus": "needs-review"
+    },
+    "active": true
+  },
+  {
+    "id": "sta-book-diary",
+    "categoryId": "stationery",
+    "name": {
+      "bn": "বুক ডাইরি",
+      "en": "Book-style diary / large notebook",
+      "ar": "دفتر كبير للملاحظات"
+    },
+    "note": {
+      "bn": "অনেক নোট করতে হয়",
+      "en": "For taking extensive notes",
+      "ar": "لتدوين ملاحظات كثيرة"
+    },
+    "requirement": "required",
+    "purchaseLocation": "before-travel",
+    "source": {
+      "page": [4],
+      "originalText": "–বুক ডাইরি (অনেক নোট করতে হয়)✅",
+      "originalMarkers": ["✅"],
+      "verificationStatus": "needs-review"
+    },
+    "active": true
+  },
+  {
+    "id": "sta-pen-holder",
+    "categoryId": "stationery",
+    "name": {
+      "bn": "কলমদানি",
+      "en": "Pen holder / pencil case",
+      "ar": "مقلمة / حامل أقلام"
+    },
+    "requirement": "required",
+    "purchaseLocation": "before-travel",
+    "source": {
+      "page": [4],
+      "originalText": "–কলমদানি✅",
+      "originalMarkers": ["✅"],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "sta-hardboard",
+    "categoryId": "stationery",
+    "name": {
+      "bn": "হার্ড বোর্ড",
+      "en": "Clipboard / hardboard",
+      "ar": "لوح كتابة صلب"
+    },
+    "requirement": "required",
+    "purchaseLocation": "before-travel",
+    "source": {
+      "page": [4],
+      "originalText": "–হার্ড বোর্ড✅",
+      "originalMarkers": ["✅"],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "sta-carbon-paper",
+    "categoryId": "stationery",
+    "name": {
+      "bn": "কার্বন পেপার",
+      "en": "Carbon paper",
+      "ar": "ورق كربون"
+    },
+    "requirement": "required",
+    "purchaseLocation": "before-travel",
+    "source": {
+      "page": [4],
+      "originalText": "–কার্বন পেপার✅",
+      "originalMarkers": ["✅"],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "sta-highlighter",
+    "categoryId": "stationery",
+    "name": {
+      "bn": "হাইলাইট কলম",
+      "en": "Highlighter pen",
+      "ar": "قلم تحديد (هايلايتر)"
+    },
+    "requirement": "required",
+    "purchaseLocation": "before-travel",
+    "source": {
+      "page": [4],
+      "originalText": "–হাইলাইট কলম✅",
+      "originalMarkers": ["✅"],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "sta-stapler",
+    "categoryId": "stationery",
+    "name": {
+      "bn": "স্টেপলার",
+      "en": "Stapler",
+      "ar": "دباسة ورق"
+    },
+    "requirement": "required",
+    "purchaseLocation": "before-travel",
+    "source": {
+      "page": [4],
+      "originalText": "–স্টেপলার✅",
+      "originalMarkers": ["✅"],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "sta-pins",
+    "categoryId": "stationery",
+    "name": {
+      "bn": "পিন",
+      "en": "Stapler pins / pins",
+      "ar": "دبابيس"
+    },
+    "requirement": "required",
+    "purchaseLocation": "before-travel",
+    "source": {
+      "page": [4],
+      "originalText": "–পিন ✅",
+      "originalMarkers": ["✅"],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "sta-wood-pencil",
+    "categoryId": "stationery",
+    "name": {
+      "bn": "কাঠপেন্সিল",
+      "en": "Wooden pencil",
+      "ar": "قلم رصاص"
+    },
+    "requirement": "required",
+    "purchaseLocation": "before-travel",
+    "source": {
+      "page": [4],
+      "originalText": "–কাঠপেন্সিল✅",
+      "originalMarkers": ["✅"],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "sta-eraser",
+    "categoryId": "stationery",
+    "name": {
+      "bn": "রাবার",
+      "en": "Eraser",
+      "ar": "ممحاة"
+    },
+    "requirement": "required",
+    "purchaseLocation": "before-travel",
+    "source": {
+      "page": [4],
+      "originalText": "–রাবার✅",
+      "originalMarkers": ["✅"],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "sta-sharpener",
+    "categoryId": "stationery",
+    "name": {
+      "bn": "সাপনার",
+      "en": "Pencil sharpener",
+      "ar": "مبراة أقلام"
+    },
+    "requirement": "required",
+    "purchaseLocation": "before-travel",
+    "source": {
+      "page": [4],
+      "originalText": "–সাপনার✅",
+      "originalMarkers": ["✅"],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "sta-scotch-tape",
+    "categoryId": "stationery",
+    "name": {
+      "bn": "স্কস্টেপ",
+      "en": "Adhesive tape (Scotch tape)",
+      "ar": "شريط لاصق"
+    },
+    "requirement": "required",
+    "purchaseLocation": "before-travel",
+    "source": {
+      "page": [4],
+      "originalText": "–স্কস্টেপ✅",
+      "originalMarkers": ["✅"],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "sta-white-pen",
+    "categoryId": "stationery",
+    "name": {
+      "bn": "white pen",
+      "en": "White correction pen",
+      "ar": "قلم تصحيح أبيض"
+    },
+    "requirement": "required",
+    "purchaseLocation": "before-travel",
+    "source": {
+      "page": [4],
+      "originalText": "–white pen✅",
+      "originalMarkers": ["✅"],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "ele-laptop",
+    "categoryId": "electronics",
+    "name": {
+      "bn": "ল্যাপটপ",
+      "en": "Laptop",
+      "ar": "حاسوب محمول (لابتوب)"
+    },
+    "note": {
+      "bn": "গিয়ে কিনতে হবে",
+      "en": "To be purchased upon arrival",
+      "ar": "يُشترى بعد الوصول"
+    },
+    "requirement": "required",
+    "purchaseLocation": "saudi-arabia",
+    "source": {
+      "page": [1],
+      "originalText": "–ল্যাপটপ | –ল্যাপটপ (গিয়ে কিনতে হবে) SA",
+      "originalMarkers": ["SA"],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "ele-heater",
+    "categoryId": "electronics",
+    "name": {
+      "bn": "হিটার",
+      "en": "Room heater",
+      "ar": "دفاية كهربائية"
+    },
+    "note": {
+      "bn": "অবশ্যই (গিয়ে কিনতে হবে)",
+      "en": "Essential — to be purchased upon arrival",
+      "ar": "ضروري — يُشترى بعد الوصول"
+    },
+    "requirement": "required",
+    "purchaseLocation": "saudi-arabia",
+    "source": {
+      "page": [1, 5],
+      "originalText": "–হিটার | –হিটার (অবশ্যই) (গিয়ে কিনতে হবে) SA",
+      "originalMarkers": ["SA"],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "ele-iron",
+    "categoryId": "electronics",
+    "name": {
+      "bn": "আইরন",
+      "en": "Clothes iron",
+      "ar": "مكواة ملابس"
+    },
+    "note": {
+      "bn": "গিয়ে কিনতে হবে",
+      "en": "To be purchased upon arrival",
+      "ar": "تُشترى بعد الوصول"
+    },
+    "requirement": "required",
+    "purchaseLocation": "saudi-arabia",
+    "source": {
+      "page": [1, 5],
+      "originalText": "–আইরন✅ | –আইরন (গিয়ে কিনতে হবে) SA",
+      "originalMarkers": ["✅", "SA"],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "ele-rice-cooker",
+    "categoryId": "electronics",
+    "name": {
+      "bn": "রাইস কুকার",
+      "en": "Rice cooker",
+      "ar": "طباخة أرز كهربائية"
+    },
+    "note": {
+      "bn": "গিয়ে কিনতে হবে",
+      "en": "To be purchased upon arrival",
+      "ar": "تُشترى بعد الوصول"
+    },
+    "requirement": "required",
+    "purchaseLocation": "saudi-arabia",
+    "source": {
+      "page": [1, 5],
+      "originalText": "–রাইস কুকার✅ | –রাইস কুকার (গিয়ে কিনতে হবে) SA",
+      "originalMarkers": ["✅", "SA"],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "ele-electric-stove",
+    "categoryId": "electronics",
+    "name": {
+      "bn": "ইলেকট্রিক চুলা",
+      "en": "Electric stove",
+      "ar": "موقد كهربائي"
+    },
+    "note": {
+      "bn": "গিয়ে কিনতে হবে",
+      "en": "To be purchased upon arrival",
+      "ar": "يُشترى بعد الوصول"
+    },
+    "requirement": "required",
+    "purchaseLocation": "saudi-arabia",
+    "source": {
+      "page": [1, 5],
+      "originalText": "–ইলেকট্রিক চুলা✅ | –ইলেকট্রিক চুলা (গিয়ে কিনতে হবে) SA",
+      "originalMarkers": ["✅", "SA"],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "ele-earphones",
+    "categoryId": "electronics",
+    "name": {
+      "bn": "ইয়ারফোন",
+      "en": "Earphones",
+      "ar": "سماعات أذن"
+    },
+    "requirement": "required",
+    "purchaseLocation": "before-travel",
+    "source": {
+      "page": [4],
+      "originalText": "–ইয়ারফোন✅",
+      "originalMarkers": ["✅"],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "ele-keyboard",
+    "categoryId": "electronics",
+    "name": {
+      "bn": "কিবোর্ড",
+      "en": "Keyboard",
+      "ar": "لوحة مفاتيح"
+    },
+    "requirement": "required",
+    "purchaseLocation": "before-travel",
+    "source": {
+      "page": [4],
+      "originalText": "–কিবোর্ড ✅",
+      "originalMarkers": ["✅"],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "ele-mouse",
+    "categoryId": "electronics",
+    "name": {
+      "bn": "মাউস",
+      "en": "Computer mouse",
+      "ar": "فأرة حاسوب"
+    },
+    "requirement": "required",
+    "purchaseLocation": "before-travel",
+    "source": {
+      "page": [5],
+      "originalText": "–মাউস ✅",
+      "originalMarkers": ["✅"],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "ele-three-pin-multiplug",
+    "categoryId": "electronics",
+    "name": {
+      "bn": "থ্রী-পিন মাল্টিপ্লাগ",
+      "en": "3-pin multi-plug / power strip",
+      "ar": "مشترك كهربائي ثلاثي"
+    },
+    "note": {
+      "bn": "অনেক জরুরি",
+      "en": "Very important",
+      "ar": "ضروري جدًا"
+    },
+    "requirement": "required",
+    "purchaseLocation": "before-travel",
+    "source": {
+      "page": [5],
+      "originalText": "–থ্রী-পিন মাল্টিপ্লাগ (অনেক জরুরি)✅",
+      "originalMarkers": ["✅"],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "food-honey",
+    "categoryId": "food",
+    "name": {
+      "bn": "মধু",
+      "en": "Honey",
+      "ar": "عسل"
+    },
+    "quantity": {
+      "bn": "১ কেজি",
+      "en": "1 kg",
+      "ar": "1 كجم"
+    },
+    "note": {
+      "bn": "মূল তালিকা অনুযায়ী তরল খাবার চেকড লাগেজে নিতে হবে",
+      "en": "Source note advises packing liquids in checked luggage (verify airline rules)",
+      "ar": "تشير الملاحظة الأصلية إلى وضع السوائل في الأمتعة المسجلة (تحقق من قواعد الطيران)"
+    },
+    "requirement": "required",
+    "purchaseLocation": "before-travel",
+    "source": {
+      "page": [5],
+      "originalText": "– মধু : ১ কেজি✅",
+      "originalMarkers": ["✅"],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "food-raisins",
+    "categoryId": "food",
+    "name": {
+      "bn": "কিসমিস",
+      "en": "Raisins",
+      "ar": "زبيب"
+    },
+    "quantity": {
+      "bn": "১ কেজি",
+      "en": "1 kg",
+      "ar": "1 كجم"
+    },
+    "requirement": "required",
+    "purchaseLocation": "before-travel",
+    "source": {
+      "page": [5],
+      "originalText": "– কিসমিস ১ কেজি✅",
+      "originalMarkers": ["✅"],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "food-isabgol",
+    "categoryId": "food",
+    "name": {
+      "bn": "ইসপ গুল",
+      "en": "Psyllium husk (Isabgol)",
+      "ar": "قشور السيليوم (إسبغول)"
+    },
+    "quantity": {
+      "bn": "১ পোয়া",
+      "en": "1 poa (unit needs review)",
+      "ar": "1 بوا (الكمية قيد المراجعة)"
+    },
+    "requirement": "required",
+    "purchaseLocation": "before-travel",
+    "source": {
+      "page": [5],
+      "originalText": "– ইসপ গুল : ১ পোয়া✅",
+      "originalMarkers": ["✅"],
+      "verificationStatus": "needs-review"
+    },
+    "active": true
+  },
+  {
+    "id": "food-tukma",
+    "categoryId": "food",
+    "name": {
+      "bn": "তুকমা",
+      "en": "Basil seeds (Tukma)",
+      "ar": "بذور الريحان (توكما)"
+    },
+    "quantity": {
+      "bn": "১ পোয়া",
+      "en": "1 poa (unit needs review)",
+      "ar": "1 بوا (الكمية قيد المراجعة)"
+    },
+    "requirement": "required",
+    "purchaseLocation": "before-travel",
+    "source": {
+      "page": [5],
+      "originalText": "– তুকমা : ১ পোয়া✅",
+      "originalMarkers": ["✅"],
+      "verificationStatus": "needs-review"
+    },
+    "active": true
+  },
+  {
+    "id": "food-maggi-masala",
+    "categoryId": "food",
+    "name": {
+      "bn": "ম্যাগি মসলা",
+      "en": "Maggi seasoning spice",
+      "ar": "بهارات ماجي"
+    },
+    "quantity": {
+      "bn": "৩ ডজন",
+      "en": "3 dozen (needs review)",
+      "ar": "3 دزينات (قيد المراجعة)"
+    },
+    "requirement": "required",
+    "purchaseLocation": "before-travel",
+    "source": {
+      "page": [5],
+      "originalText": "– ম্যাগি মসলা ৩ ডজন✅",
+      "originalMarkers": ["✅"],
+      "verificationStatus": "needs-review"
+    },
+    "active": true
+  },
+  {
+    "id": "food-sugar",
+    "categoryId": "food",
+    "name": {
+      "bn": "চিনি",
+      "en": "Sugar",
+      "ar": "سكر"
+    },
+    "quantity": {
+      "bn": "১/২ (একক অস্পষ্ট)",
+      "en": "1/2 (unit unspecified)",
+      "ar": "1/2 (الوحدة غير محددة)"
+    },
+    "requirement": "required",
+    "purchaseLocation": "undetermined",
+    "source": {
+      "page": [5],
+      "originalText": "– চিনি : ১/২⬅",
+      "originalMarkers": ["⬅️"],
+      "verificationStatus": "needs-review"
+    },
+    "active": true
+  },
+  {
+    "id": "food-salt",
+    "categoryId": "food",
+    "name": {
+      "bn": "লবণ",
+      "en": "Salt",
+      "ar": "ملح"
+    },
+    "quantity": {
+      "bn": "১ (একক অস্পষ্ট)",
+      "en": "1 (unit unspecified)",
+      "ar": "1 (الوحدة غير محددة)"
+    },
+    "requirement": "required",
+    "purchaseLocation": "undetermined",
+    "source": {
+      "page": [5],
+      "originalText": "– লবণ ১⬅",
+      "originalMarkers": ["⬅️"],
+      "verificationStatus": "needs-review"
+    },
+    "active": true
+  },
+  {
+    "id": "food-fenugreek",
+    "categoryId": "food",
+    "name": {
+      "bn": "মেথি",
+      "en": "Fenugreek seeds",
+      "ar": "حلبة"
+    },
+    "quantity": {
+      "bn": "১০০g",
+      "en": "100 g",
+      "ar": "100 جم"
+    },
+    "requirement": "required",
+    "purchaseLocation": "before-travel",
+    "source": {
+      "page": [5],
+      "originalText": "– মেথি : ১০০g✅",
+      "originalMarkers": ["✅"],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "food-rice",
+    "categoryId": "food",
+    "name": {
+      "bn": "চাউল",
+      "en": "Rice",
+      "ar": "أرز"
+    },
+    "requirement": "required",
+    "purchaseLocation": "undetermined",
+    "source": {
+      "page": [5],
+      "originalText": "–চাউল",
+      "originalMarkers": [],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "food-polao-rice",
+    "categoryId": "food",
+    "name": {
+      "bn": "পোলাওর চাল",
+      "en": "Aromatic / Polao rice",
+      "ar": "أرز بسمتي / أرز للطبخ الخاص"
+    },
+    "requirement": "required",
+    "purchaseLocation": "before-travel",
+    "source": {
+      "page": [5],
+      "originalText": "–পোলাওর চাল",
+      "originalMarkers": [],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "food-red-lentils",
+    "categoryId": "food",
+    "name": {
+      "bn": "মশুর ডাল",
+      "en": "Red lentils (Masoor dal)",
+      "ar": "عدس أحمر"
+    },
+    "requirement": "required",
+    "purchaseLocation": "before-travel",
+    "source": {
+      "page": [6],
+      "originalText": "–মশুর ডাল",
+      "originalMarkers": [],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "food-cooked-beef",
+    "categoryId": "food",
+    "name": {
+      "bn": "রান্না গরুর গোশত (প্যাকেটজাত করে)",
+      "en": "Cooked beef (sealed/packaged)",
+      "ar": "لحم بقري مطبوخ (معبأ)"
+    },
+    "requirement": "required",
+    "purchaseLocation": "before-travel",
+    "source": {
+      "page": [6],
+      "originalText": "–রান্না গরুর গোশত (প্যাকেটজাত করে)",
+      "originalMarkers": [],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "food-garam-masala",
+    "categoryId": "food",
+    "name": {
+      "bn": "গরম মশলা (এলাচি, দারুচিনি, তেজপাতা, লং, গোল মরিচ)",
+      "en": "Whole spices / Garam masala (cardamom, cinnamon, bay leaf, cloves, black pepper)",
+      "ar": "بهارات صحيحة (هيل، قرفة، ورق غار، قرنفل، فلفل أسود)"
+    },
+    "requirement": "required",
+    "purchaseLocation": "before-travel",
+    "source": {
+      "page": [6],
+      "originalText": "–গরম মশলা (এলাচি, দারুচিনি, তেজপাতা, লং, গোল মরিচ)",
+      "originalMarkers": [],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "food-chili-powder",
+    "categoryId": "food",
+    "name": {
+      "bn": "মরিচের গুঁড়া",
+      "en": "Chili powder",
+      "ar": "مسحوق فلفل أحمر"
+    },
+    "quantity": {
+      "bn": "১ (একক অস্পষ্ট)",
+      "en": "1 (unit unspecified)",
+      "ar": "1 (الوحدة غير محددة)"
+    },
+    "requirement": "required",
+    "purchaseLocation": "before-travel",
+    "source": {
+      "page": [6],
+      "originalText": "–মরিচের গুঁড়া ১ ✅",
+      "originalMarkers": ["✅"],
+      "verificationStatus": "needs-review"
+    },
+    "active": true
+  },
+  {
+    "id": "food-turmeric-powder",
+    "categoryId": "food",
+    "name": {
+      "bn": "হলুদের গুঁড়া",
+      "en": "Turmeric powder",
+      "ar": "كركم مطحون"
+    },
+    "requirement": "required",
+    "purchaseLocation": "before-travel",
+    "source": {
+      "page": [6],
+      "originalText": "–হলুদের গুঁড়া ✅",
+      "originalMarkers": ["✅"],
+      "verificationStatus": "needs-review"
+    },
+    "active": true
+  },
+  {
+    "id": "food-cumin-powder",
+    "categoryId": "food",
+    "name": {
+      "bn": "জিরার গুঁড়া",
+      "en": "Cumin powder",
+      "ar": "كمون مطحون"
+    },
+    "requirement": "required",
+    "purchaseLocation": "before-travel",
+    "source": {
+      "page": [6],
+      "originalText": "–জিরার গুঁড়া✅",
+      "originalMarkers": ["✅"],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "food-mix-masala",
+    "categoryId": "food",
+    "name": {
+      "bn": "মিক্স মসলা",
+      "en": "Mixed spice powder",
+      "ar": "بهارات مشكلة"
+    },
+    "requirement": "required",
+    "purchaseLocation": "before-travel",
+    "source": {
+      "page": [6],
+      "originalText": "–মিক্স মসলা ✅",
+      "originalMarkers": ["✅"],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "food-coriander-powder",
+    "categoryId": "food",
+    "name": {
+      "bn": "ধনিয়ার গুঁড়া",
+      "en": "Coriander powder",
+      "ar": "كزبرة مطحونة"
+    },
+    "requirement": "required",
+    "purchaseLocation": "before-travel",
+    "source": {
+      "page": [6],
+      "originalText": "–ধনিয়ার গুঁড়া✅",
+      "originalMarkers": ["✅"],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "food-ginger-powder",
+    "categoryId": "food",
+    "name": {
+      "bn": "আদা গুঁড়া",
+      "en": "Ginger powder",
+      "ar": "زنجبيل مطحون"
+    },
+    "requirement": "required",
+    "purchaseLocation": "before-travel",
+    "source": {
+      "page": [6],
+      "originalText": "–আদা গুঁড়া✅",
+      "originalMarkers": ["✅"],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "food-garlic-powder",
+    "categoryId": "food",
+    "name": {
+      "bn": "রসুন গুঁড়া",
+      "en": "Garlic powder",
+      "ar": "ثوم مطحون"
+    },
+    "requirement": "required",
+    "purchaseLocation": "before-travel",
+    "source": {
+      "page": [6],
+      "originalText": "–রসুন গুঁড়া✅",
+      "originalMarkers": ["✅"],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "food-garlic",
+    "categoryId": "food",
+    "name": {
+      "bn": "রসুন",
+      "en": "Garlic",
+      "ar": "ثوم"
+    },
+    "requirement": "required",
+    "purchaseLocation": "undetermined",
+    "source": {
+      "page": [6],
+      "originalText": "–রসুন",
+      "originalMarkers": [],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "food-snacks-preference",
+    "categoryId": "food",
+    "name": {
+      "bn": "রুচিমতো খাবার",
+      "en": "Snacks / personal-preference foods",
+      "ar": "مأكولات خفيفة حسب الرغبة"
+    },
+    "requirement": "optional",
+    "purchaseLocation": "before-travel",
+    "source": {
+      "page": [6],
+      "originalText": "–রুচিমতো খাবার",
+      "originalMarkers": [],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "food-pickle",
+    "categoryId": "food",
+    "name": {
+      "bn": "আচার",
+      "en": "Pickles (Achar)",
+      "ar": "مخلل"
+    },
+    "requirement": "required",
+    "purchaseLocation": "before-travel",
+    "source": {
+      "page": [6],
+      "originalText": "–আচার",
+      "originalMarkers": [],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "food-pitha",
+    "categoryId": "food",
+    "name": {
+      "bn": "পিঠা",
+      "en": "Traditional cakes / snacks (Pitha)",
+      "ar": "حلويات تقليدية (بيتا)"
+    },
+    "requirement": "required",
+    "purchaseLocation": "before-travel",
+    "source": {
+      "page": [6],
+      "originalText": "–পিঠা",
+      "originalMarkers": [],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "food-mustard-oil",
+    "categoryId": "food",
+    "name": {
+      "bn": "সরিষার তেল",
+      "en": "Mustard oil",
+      "ar": "زيت خردل"
+    },
+    "quantity": {
+      "bn": "২ কেজি",
+      "en": "2 kg",
+      "ar": "2 كجم"
+    },
+    "note": {
+      "bn": "মূল তালিকা অনুযায়ী তেল চেকড লাগেজে নিতে হবে",
+      "en": "Source note advises packing oils in checked luggage (verify airline rules)",
+      "ar": "تشير الملاحظة الأصلية إلى وضع الزيوت في الأمتعة المسجلة (تحقق من قواعد الطيران)"
+    },
+    "requirement": "required",
+    "purchaseLocation": "before-travel",
+    "source": {
+      "page": [6],
+      "originalText": "–সরিষার তেল ২কেজি H✅",
+      "originalMarkers": ["H", "✅"],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "food-dried-chili",
+    "categoryId": "food",
+    "name": {
+      "bn": "শুকনো মরিচ",
+      "en": "Dried red chilies",
+      "ar": "فلفل أحمر مجفف"
+    },
+    "requirement": "required",
+    "purchaseLocation": "before-travel",
+    "source": {
+      "page": [6],
+      "originalText": "–শুকনো মরিচ H",
+      "originalMarkers": ["H"],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "food-onion-potato",
+    "categoryId": "food",
+    "name": {
+      "bn": "পেঁয়াজ আলু",
+      "en": "Onions & potatoes",
+      "ar": "بصل وبطاطس"
+    },
+    "note": {
+      "bn": "দাম কম (সৌদি আরবে)",
+      "en": "Lower price in Saudi Arabia",
+      "ar": "سعرها مناسب في السعودية"
+    },
+    "requirement": "required",
+    "purchaseLocation": "saudi-arabia",
+    "source": {
+      "page": [6],
+      "originalText": "–পেঁয়াজ আলু (দাম কম) SA",
+      "originalMarkers": ["SA"],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "food-coffee-sugar-milk",
+    "categoryId": "food",
+    "name": {
+      "bn": "কফি, চিনি, দুধ",
+      "en": "Coffee, sugar & milk",
+      "ar": "قهوة وسكر وحليب"
+    },
+    "note": {
+      "bn": "দাম কম",
+      "en": "Lower price noted in source list",
+      "ar": "ذُكر أن سعرها مناسب في القائمة الأصلية"
+    },
+    "requirement": "required",
+    "purchaseLocation": "undetermined",
+    "source": {
+      "page": [6],
+      "originalText": "–কফি, চিনি, দুধ (দাম কম) ⬅",
+      "originalMarkers": ["⬅️"],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "food-soybean-oil",
+    "categoryId": "food",
+    "name": {
+      "bn": "সয়াবিন তেল",
+      "en": "Soybean / cooking oil",
+      "ar": "زيت طبخ (صويا)"
+    },
+    "requirement": "required",
+    "purchaseLocation": "saudi-arabia",
+    "source": {
+      "page": [7],
+      "originalText": "–সয়াবিন তেল SA",
+      "originalMarkers": ["SA"],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "hh-kantha",
+    "categoryId": "household",
+    "name": {
+      "bn": "গায়ে দেওয়ার কাঁথা (পাতলা)",
+      "en": "Light quilted throw / blanket (Kantha)",
+      "ar": "بطانية خفيفة / لحاف رقيق"
+    },
+    "requirement": "required",
+    "purchaseLocation": "before-travel",
+    "source": {
+      "page": [2],
+      "originalText": "–গায়ে দেওয়ার কাঁথা (পাতলা) H/B✅",
+      "originalMarkers": ["H/B", "✅"],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "hh-bedsheet",
+    "categoryId": "household",
+    "name": {
+      "bn": "বিছানার চাদর",
+      "en": "Bedsheets",
+      "ar": "ملاءات سرير"
+    },
+    "quantity": {
+      "bn": "২ পিস",
+      "en": "2 pieces",
+      "ar": "قطعتان"
+    },
+    "requirement": "required",
+    "purchaseLocation": "before-travel",
+    "source": {
+      "page": [2],
+      "originalText": "–বিছানার চাদর ২ পিস B✅",
+      "originalMarkers": ["B", "✅"],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "hh-pillow-cover",
+    "categoryId": "household",
+    "name": {
+      "bn": "বালিশের কাভার",
+      "en": "Pillow covers",
+      "ar": "أغطية وسائد"
+    },
+    "quantity": {
+      "bn": "২ পিস",
+      "en": "2 pieces",
+      "ar": "قطعتان"
+    },
+    "requirement": "required",
+    "purchaseLocation": "before-travel",
+    "source": {
+      "page": [3],
+      "originalText": "–বালিশের কাভার ২ পিস B✅",
+      "originalMarkers": ["B", "✅"],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "hh-pillow",
+    "categoryId": "household",
+    "name": {
+      "bn": "বালিশ",
+      "en": "Pillow",
+      "ar": "وسادة"
+    },
+    "note": {
+      "bn": "অবশ্যই",
+      "en": "Marked essential in source list",
+      "ar": "محدد كضروري في القائمة الأصلية"
+    },
+    "requirement": "required",
+    "purchaseLocation": "before-travel",
+    "source": {
+      "page": [3],
+      "originalText": "–বালিশ (অবশ্যই) B✅",
+      "originalMarkers": ["B", "✅"],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "hh-water-flask",
+    "categoryId": "household",
+    "name": {
+      "bn": "পানির ফ্লাস্ক",
+      "en": "Insulated water flask (thermos)",
+      "ar": "حافظة ماء (ترمس)"
+    },
+    "note": {
+      "bn": "পানি গরম থাকে",
+      "en": "Keeps water hot",
+      "ar": "يحفظ الماء ساخنًا"
+    },
+    "requirement": "required",
+    "purchaseLocation": "before-travel",
+    "source": {
+      "page": [5],
+      "originalText": "–পানির ফ্লাস্ক (পানি গরম থাকে)✅",
+      "originalMarkers": ["✅"],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "hh-small-knife",
+    "categoryId": "household",
+    "name": {
+      "bn": "ছোট ছুরি",
+      "en": "Small knife",
+      "ar": "سكين صغير"
+    },
+    "note": {
+      "bn": "মূল তালিকা অনুযায়ী ছুরি হাত ব্যাগে রাখা যাবে না, লাগেজে দিতে হবে",
+      "en": "Source note advises packing sharp items in checked luggage (verify airline rules)",
+      "ar": "تشير الملاحظة الأصلية إلى وضع الأدوات الحادة في الأمتعة المسجلة (تحقق من قواعد الطيران)"
+    },
+    "requirement": "required",
+    "purchaseLocation": "before-travel",
+    "source": {
+      "page": [7],
+      "originalText": "–ছোট ছুরি✅",
+      "originalMarkers": ["✅"],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "hh-small-scissors",
+    "categoryId": "household",
+    "name": {
+      "bn": "ছোট কেচি",
+      "en": "Small scissors",
+      "ar": "مقص صغير"
+    },
+    "note": {
+      "bn": "মূল তালিকা অনুযায়ী ধারালো জিনিস চেকড লাগেজে রাখতে হবে",
+      "en": "Check airline rules for packing scissors in checked luggage",
+      "ar": "تحقق من قواعد الطيران لوضع المقص في الأمتعة المسجلة"
+    },
+    "requirement": "required",
+    "purchaseLocation": "before-travel",
+    "source": {
+      "page": [7],
+      "originalText": "–ছোট কেচি✅",
+      "originalMarkers": ["✅"],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "hh-mirror",
+    "categoryId": "household",
+    "name": {
+      "bn": "আয়না",
+      "en": "Mirror",
+      "ar": "مرآة"
+    },
+    "requirement": "required",
+    "purchaseLocation": "before-travel",
+    "source": {
+      "page": [7],
+      "originalText": "–আয়না✅",
+      "originalMarkers": ["✅"],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "hh-water-jug",
+    "categoryId": "household",
+    "name": {
+      "bn": "পানির জগ",
+      "en": "Water jug / pitcher",
+      "ar": "إبريق ماء"
+    },
+    "note": {
+      "bn": "অবশ্যই",
+      "en": "Marked essential in source list",
+      "ar": "محدد كضروري في القائمة الأصلية"
+    },
+    "requirement": "required",
+    "purchaseLocation": "before-travel",
+    "source": {
+      "page": [7],
+      "originalText": "–পানির জগ (অবশ্যই)✅",
+      "originalMarkers": ["✅"],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "hh-mug",
+    "categoryId": "household",
+    "name": {
+      "bn": "মগ",
+      "en": "Drinking mug",
+      "ar": "كوب"
+    },
+    "requirement": "required",
+    "purchaseLocation": "before-travel",
+    "source": {
+      "page": [7],
+      "originalText": "–মগ✅",
+      "originalMarkers": ["✅"],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "hh-bucket-mug",
+    "categoryId": "household",
+    "name": {
+      "bn": "বালতির মগ",
+      "en": "Bath mug / scoop",
+      "ar": "مغرفة / كوب للحمام"
+    },
+    "requirement": "required",
+    "purchaseLocation": "before-travel",
+    "source": {
+      "page": [7],
+      "originalText": "–বালতির মগ✅",
+      "originalMarkers": ["✅"],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "hh-spoon",
+    "categoryId": "household",
+    "name": {
+      "bn": "চামচ",
+      "en": "Spoons",
+      "ar": "ملاعق"
+    },
+    "requirement": "required",
+    "purchaseLocation": "undetermined",
+    "source": {
+      "page": [7],
+      "originalText": "–চামচ⬅",
+      "originalMarkers": ["⬅️"],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "hh-small-bowl",
+    "categoryId": "household",
+    "name": {
+      "bn": "ছোট বাটি",
+      "en": "Small bowl",
+      "ar": "وعاء صغير"
+    },
+    "note": {
+      "bn": "প্রয়োজনে",
+      "en": "If needed",
+      "ar": "عند الحاجة"
+    },
+    "requirement": "conditional",
+    "purchaseLocation": "undetermined",
+    "source": {
+      "page": [7],
+      "originalText": "–ছোট বাটি (প্রয়োজনে)",
+      "originalMarkers": [],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "hh-storage-containers",
+    "categoryId": "household",
+    "name": {
+      "bn": "কয়েক সাইজের ডিব্বা, বোয়াম",
+      "en": "Storage boxes & jars (various sizes)",
+      "ar": "علب وبرطمانات تخزين بمقاسات متعددة"
+    },
+    "requirement": "required",
+    "purchaseLocation": "undetermined",
+    "source": {
+      "page": [7],
+      "originalText": "–কয়েক সাইজের ডিব্বা, বোয়াম⬅",
+      "originalMarkers": ["⬅️"],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "hh-plate",
+    "categoryId": "household",
+    "name": {
+      "bn": "প্লেট",
+      "en": "Plates",
+      "ar": "أطباق"
+    },
+    "requirement": "required",
+    "purchaseLocation": "before-travel",
+    "source": {
+      "page": [7],
+      "originalText": "–প্লেট✅",
+      "originalMarkers": ["✅"],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "hh-large-bowl",
+    "categoryId": "household",
+    "name": {
+      "bn": "বোল টাইপের বড় কিছু",
+      "en": "Large serving / mixing bowl",
+      "ar": "وعاء كبير / سلطانية"
+    },
+    "requirement": "required",
+    "purchaseLocation": "undetermined",
+    "source": {
+      "page": [7],
+      "originalText": "–বোল টাইপের বড় কিছু⬅",
+      "originalMarkers": ["⬅️"],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "hh-curry-pan",
+    "categoryId": "household",
+    "name": {
+      "bn": "তরকারির কড়াই",
+      "en": "Cooking pan / wok (Karai)",
+      "ar": "مقلاة عميقة للطبخ"
+    },
+    "requirement": "required",
+    "purchaseLocation": "undetermined",
+    "source": {
+      "page": [7],
+      "originalText": "–তরকারির কড়াই⬅",
+      "originalMarkers": ["⬅️"],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "hh-cooking-pot",
+    "categoryId": "household",
+    "name": {
+      "bn": "রান্নার বড় পাতিল",
+      "en": "Large cooking pot",
+      "ar": "قدر طبخ كبير"
+    },
+    "requirement": "required",
+    "purchaseLocation": "undetermined",
+    "source": {
+      "page": [7],
+      "originalText": "–রান্নার বড় পাতিল⬅",
+      "originalMarkers": ["⬅️"],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "hh-blades",
+    "categoryId": "household",
+    "name": {
+      "bn": "ব্লেড",
+      "en": "Razor blades",
+      "ar": "شفرات حلاقة"
+    },
+    "note": {
+      "bn": "মূল তালিকা অনুযায়ী ব্লেড হাত ব্যাগে রাখা যাবে না, লাগেজে দিতে হবে",
+      "en": "Source note advises packing blades in checked luggage (verify airline rules)",
+      "ar": "تشير الملاحظة الأصلية إلى وضع الشفرات في الأمتعة المسجلة (تحقق من قواعد الطيران)"
+    },
+    "requirement": "required",
+    "purchaseLocation": "before-travel",
+    "source": {
+      "page": [7],
+      "originalText": "–ব্লেড✅",
+      "originalMarkers": ["✅"],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "hh-razor",
+    "categoryId": "household",
+    "name": {
+      "bn": "রেজার",
+      "en": "Razor handle",
+      "ar": "ماكينة حلاقة يدوية"
+    },
+    "requirement": "required",
+    "purchaseLocation": "before-travel",
+    "source": {
+      "page": [7],
+      "originalText": "–রেজার✅",
+      "originalMarkers": ["✅"],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "hh-small-comb",
+    "categoryId": "household",
+    "name": {
+      "bn": "ছোট চিরুনি",
+      "en": "Small comb",
+      "ar": "مشط صغير"
+    },
+    "requirement": "required",
+    "purchaseLocation": "before-travel",
+    "source": {
+      "page": [7],
+      "originalText": "–ছোট চিরুনি✅",
+      "originalMarkers": ["✅"],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "hh-hangers",
+    "categoryId": "household",
+    "name": {
+      "bn": "হ্যাঙ্গার",
+      "en": "Clothes hangers",
+      "ar": "علاقات ملابس"
+    },
+    "requirement": "required",
+    "purchaseLocation": "before-travel",
+    "source": {
+      "page": [8],
+      "originalText": "–হ্যাঙ্গার✅",
+      "originalMarkers": ["✅"],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "hh-clips",
+    "categoryId": "household",
+    "name": {
+      "bn": "ক্লিপ",
+      "en": "Clothes pegs / clips",
+      "ar": "مشابك غسيل"
+    },
+    "requirement": "required",
+    "purchaseLocation": "before-travel",
+    "source": {
+      "page": [8],
+      "originalText": "–ক্লিপ✅",
+      "originalMarkers": ["✅"],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "hh-detergent-powder",
+    "categoryId": "household",
+    "name": {
+      "bn": "ডিটারজেন্ট পাউডার",
+      "en": "Laundry detergent powder",
+      "ar": "مسحوق غسيل"
+    },
+    "requirement": "optional",
+    "purchaseLocation": "before-travel",
+    "source": {
+      "page": [8],
+      "originalText": "–ডিটারজেন্ট পাউডার (optional)✅",
+      "originalMarkers": ["✅"],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "hh-toothbrushes",
+    "categoryId": "household",
+    "name": {
+      "bn": "ব্রাশ",
+      "en": "Toothbrushes",
+      "ar": "فرش أسنان"
+    },
+    "quantity": {
+      "bn": "৩/৪ পিস",
+      "en": "3–4 pieces",
+      "ar": "3–4 قطع"
+    },
+    "requirement": "required",
+    "purchaseLocation": "before-travel",
+    "source": {
+      "page": [8],
+      "originalText": "–ব্রাশ ৩/৪ পিস ✅",
+      "originalMarkers": ["✅"],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "hh-toothpaste",
+    "categoryId": "household",
+    "name": {
+      "bn": "পেস্ট",
+      "en": "Toothpaste",
+      "ar": "معجون أسنان"
+    },
+    "note": {
+      "bn": "পরিমাণ মতো",
+      "en": "Appropriate amount",
+      "ar": "بكمية مناسبة"
+    },
+    "requirement": "required",
+    "purchaseLocation": "before-travel",
+    "source": {
+      "page": [8],
+      "originalText": "–পেস্ট (পরিমাণ মতো)✅",
+      "originalMarkers": ["✅"],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "hh-soap",
+    "categoryId": "household",
+    "name": {
+      "bn": "সাবান (গোসল, কাপড় ধোয়া)",
+      "en": "Soap (bathing & laundry)",
+      "ar": "صابون (للاستحمام والغسيل)"
+    },
+    "requirement": "required",
+    "purchaseLocation": "before-travel",
+    "source": {
+      "page": [8],
+      "originalText": "–সাবান (গোসল, কাপড় ধোয়া)✅",
+      "originalMarkers": ["✅"],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "hh-soap-case",
+    "categoryId": "household",
+    "name": {
+      "bn": "সাবান কেইস",
+      "en": "Soap case",
+      "ar": "علبة صابون"
+    },
+    "requirement": "required",
+    "purchaseLocation": "before-travel",
+    "source": {
+      "page": [8],
+      "originalText": "–সাবান কেইস✅",
+      "originalMarkers": ["✅"],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "hh-cutting-board",
+    "categoryId": "household",
+    "name": {
+      "bn": "তরকারি কাটার পাত",
+      "en": "তরকারি কাটার পাত [Needs review]",
+      "ar": "তরকারি কাটার পাত [قيد المراجعة]"
+    },
+    "requirement": "required",
+    "purchaseLocation": "before-travel",
+    "source": {
+      "page": [8],
+      "originalText": "–তরকারি কাটার পাত✅",
+      "originalMarkers": ["✅"],
+      "verificationStatus": "needs-review"
+    },
+    "active": true
+  },
+  {
+    "id": "hh-shampoo-facewash",
+    "categoryId": "household",
+    "name": {
+      "bn": "শ্যাম্পু, ফেইস ওয়াস",
+      "en": "Shampoo & face wash",
+      "ar": "شامبو وغسول وجه"
+    },
+    "requirement": "required",
+    "purchaseLocation": "before-travel",
+    "source": {
+      "page": [8],
+      "originalText": "–শ্যাম্পু, ফেইস ওয়াস✅",
+      "originalMarkers": ["✅"],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "hh-conditioner",
+    "categoryId": "household",
+    "name": {
+      "bn": "কন্ডিশনার",
+      "en": "Hair conditioner",
+      "ar": "بلسم شعر"
+    },
+    "requirement": "required",
+    "purchaseLocation": "before-travel",
+    "source": {
+      "page": [8],
+      "originalText": "–কন্ডিশনার✅",
+      "originalMarkers": ["✅"],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "hh-meril",
+    "categoryId": "household",
+    "name": {
+      "bn": "মেরিল",
+      "en": "মেরিল [Needs review]",
+      "ar": "মেরিল [قيد المراجعة]"
+    },
+    "requirement": "required",
+    "purchaseLocation": "undetermined",
+    "source": {
+      "page": [8],
+      "originalText": "–মেরিল⬅",
+      "originalMarkers": ["⬅️"],
+      "verificationStatus": "needs-review"
+    },
+    "active": true
+  },
+  {
+    "id": "hh-lotion-cream",
+    "categoryId": "household",
+    "name": {
+      "bn": "লোশন, ক্রিম",
+      "en": "Lotion & cream",
+      "ar": "لوشن وكريم"
+    },
+    "requirement": "required",
+    "purchaseLocation": "undetermined",
+    "source": {
+      "page": [8],
+      "originalText": "–লোশন, ক্রিম⬅",
+      "originalMarkers": ["⬅️"],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "hh-tissue",
+    "categoryId": "household",
+    "name": {
+      "bn": "টিস্যু",
+      "en": "Tissue paper",
+      "ar": "مناديل ورقية"
+    },
+    "requirement": "required",
+    "purchaseLocation": "before-travel",
+    "source": {
+      "page": [8],
+      "originalText": "–টিস্যু✅",
+      "originalMarkers": ["✅"],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "hh-hair-clipper",
+    "categoryId": "household",
+    "name": {
+      "bn": "চুল কাঁটা মেশিন",
+      "en": "Hair clipper / trimmer",
+      "ar": "ماكينة قص شعر كهربائية"
+    },
+    "requirement": "required",
+    "purchaseLocation": "undetermined",
+    "source": {
+      "page": [8],
+      "originalText": "_চুল কাঁটা মেশিন",
+      "originalMarkers": [],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "med-ors",
+    "categoryId": "medicine",
+    "name": {
+      "bn": "খাওয়ার স্যালাইন (ওর, টেস্টি)",
+      "en": "Oral rehydration saline (OR / Tasty)",
+      "ar": "محلول معالجة الجفاف عن طريق الفم"
+    },
+    "note": {
+      "bn": "তথ্যমূলক তালিকা — চিকিৎসক বা ফার্মাসিস্টের পরামর্শ নিন",
+      "en": "Informational record only — consult a qualified doctor or pharmacist",
+      "ar": "سجل معلوماتي فقط — استشر طبيبًا أو صيدليًا مؤهلًا"
+    },
+    "requirement": "required",
+    "purchaseLocation": "before-travel",
+    "source": {
+      "page": [8],
+      "originalText": "–খাওয়ার স্যালাইন (ওর, টেস্টি)⬅",
+      "originalMarkers": ["⬅️"],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "med-paracetamol",
+    "categoryId": "medicine",
+    "name": {
+      "bn": "প্যারাসিটামল (নাপা, এক্সট্রা)",
+      "en": "Paracetamol (Napa, Extra)",
+      "ar": "باراسيتامول (نابا / إكسترا)"
+    },
+    "note": {
+      "bn": "তথ্যমূলক তালিকা — চিকিৎসক বা ফার্মাসিস্টের পরামর্শ নিন",
+      "en": "Informational record only — consult a qualified doctor or pharmacist",
+      "ar": "سجل معلوماتي فقط — استشر طبيبًا أو صيدليًا مؤهلًا"
+    },
+    "requirement": "required",
+    "purchaseLocation": "before-travel",
+    "source": {
+      "page": [8],
+      "originalText": "–প্যারাসিটামল (নাপা, এক্সট্রা)⬅",
+      "originalMarkers": ["⬅️"],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "med-flagyl",
+    "categoryId": "medicine",
+    "name": {
+      "bn": "ফ্ল্যাজিল",
+      "en": "Flagyl (as listed in source PDF)",
+      "ar": "فلاجيل (كما ورد في القائمة الأصلية)"
+    },
+    "note": {
+      "bn": "তথ্যমূলক তালিকা — চিকিৎসক বা ফার্মাসিস্টের পরামর্শ নিন",
+      "en": "Informational record only — consult a qualified doctor or pharmacist",
+      "ar": "سجل معلوماتي فقط — استشر طبيبًا أو صيدليًا مؤهلًا"
+    },
+    "requirement": "required",
+    "purchaseLocation": "before-travel",
+    "source": {
+      "page": [8],
+      "originalText": "–ফ্ল্যাজিল⬅",
+      "originalMarkers": ["⬅️"],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "med-gas-tablet",
+    "categoryId": "medicine",
+    "name": {
+      "bn": "গ্যাসের ট্যাবলেট",
+      "en": "Acidity / gastric relief tablets",
+      "ar": "أقراص للحموضة والغازات"
+    },
+    "note": {
+      "bn": "তথ্যমূলক তালিকা — চিকিৎসক বা ফার্মাসিস্টের পরামর্শ নিন",
+      "en": "Informational record only — consult a qualified doctor or pharmacist",
+      "ar": "سجل معلوماتي فقط — استشر طبيبًا أو صيدليًا مؤهلًا"
+    },
+    "requirement": "required",
+    "purchaseLocation": "before-travel",
+    "source": {
+      "page": [9],
+      "originalText": "–গ্যাসের ট্যাবলেট⬅",
+      "originalMarkers": ["⬅️"],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "med-homeo",
+    "categoryId": "medicine",
+    "name": {
+      "bn": "হোমিও ঔষধ",
+      "en": "Homeopathic medicine",
+      "ar": "أدوية مثلية (هوميوباثي)"
+    },
+    "note": {
+      "bn": "তথ্যমূলক তালিকা — চিকিৎসক বা ফার্মাসিস্টের পরামর্শ নিন",
+      "en": "Informational record only — consult a qualified doctor or pharmacist",
+      "ar": "سجل معلوماتي فقط — استشر طبيبًا أو صيدليًا مؤهلًا"
+    },
+    "requirement": "required",
+    "purchaseLocation": "before-travel",
+    "source": {
+      "page": [9],
+      "originalText": "–হোমিও ঔষধ⬅",
+      "originalMarkers": ["⬅️"],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "med-savlon",
+    "categoryId": "medicine",
+    "name": {
+      "bn": "স্যাভলন",
+      "en": "Savlon antiseptic",
+      "ar": "مطهر سافلون"
+    },
+    "note": {
+      "bn": "তথ্যমূলক তালিকা — চিকিৎসক বা ফার্মাসিস্টের পরামর্শ নিন",
+      "en": "Informational record only — consult a qualified doctor or pharmacist",
+      "ar": "سجل معلوماتي فقط — استشر طبيبًا أو صيدليًا مؤهلًا"
+    },
+    "requirement": "required",
+    "purchaseLocation": "before-travel",
+    "source": {
+      "page": [9],
+      "originalText": "–স্যাভলন",
+      "originalMarkers": [],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "med-bandage",
+    "categoryId": "medicine",
+    "name": {
+      "bn": "অনটাইম ব্যান্ডেজ",
+      "en": "Adhesive bandages",
+      "ar": "ضمادات لاصقة"
+    },
+    "note": {
+      "bn": "তথ্যমূলক তালিকা — চিকিৎসক বা ফার্মাসিস্টের পরামর্শ নিন",
+      "en": "Informational record only — consult a qualified doctor or pharmacist",
+      "ar": "سجل معلوماتي فقط — استشر طبيبًا أو صيدليًا مؤهلًا"
+    },
+    "requirement": "required",
+    "purchaseLocation": "before-travel",
+    "source": {
+      "page": [9],
+      "originalText": "–অনটাইম ব্যান্ডেজ",
+      "originalMarkers": [],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "med-moov",
+    "categoryId": "medicine",
+    "name": {
+      "bn": "Moov মলম",
+      "en": "Moov pain-relief ointment",
+      "ar": "مرهم موف لتخفيف الألم"
+    },
+    "note": {
+      "bn": "তথ্যমূলক তালিকা — চিকিৎসক বা ফার্মাসিস্টের পরামর্শ নিন",
+      "en": "Informational record only — consult a qualified doctor or pharmacist",
+      "ar": "سجل معلوماتي فقط — استشر طبيبًا أو صيدليًا مؤهلًا"
+    },
+    "requirement": "required",
+    "purchaseLocation": "before-travel",
+    "source": {
+      "page": [9],
+      "originalText": "–Moov মলম",
+      "originalMarkers": [],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  }
+]

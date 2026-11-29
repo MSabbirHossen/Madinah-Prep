@@ -1,0 +1,83 @@
+[
+  {
+    "id": "essentials",
+    "order": 1,
+    "name": {
+      "en": "Essentials",
+      "bn": "প্রয়োজনীয় জিনিস",
+      "ar": "الأساسيات"
+    }
+  },
+  {
+    "id": "documents",
+    "order": 2,
+    "name": {
+      "en": "Documents",
+      "bn": "কাগজপত্র",
+      "ar": "الوثائق"
+    }
+  },
+  {
+    "id": "books",
+    "order": 3,
+    "name": {
+      "en": "Books",
+      "bn": "বইপত্র",
+      "ar": "الكتب"
+    }
+  },
+  {
+    "id": "clothing",
+    "order": 4,
+    "name": {
+      "en": "Clothing",
+      "bn": "পোশাক-পরিচ্ছদ",
+      "ar": "الملابس"
+    }
+  },
+  {
+    "id": "stationery",
+    "order": 5,
+    "name": {
+      "en": "Stationery",
+      "bn": "পড়াশোনার সামগ্রী",
+      "ar": "الأدوات الدراسية"
+    }
+  },
+  {
+    "id": "electronics",
+    "order": 6,
+    "name": {
+      "en": "Electronics",
+      "bn": "ইলেকট্রনিকস",
+      "ar": "الإلكترونيات"
+    }
+  },
+  {
+    "id": "food",
+    "order": 7,
+    "name": {
+      "en": "Food & Spices",
+      "bn": "খাবার ও মসলাপাতি",
+      "ar": "الطعام والتوابل"
+    }
+  },
+  {
+    "id": "household",
+    "order": 8,
+    "name": {
+      "en": "Household & Personal Care",
+      "bn": "ঘরোয়া সামগ্রী ও ব্যক্তিগত পরিচর্যা",
+      "ar": "الأدوات المنزلية والعناية الشخصية"
+    }
+  },
+  {
+    "id": "medicine",
+    "order": 9,
+    "name": {
+      "en": "Medical Supplies",
+      "bn": "ঔষধপত্র ও প্রাথমিক চিকিৎসা",
+      "ar": "المستلزمات الطبية"
+    }
+  }
+]

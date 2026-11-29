@@ -1,0 +1,28 @@
+{
+  "catalogVersion": "1.0.0",
+  "schemaVersion": 1,
+  "lastReviewed": "2026-11-30",
+  "sourceDocument": {
+    "filename": "মদিনা-বাজার.pdf",
+    "titleBn": "বাজারের তালিকা",
+    "pageCount": 9,
+    "checkmarksPolicy": "Source PDF checkmarks are historical metadata only and never pre-check user items."
+  },
+  "markers": {
+    "SA": "Clarified: item can or should be purchased in Saudi Arabia.",
+    "H/B": "Unresolved: unknown source marker preserved verbatim.",
+    "H": "Unresolved: unknown source marker preserved verbatim.",
+    "B": "Unresolved: unknown source marker preserved verbatim.",
+    "⬅️": "Unresolved: unknown source marker preserved verbatim."
+  },
+  "sourceNotes": {
+    "baggage": {
+      "page": 9,
+      "originalText": "বিঃদ্র: তেল, মধু বা লিকুইড জাতীয় কিছু এবং ছুরি, ব্লেড, এ জাতীয় জিনিসগুলো হাত ব্যাগে রাখা যাবে না, এগুলো লাগেজে ঢোকাতে হবে।",
+      "attribution": "Source PDF note only — always check current airline, airport, and route regulations."
+    },
+    "medical": {
+      "attribution": "Informational record from source checklist only, not medical advice. Consult a qualified doctor or pharmacist."
+    }
+  }
+}
