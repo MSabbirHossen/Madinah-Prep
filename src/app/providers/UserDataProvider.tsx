@@ -206,6 +206,15 @@ export function UserDataProvider({ children }: { children: ReactNode }) {
     }));
   };
 
+  const replaceUserData = (nextData: UserData) => {
+    const normalized: UserData = {
+      ...nextData,
+      updatedAt: new Date().toISOString(),
+    };
+    setUserData(normalized);
+    saveUserData(normalized);
+  };
+
   return (
     <UserDataContext.Provider
       value={{
@@ -219,6 +228,7 @@ export function UserDataProvider({ children }: { children: ReactNode }) {
         updateCustomItem,
         toggleCustomItem,
         deleteCustomItem,
+        replaceUserData,
       }}
     >
       <AppPreferencesContext.Provider
