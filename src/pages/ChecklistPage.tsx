@@ -342,6 +342,25 @@ export function ChecklistPage() {
           <p className="mt-1 text-sm text-slate-600 dark:text-slate-400">
             {t("checklist.emptyDescription")}
           </p>
+          {(selectedCategory !== "all" ||
+            searchQuery.trim().length > 0 ||
+            requirementFilter !== "all" ||
+            statusFilter !== "all" ||
+            locationFilter !== "all") && (
+            <button
+              type="button"
+              onClick={() => {
+                handleCategoryChange("all");
+                setSearchQuery("");
+                setRequirementFilter("all");
+                setStatusFilter("all");
+                setLocationFilter("all");
+              }}
+              className="mt-4 rounded-lg border border-slate-300 bg-white px-3 py-1.5 text-xs font-medium text-slate-700 hover:bg-slate-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200 dark:hover:bg-slate-700"
+            >
+              {t("checklist.actions.resetFilters")}
+            </button>
+          )}
         </div>
       ) : (
         <div className="space-y-6">

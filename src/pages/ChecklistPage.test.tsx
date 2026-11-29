@@ -85,4 +85,18 @@ describe("ChecklistPage Core Tracker", () => {
     expect(screen.getByText("Informational Medical List Only")).toBeInTheDocument();
     expect(screen.getByText("Source PDF Baggage Note")).toBeInTheDocument();
   });
+
+  it("offers a reset filters action when search returns no matches", async () => {
+    const user = userEvent.setup();
+    renderChecklist();
+
+    const searchInput = screen.getByLabelText("Search items");
+    await user.type(searchInput, "zzz-no-such-item-xyz");
+
+    expect(screen.getByRole("heading", { name: "No matching items" })).toBeInTheDocument();
+    await user.click(screen.getByRole("button", { name: "Reset filters" }));
+
+    expect(screen.queryByRole("heading", { name: "No matching items" })).not.toBeInTheDocument();
+    expect(screen.getByText("Passport-size photos")).toBeInTheDocument();
+  });
 });
