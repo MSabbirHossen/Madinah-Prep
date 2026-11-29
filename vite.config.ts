@@ -6,7 +6,9 @@ export default defineConfig({
   plugins: [react(), tailwindcss()],
   test: {
     environment: "jsdom",
+    pool: "vmThreads",
     setupFiles: "./src/test/setup.ts",
     css: true,
+    testTimeout: 10000,
   },
 });

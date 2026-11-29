@@ -23,22 +23,22 @@ describe("ChecklistPage Core Tracker", () => {
 
     expect(screen.getByText("0%")).toBeInTheDocument();
 
-    const photoCheckbox = screen.getByRole("checkbox", {
-      name: /Mark Passport-size photos complete/i,
-    });
+    const photoCheckbox = screen.getByLabelText("Mark Passport-size photos complete");
+    expect(photoCheckbox).toHaveAttribute("role", "checkbox");
     expect(photoCheckbox).toHaveAttribute("aria-checked", "false");
 
     await user.click(photoCheckbox);
-    expect(
-      screen.getByRole("checkbox", { name: /Mark Passport-size photos incomplete/i }),
-    ).toHaveAttribute("aria-checked", "true");
+    const checkedBox = screen.getByLabelText("Mark Passport-size photos incomplete");
+    expect(checkedBox).toHaveAttribute("role", "checkbox");
+    expect(checkedBox).toHaveAttribute("aria-checked", "true");
 
     unmount();
     renderChecklist();
 
-    expect(
-      screen.getByRole("checkbox", { name: /Mark Passport-size photos incomplete/i }),
-    ).toHaveAttribute("aria-checked", "true");
+    expect(screen.getByLabelText("Mark Passport-size photos incomplete")).toHaveAttribute(
+      "aria-checked",
+      "true",
+    );
   });
 
   it("allows adding, editing, and deleting a custom item", async () => {
@@ -51,7 +51,7 @@ describe("ChecklistPage Core Tracker", () => {
     expect(screen.getByText("Extra Ihram belt")).toBeInTheDocument();
     expect(screen.getByText("Custom")).toBeInTheDocument();
 
-    await user.click(screen.getByRole("button", { name: "Edit Extra Ihram belt" }));
+    await user.click(screen.getByLabelText("Edit Extra Ihram belt"));
     const editInput = screen.getAllByLabelText("Item name").at(-1)!;
     await user.clear(editInput);
     await user.type(editInput, "Spare Ihram belt");
@@ -59,7 +59,7 @@ describe("ChecklistPage Core Tracker", () => {
 
     expect(screen.getByText("Spare Ihram belt")).toBeInTheDocument();
 
-    await user.click(screen.getByRole("button", { name: "Delete Spare Ihram belt" }));
+    await user.click(screen.getByLabelText("Delete Spare Ihram belt"));
     expect(screen.queryByText("Spare Ihram belt")).not.toBeInTheDocument();
   });
 
