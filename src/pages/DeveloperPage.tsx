@@ -42,15 +42,18 @@ export function DeveloperPage() {
             <dt className="text-sm font-medium text-slate-600 dark:text-slate-400">
               {t(`developer.${key}`)}
             </dt>
-            <dd className="text-sm">
+            <dd className="min-w-0 text-sm">
               <a
                 href={href}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-1.5 font-medium text-blue-600 hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600 dark:text-blue-400"
+                className="inline-flex max-w-full items-center gap-1.5 break-all font-medium text-blue-600 hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600 dark:text-blue-400"
               >
                 <span>{href}</span>
-                <ExternalLink className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+                <ExternalLink
+                  className="h-3.5 w-3.5 shrink-0 rtl:-scale-x-100"
+                  aria-hidden="true"
+                />
               </a>
             </dd>
           </div>

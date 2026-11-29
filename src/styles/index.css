@@ -7,6 +7,11 @@
     scroll-behavior: smooth;
   }
 
+  html[lang="bn"],
+  html[lang="ar"] {
+    line-height: 1.65;
+  }
+
   @media (prefers-reduced-motion: reduce) {
     html {
       scroll-behavior: auto;
