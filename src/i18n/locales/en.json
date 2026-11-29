@@ -9,6 +9,7 @@
     "skipToContent": "Skip to main content",
     "dashboard": "Dashboard",
     "checklist": "Checklist",
+    "settings": "Settings",
     "developer": "Developer"
   },
   "controls": {
@@ -150,6 +151,14 @@
       "unsupported-version": "This backup version is not supported.",
       "invalid-schema": "Invalid backup format. Please select a valid Madinah Prep JSON backup."
     }
+  },
+  "settings": {
+    "title": "Settings & Backup",
+    "subtitle": "Manage your local preferences and portable JSON backups.",
+    "preferencesTitle": "Language & Theme",
+    "preferencesDescription": "Your display language and theme preference are saved locally in this browser.",
+    "backupTitle": "Backup & Restore",
+    "backupDescription": "Export a portable JSON backup of your personal progress or restore from a previously exported file."
   },
   "developer": {
     "title": "Developer Information",
