@@ -56,16 +56,27 @@ describe("AppRoutes & Foundation Shell", () => {
     );
   });
 
-  it("renders strictly supplied developer info at /developer", () => {
-    renderAtRoute("/developer");
+  it("renders strictly supplied developer info and clickable platform tiles at /developer", () => {
+    const { container } = renderAtRoute("/developer");
     expect(screen.getByText("Md. Sabbir Hossen")).toBeInTheDocument();
     expect(screen.getByText("Junior MERN Stack Developer")).toBeInTheDocument();
-    expect(screen.getByRole("link", { name: /msabbirhossen\.github\.io/i })).toBeInTheDocument();
-    expect(screen.getByRole("link", { name: /github\.com\/MSabbirHossen/i })).toBeInTheDocument();
-    expect(
-      screen.getByRole("link", { name: /linkedin\.com\/in\/sabb1rhossen/i }),
-    ).toBeInTheDocument();
-    expect(screen.queryByText(/@/)).not.toBeInTheDocument();
+
+    const expectedTiles: Array<[string, string]> = [
+      ["Telegram", "https://t.me/sabb1rhossen"],
+      ["WhatsApp", "https://wa.me/+8801773511874"],
+      ["Email", "mailto:mshossen724@gmail.com"],
+      ["Portfolio", "https://msabbirhossen.github.io"],
+      ["GitHub", "https://github.com/MSabbirHossen"],
+      ["YouTube", "https://youtube.com/@sabb1rhossen"],
+      ["Facebook", "https://web.facebook.com/sabb1rhossen/"],
+      ["LinkedIn", "https://www.linkedin.com/in/sabb1rhossen/"],
+      ["Discord", "https://discord.com/users/1330872545330860154"],
+    ];
+
+    for (const [name, href] of expectedTiles) {
+      expect(screen.getByRole("link", { name })).toHaveAttribute("href", href);
+    }
+    expect(container.querySelectorAll("main a svg")).toHaveLength(17);
   });
 
   it("renders localized not-found page on unknown routes", () => {
