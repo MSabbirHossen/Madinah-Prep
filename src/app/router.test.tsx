@@ -17,7 +17,7 @@ function renderAtRoute(initialEntry: string) {
 }
 
 describe("AppRoutes & Foundation Shell", () => {
-  it("supports free-text onboarding display name entry and later editing at /", async () => {
+  it("supports free-text onboarding display name entry at / and editing in /settings", async () => {
     const user = userEvent.setup();
     renderAtRoute("/");
 
@@ -28,13 +28,17 @@ describe("AppRoutes & Foundation Shell", () => {
     await user.click(screen.getByRole("button", { name: "Save name" }));
 
     expect(screen.getByRole("heading", { name: "Assalamu Alaikum, Tariq" })).toBeInTheDocument();
+    expect(screen.queryByRole("button", { name: "Edit name" })).not.toBeInTheDocument();
 
+    await user.click(screen.getByRole("link", { name: "Settings" }));
     await user.click(screen.getByRole("button", { name: "Edit name" }));
     const editField = screen.getByLabelText("Display name");
     await user.clear(editField);
     await user.type(editField, "Tariqul Islam");
     await user.click(screen.getByRole("button", { name: "Save name" }));
 
+    expect(screen.getByText("Tariqul Islam")).toBeInTheDocument();
+    await user.click(screen.getByRole("link", { name: "Dashboard" }));
     expect(
       screen.getByRole("heading", { name: "Assalamu Alaikum, Tariqul Islam" }),
     ).toBeInTheDocument();

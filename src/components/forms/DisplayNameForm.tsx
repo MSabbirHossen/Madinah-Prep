@@ -3,18 +3,21 @@ import { useState, type FormEvent } from "react";
 import { useTranslation } from "react-i18next";
 import { useUserData } from "../../hooks/useUserData";
 
-export function DisplayNameForm() {
+interface DisplayNameFormProps {
+  mode?: "dashboard" | "settings";
+}
+
+export function DisplayNameForm({ mode = "dashboard" }: DisplayNameFormProps) {
   const { t } = useTranslation();
   const { userData, setDisplayName } = useUserData();
-  const [isEditing, setIsEditing] = useState(() => userData.displayName.trim().length === 0);
-  const [draftName, setDraftName] = useState(userData.displayName);
-
   const hasSavedName = userData.displayName.trim().length > 0;
+  const [isEditing, setIsEditing] = useState(() => mode === "dashboard" && !hasSavedName);
+  const [draftName, setDraftName] = useState(userData.displayName);
 
   const handleSubmit = (event: FormEvent) => {
     event.preventDefault();
     setDisplayName(draftName);
-    if (draftName.trim().length > 0) {
+    if (draftName.trim().length > 0 || mode === "settings") {
       setIsEditing(false);
     }
   };
@@ -24,22 +27,22 @@ export function DisplayNameForm() {
     setIsEditing(true);
   };
 
-  if (!isEditing && hasSavedName) {
+  if (mode === "settings" && !isEditing) {
     return (
       <div className="flex flex-wrap items-center justify-between gap-3">
         <div>
-          <h1 className="text-2xl font-semibold tracking-tight text-slate-900 dark:text-slate-100">
-            {t("onboarding.greeting", { name: userData.displayName })}
-          </h1>
+          <h2 className="text-base font-semibold text-slate-900 dark:text-slate-100">
+            {t("onboarding.nameLabel")}
+          </h2>
           <p className="mt-1 text-sm text-slate-600 dark:text-slate-300">
-            {t("dashboard.subtitle")}
+            {hasSavedName ? userData.displayName : t("onboarding.anonymousGreeting")}
           </p>
         </div>
 
         <button
           type="button"
           onClick={handleStartEdit}
-          className="no-print inline-flex items-center gap-1.5 rounded-lg border border-slate-300 bg-white px-3 py-1.5 text-sm font-medium text-slate-700 transition-colors hover:bg-slate-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200 dark:hover:bg-slate-700"
+          className="inline-flex items-center gap-1.5 rounded-lg border border-slate-300 bg-white px-3 py-1.5 text-sm font-medium text-slate-700 transition-colors hover:bg-slate-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200 dark:hover:bg-slate-700"
         >
           <Pencil className="h-3.5 w-3.5" aria-hidden="true" />
           <span>{t("onboarding.editName")}</span>
@@ -48,15 +51,34 @@ export function DisplayNameForm() {
     );
   }
 
+  if (mode === "dashboard" && !isEditing && hasSavedName) {
+    return (
+      <div>
+        <h1 className="text-2xl font-semibold tracking-tight text-slate-900 dark:text-slate-100">
+          {t("onboarding.greeting", { name: userData.displayName })}
+        </h1>
+        <p className="mt-1 text-sm text-slate-600 dark:text-slate-300">{t("dashboard.subtitle")}</p>
+      </div>
+    );
+  }
+
   return (
     <div className="space-y-4">
       <div>
-        <h1 className="text-2xl font-semibold tracking-tight text-slate-900 dark:text-slate-100">
-          {hasSavedName ? t("onboarding.editName") : t("onboarding.welcomeTitle")}
-        </h1>
-        <p className="mt-1 max-w-2xl text-sm text-slate-600 dark:text-slate-300">
-          {t("onboarding.welcomeSubtitle")}
-        </p>
+        {mode === "settings" ? (
+          <h2 className="text-base font-semibold text-slate-900 dark:text-slate-100">
+            {t("onboarding.editName")}
+          </h2>
+        ) : (
+          <>
+            <h1 className="text-2xl font-semibold tracking-tight text-slate-900 dark:text-slate-100">
+              {t("onboarding.welcomeTitle")}
+            </h1>
+            <p className="mt-1 max-w-2xl text-sm text-slate-600 dark:text-slate-300">
+              {t("onboarding.welcomeSubtitle")}
+            </p>
+          </>
+        )}
       </div>
 
       <form onSubmit={handleSubmit} className="flex flex-wrap items-end gap-3">
@@ -84,7 +106,7 @@ export function DisplayNameForm() {
           >
             {t("onboarding.saveName")}
           </button>
-          {hasSavedName && (
+          {(hasSavedName || mode === "settings") && (
             <button
               type="button"
               onClick={() => setIsEditing(false)}
