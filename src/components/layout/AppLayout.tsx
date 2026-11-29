@@ -1,6 +1,6 @@
-import { CheckSquare, Compass, LayoutDashboard, User } from "lucide-react";
+import { CheckSquare, Compass, LayoutDashboard, Settings, User } from "lucide-react";
 import { useTranslation } from "react-i18next";
-import { NavLink, Outlet } from "react-router";
+import { Link, NavLink, Outlet } from "react-router";
 import { useAppPreferences } from "../../hooks/useAppPreferences";
 import type { Language, ThemePreference } from "../../types";
 
@@ -29,8 +29,11 @@ export function AppLayout() {
         {t("nav.skipToContent")}
       </a>
       <header className="no-print border-b border-slate-200 bg-white/90 backdrop-blur dark:border-slate-800 dark:bg-slate-900/90">
-        <div className="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-4 px-4 py-3 sm:px-6">
-          <div className="flex min-w-0 items-center gap-3">
+        <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-3 px-4 py-3 sm:px-6">
+          <Link
+            to="/"
+            className="flex min-w-0 items-center gap-3 rounded-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600"
+          >
             <span className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-blue-600 text-white">
               <Compass className="h-5 w-5" aria-hidden="true" />
             </span>
@@ -38,13 +41,35 @@ export function AppLayout() {
               <p className="truncate text-base font-semibold text-slate-900 dark:text-slate-100">
                 {t("app.name")}
               </p>
-              <p className="truncate text-xs text-slate-600 dark:text-slate-400">
+              <p className="hidden truncate text-xs text-slate-600 sm:block dark:text-slate-400">
                 {t("app.tagline")}
               </p>
             </div>
-          </div>
+          </Link>
 
-          <div className="flex flex-wrap items-center gap-2">
+          <nav
+            aria-label={t("nav.mainLabel")}
+            className="order-3 flex w-full flex-wrap items-center gap-1.5 lg:order-2 lg:w-auto"
+          >
+            <NavLink to="/" end className={navLinkClass}>
+              <LayoutDashboard className="h-4 w-4" aria-hidden="true" />
+              <span>{t("nav.dashboard")}</span>
+            </NavLink>
+            <NavLink to="/checklist" className={navLinkClass}>
+              <CheckSquare className="h-4 w-4" aria-hidden="true" />
+              <span>{t("nav.checklist")}</span>
+            </NavLink>
+            <NavLink to="/settings" className={navLinkClass}>
+              <Settings className="h-4 w-4" aria-hidden="true" />
+              <span>{t("nav.settings")}</span>
+            </NavLink>
+            <NavLink to="/developer" className={navLinkClass}>
+              <User className="h-4 w-4" aria-hidden="true" />
+              <span>{t("nav.developer")}</span>
+            </NavLink>
+          </nav>
+
+          <div className="order-2 flex flex-wrap items-center gap-2 lg:order-3">
             <label className="sr-only" htmlFor="language-select">
               {t("controls.languageLabel")}
             </label>
@@ -80,24 +105,6 @@ export function AppLayout() {
             </select>
           </div>
         </div>
-
-        <nav
-          aria-label={t("nav.mainLabel")}
-          className="mx-auto flex max-w-5xl flex-wrap items-center gap-2 border-t border-slate-100 px-4 py-2 sm:px-6 dark:border-slate-800/80"
-        >
-          <NavLink to="/" end className={navLinkClass}>
-            <LayoutDashboard className="h-4 w-4" aria-hidden="true" />
-            <span>{t("nav.dashboard")}</span>
-          </NavLink>
-          <NavLink to="/checklist" className={navLinkClass}>
-            <CheckSquare className="h-4 w-4" aria-hidden="true" />
-            <span>{t("nav.checklist")}</span>
-          </NavLink>
-          <NavLink to="/developer" className={navLinkClass}>
-            <User className="h-4 w-4" aria-hidden="true" />
-            <span>{t("nav.developer")}</span>
-          </NavLink>
-        </nav>
       </header>
 
       <div className="hidden border-b border-slate-300 px-4 py-3 print:block">
@@ -105,12 +112,12 @@ export function AppLayout() {
         <p className="text-xs text-slate-600">{t("app.tagline")}</p>
       </div>
 
-      <main id="main-content" className="mx-auto w-full max-w-5xl flex-1 px-4 py-6 sm:px-6">
+      <main id="main-content" className="mx-auto w-full max-w-6xl flex-1 px-4 py-6 sm:px-6">
         <Outlet />
       </main>
 
       <footer className="no-print border-t border-slate-200 bg-white px-4 py-4 text-xs text-slate-600 sm:px-6 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-400">
-        <div className="mx-auto max-w-5xl">
+        <div className="mx-auto max-w-6xl">
           <p>{t("app.localPrivacyNote")}</p>
         </div>
       </footer>
