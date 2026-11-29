@@ -1,0 +1,108 @@
+import { CheckSquare, Compass, LayoutDashboard, User } from "lucide-react";
+import { useTranslation } from "react-i18next";
+import { NavLink, Outlet } from "react-router";
+import { useAppPreferences } from "../../hooks/useAppPreferences";
+import type { Language, ThemePreference } from "../../types";
+
+const LANGUAGES: Language[] = ["en", "bn", "ar"];
+const THEMES: ThemePreference[] = ["system", "light", "dark"];
+
+export function AppLayout() {
+  const { t } = useTranslation();
+  const { language, theme, setLanguage, setTheme } = useAppPreferences();
+
+  const navLinkClass = ({ isActive }: { isActive: boolean }) =>
+    [
+      "inline-flex items-center gap-2 rounded-lg px-3 py-2 text-sm font-medium transition-colors",
+      "focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600",
+      isActive
+        ? "bg-blue-600 text-white"
+        : "text-slate-700 hover:bg-slate-200/70 dark:text-slate-200 dark:hover:bg-slate-800",
+    ].join(" ");
+
+  return (
+    <div className="flex min-h-screen flex-col bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100">
+      <header className="no-print border-b border-slate-200 bg-white/90 backdrop-blur dark:border-slate-800 dark:bg-slate-900/90">
+        <div className="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-4 px-4 py-3 sm:px-6">
+          <div className="flex min-w-0 items-center gap-3">
+            <span className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-blue-600 text-white">
+              <Compass className="h-5 w-5" aria-hidden="true" />
+            </span>
+            <div className="min-w-0">
+              <p className="truncate text-base font-semibold text-slate-900 dark:text-slate-100">
+                {t("app.name")}
+              </p>
+              <p className="truncate text-xs text-slate-600 dark:text-slate-400">
+                {t("app.tagline")}
+              </p>
+            </div>
+          </div>
+
+          <div className="flex flex-wrap items-center gap-2">
+            <label className="sr-only" htmlFor="language-select">
+              {t("controls.languageLabel")}
+            </label>
+            <select
+              id="language-select"
+              aria-label={t("controls.languageLabel")}
+              value={language}
+              onChange={(event) => setLanguage(event.target.value as Language)}
+              className="rounded-lg border border-slate-300 bg-white px-2.5 py-1.5 text-sm text-slate-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-100"
+            >
+              {LANGUAGES.map((code) => (
+                <option key={code} value={code}>
+                  {t(`controls.languages.${code}`)}
+                </option>
+              ))}
+            </select>
+
+            <label className="sr-only" htmlFor="theme-select">
+              {t("controls.themeLabel")}
+            </label>
+            <select
+              id="theme-select"
+              aria-label={t("controls.themeLabel")}
+              value={theme}
+              onChange={(event) => setTheme(event.target.value as ThemePreference)}
+              className="rounded-lg border border-slate-300 bg-white px-2.5 py-1.5 text-sm text-slate-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-100"
+            >
+              {THEMES.map((mode) => (
+                <option key={mode} value={mode}>
+                  {t(`controls.themes.${mode}`)}
+                </option>
+              ))}
+            </select>
+          </div>
+        </div>
+
+        <nav
+          aria-label={t("nav.mainLabel")}
+          className="mx-auto flex max-w-5xl flex-wrap items-center gap-2 border-t border-slate-100 px-4 py-2 sm:px-6 dark:border-slate-800/80"
+        >
+          <NavLink to="/" end className={navLinkClass}>
+            <LayoutDashboard className="h-4 w-4" aria-hidden="true" />
+            <span>{t("nav.dashboard")}</span>
+          </NavLink>
+          <NavLink to="/checklist" className={navLinkClass}>
+            <CheckSquare className="h-4 w-4" aria-hidden="true" />
+            <span>{t("nav.checklist")}</span>
+          </NavLink>
+          <NavLink to="/developer" className={navLinkClass}>
+            <User className="h-4 w-4" aria-hidden="true" />
+            <span>{t("nav.developer")}</span>
+          </NavLink>
+        </nav>
+      </header>
+
+      <main className="mx-auto w-full max-w-5xl flex-1 px-4 py-6 sm:px-6">
+        <Outlet />
+      </main>
+
+      <footer className="no-print border-t border-slate-200 bg-white px-4 py-4 text-xs text-slate-600 sm:px-6 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-400">
+        <div className="mx-auto max-w-5xl">
+          <p>{t("app.localPrivacyNote")}</p>
+        </div>
+      </footer>
+    </div>
+  );
+}
