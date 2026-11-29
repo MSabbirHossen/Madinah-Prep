@@ -1,4 +1,4 @@
-import { Search } from "lucide-react";
+import { Printer, Search } from "lucide-react";
 import { useMemo, useState } from "react";
 import { useTranslation } from "react-i18next";
 import { useSearchParams } from "react-router";
@@ -8,6 +8,7 @@ import { CustomItemForm } from "../components/forms/CustomItemForm";
 import { catalogCategories, catalogItems } from "../data/catalog";
 import { useAppPreferences } from "../hooks/useAppPreferences";
 import { useUserData } from "../hooks/useUserData";
+import { triggerPrint } from "../services/export/exportService";
 import type { PurchaseLocation, Requirement } from "../types";
 import {
   calculateCategoryProgress,
@@ -171,18 +172,28 @@ export function ChecklistPage() {
               {t("checklist.subtitle")}
             </p>
           </div>
-          <div className="text-end">
-            <p className="text-xl font-semibold text-emerald-700 dark:text-emerald-400">
-              {overallStats.percentage === null
-                ? t("dashboard.notApplicable")
-                : `${overallStats.percentage}%`}
-            </p>
-            <p className="text-xs text-slate-600 dark:text-slate-400">
-              {t("dashboard.completedCount", {
-                completed: overallStats.completed,
-                total: overallStats.total,
-              })}
-            </p>
+          <div className="flex items-center gap-4 text-end">
+            <button
+              type="button"
+              onClick={triggerPrint}
+              className="no-print inline-flex items-center gap-1.5 rounded-lg border border-slate-300 bg-white px-3 py-1.5 text-xs font-medium text-slate-700 transition-colors hover:bg-slate-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200 dark:hover:bg-slate-700"
+            >
+              <Printer className="h-3.5 w-3.5" aria-hidden="true" />
+              <span>{t("exportBackup.printChecklist")}</span>
+            </button>
+            <div>
+              <p className="text-xl font-semibold text-emerald-700 dark:text-emerald-400">
+                {overallStats.percentage === null
+                  ? t("dashboard.notApplicable")
+                  : `${overallStats.percentage}%`}
+              </p>
+              <p className="text-xs text-slate-600 dark:text-slate-400">
+                {t("dashboard.completedCount", {
+                  completed: overallStats.completed,
+                  total: overallStats.total,
+                })}
+              </p>
+            </div>
           </div>
         </div>
 
