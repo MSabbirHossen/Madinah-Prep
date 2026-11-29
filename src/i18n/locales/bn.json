@@ -6,6 +6,7 @@
   },
   "nav": {
     "mainLabel": "প্রধান নেভিগেশন",
+    "skipToContent": "মূল বিষয়বস্তুতে যান",
     "dashboard": "ড্যাশবোর্ড",
     "checklist": "চেকলিস্ট",
     "developer": "ডেভেলপার"
@@ -87,7 +88,8 @@
       "editItem": "{{name}} সম্পাদনা করুন",
       "deleteItem": "{{name}} মুছুন",
       "saveChanges": "সংরক্ষণ",
-      "cancel": "বাতিল"
+      "cancel": "বাতিল",
+      "resetFilters": "ফিল্টার রিসেট করুন"
     },
     "customForm": {
       "heading": "ব্যক্তিগত আইটেম যোগ করুন",

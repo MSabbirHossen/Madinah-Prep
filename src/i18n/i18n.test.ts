@@ -1,4 +1,5 @@
 import { describe, expect, it } from "vitest";
+import { formatMissingKeyFallback } from "./index";
 import ar from "./locales/ar.json";
 import bn from "./locales/bn.json";
 import en from "./locales/en.json";
@@ -40,5 +41,10 @@ describe("i18n locale parity", () => {
         expect((value as string).trim().length, `Empty string for ${key}`).toBeGreaterThan(0);
       }
     }
+  });
+
+  it("formats missing translation keys without exposing raw dot-separated paths", () => {
+    expect(formatMissingKeyFallback("checklist.actions.resetFilters")).toBe("reset Filters");
+    expect(formatMissingKeyFallback("exportBackup.errors.file-too-large")).toBe("file too large");
   });
 });

@@ -6,6 +6,7 @@
   },
   "nav": {
     "mainLabel": "Primary navigation",
+    "skipToContent": "Skip to main content",
     "dashboard": "Dashboard",
     "checklist": "Checklist",
     "developer": "Developer"
@@ -87,7 +88,8 @@
       "editItem": "Edit {{name}}",
       "deleteItem": "Delete {{name}}",
       "saveChanges": "Save",
-      "cancel": "Cancel"
+      "cancel": "Cancel",
+      "resetFilters": "Reset filters"
     },
     "customForm": {
       "heading": "Add Personal Item",

@@ -10,6 +10,11 @@ export const resources = {
   ar: { translation: ar },
 } as const;
 
+export function formatMissingKeyFallback(key: string): string {
+  const leaf = key.split(".").pop() ?? key;
+  return leaf.replace(/([a-z])([A-Z])/g, "$1 $2").replace(/[-_]/g, " ");
+}
+
 void i18n.use(initReactI18next).init({
   resources,
   lng: "en",
@@ -22,6 +27,7 @@ void i18n.use(initReactI18next).init({
         console.warn(`[i18n] Missing translation key: ${key}`);
       }
     : undefined,
+  parseMissingKeyHandler: (key) => (import.meta.env.DEV ? key : formatMissingKeyFallback(key)),
   saveMissing: import.meta.env.DEV,
 });
 

@@ -6,6 +6,7 @@
   },
   "nav": {
     "mainLabel": "التنقل الرئيسي",
+    "skipToContent": "الانتقال إلى المحتوى الرئيسي",
     "dashboard": "لوحة المتابعة",
     "checklist": "قائمة التحضير",
     "developer": "المطور"
@@ -87,7 +88,8 @@
       "editItem": "تعديل {{name}}",
       "deleteItem": "حذف {{name}}",
       "saveChanges": "حفظ",
-      "cancel": "إلغاء"
+      "cancel": "إلغاء",
+      "resetFilters": "إعادة تعيين عوامل التصفية"
     },
     "customForm": {
       "heading": "إضافة عنصر شخصي",
