@@ -10,6 +10,7 @@
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",
+    "build:gh-pages": "tsc -b && vite build --base=/Madinah-Prep/",
     "preview": "vite preview",
     "lint": "eslint .",
     "format": "prettier --write .",
