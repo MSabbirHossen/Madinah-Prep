@@ -5,6 +5,7 @@ import { Link } from "react-router";
 import { catalogCategories, catalogItems } from "../../data/catalog";
 import { useUserData } from "../../hooks/useUserData";
 import {
+  buildFullShareUrl,
   buildShareRoutePath,
   createShareSnapshot,
   encodeShareSnapshot,
@@ -25,7 +26,7 @@ export function ShareSummaryCard() {
 
   const fullShareUrl =
     sharePath && typeof window !== "undefined"
-      ? `${window.location.origin}${sharePath}`
+      ? buildFullShareUrl(sharePath, window.location.origin)
       : sharePath;
 
   const handleCopy = async () => {

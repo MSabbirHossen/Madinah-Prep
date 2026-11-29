@@ -133,6 +133,15 @@ export function buildShareRoutePath(token: string): string {
   return `/share/snapshot#${token}`;
 }
 
+export function buildFullShareUrl(
+  sharePath: string,
+  origin: string,
+  baseUrl = import.meta.env.BASE_URL,
+): string {
+  const normalizedBase = baseUrl.replace(/\/+$/, "");
+  return `${origin}${normalizedBase}${sharePath}`;
+}
+
 export function decodeShareToken(rawToken: string): ShareDecodeResult {
   const token = rawToken.trim();
   if (!token) {

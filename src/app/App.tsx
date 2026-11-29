@@ -5,7 +5,7 @@ import { AppRoutes } from "./router";
 export function App() {
   return (
     <AppPreferencesProvider>
-      <BrowserRouter>
+      <BrowserRouter basename={import.meta.env.BASE_URL}>
         <AppRoutes />
       </BrowserRouter>
     </AppPreferencesProvider>

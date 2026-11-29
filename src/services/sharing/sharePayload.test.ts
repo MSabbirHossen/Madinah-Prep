@@ -5,6 +5,7 @@ import {
   MAX_SHARE_TOKEN_LENGTH,
   SHARE_APP_ID,
   SHARE_PAYLOAD_VERSION,
+  buildFullShareUrl,
   createShareSnapshot,
   decodeShareToken,
   encodeShareSnapshot,
@@ -108,5 +109,14 @@ describe("sharePayload service", () => {
       ok: false,
       error: "invalid-payload",
     });
+  });
+
+  it("builds full share URLs cleanly for both root and subpath deployments", () => {
+    expect(buildFullShareUrl("/share/snapshot#abc", "https://madinah-prep.vercel.app", "/")).toBe(
+      "https://madinah-prep.vercel.app/share/snapshot#abc",
+    );
+    expect(
+      buildFullShareUrl("/share/snapshot#abc", "https://msabbirhossen.github.io", "/Madinah-Prep/"),
+    ).toBe("https://msabbirhossen.github.io/Madinah-Prep/share/snapshot#abc");
   });
 });
