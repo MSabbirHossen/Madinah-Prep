@@ -126,6 +126,29 @@
     "errorBody": "This shared progress snapshot could not be verified. It may be corrupted, truncated, or created with an unsupported format.",
     "startOwn": "Start Your Own Tracker"
   },
+  "exportBackup": {
+    "cardTitle": "Export & Backup",
+    "cardDescription": "Save your dashboard as a PNG image, print/save as A4 PDF, or export a portable JSON backup of your personal progress.",
+    "exportPng": "Export PNG",
+    "exportingPng": "Exporting PNG...",
+    "pngError": "Could not generate PNG image in this browser. Try browser print instead.",
+    "printDashboard": "Print / Save PDF",
+    "printChecklist": "Print / Save Checklist PDF",
+    "exportJson": "Export JSON Backup",
+    "restoreJson": "Restore JSON Backup",
+    "confirmTitle": "Confirm Backup Restore",
+    "confirmDescription": "Restoring this backup will replace your current browser checklist progress, custom items, and preferences.",
+    "confirmDetails": "Name: {{name}} · Catalog items: {{catalogCount}} · Custom items: {{customCount}}",
+    "confirmButton": "Replace & Restore",
+    "cancelButton": "Cancel",
+    "restoreSuccess": "Backup restored successfully.",
+    "errors": {
+      "file-too-large": "Backup file exceeds the 2 MB size limit.",
+      "invalid-json": "Selected file is not valid JSON.",
+      "unsupported-version": "This backup version is not supported.",
+      "invalid-schema": "Invalid backup format. Please select a valid Madinah Prep JSON backup."
+    }
+  },
   "developer": {
     "title": "Developer Information",
     "subtitle": "Project creator and source repository links.",
