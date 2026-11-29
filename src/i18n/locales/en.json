@@ -160,7 +160,13 @@
     "roleValue": "Junior MERN Stack Developer",
     "portfolioLabel": "Portfolio",
     "githubLabel": "GitHub",
-    "linkedinLabel": "LinkedIn"
+    "linkedinLabel": "LinkedIn",
+    "emailLabel": "Email",
+    "whatsappLabel": "WhatsApp",
+    "telegramLabel": "Telegram",
+    "youtubeLabel": "YouTube",
+    "facebookLabel": "Facebook",
+    "discordLabel": "Discord"
   },
   "notFound": {
     "title": "Page not found",

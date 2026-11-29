@@ -160,7 +160,13 @@
     "roleValue": "Junior MERN Stack Developer",
     "portfolioLabel": "পোর্টফোলিও",
     "githubLabel": "গিটহাব",
-    "linkedinLabel": "লিংকডইন"
+    "linkedinLabel": "লিংকডইন",
+    "emailLabel": "ইমেইল",
+    "whatsappLabel": "হোয়াটসঅ্যাপ",
+    "telegramLabel": "টেলিগ্রাম",
+    "youtubeLabel": "ইউটিউব",
+    "facebookLabel": "ফেসবুক",
+    "discordLabel": "ডিসকর্ড"
   },
   "notFound": {
     "title": "পৃষ্ঠা পাওয়া যায়নি",

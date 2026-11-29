@@ -160,7 +160,13 @@
     "roleValue": "Junior MERN Stack Developer",
     "portfolioLabel": "الموقع الشخصي",
     "githubLabel": "GitHub",
-    "linkedinLabel": "LinkedIn"
+    "linkedinLabel": "LinkedIn",
+    "emailLabel": "البريد الإلكتروني",
+    "whatsappLabel": "واتساب",
+    "telegramLabel": "تيليجرام",
+    "youtubeLabel": "يوتيوب",
+    "facebookLabel": "فيسبوك",
+    "discordLabel": "ديسكورد"
   },
   "notFound": {
     "title": "الصفحة غير موجودة",
