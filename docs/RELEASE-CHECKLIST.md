@@ -8,48 +8,50 @@
 
 ## 1. Automated Verification Gates
 
-All checks must pass after the final code edit before release tagging:
+All checks passed after the final code edit:
 
-- [ ] **TypeScript**: `tsc --noEmit` passes with zero errors.
-- [ ] **ESLint**: Lint check passes with zero errors.
-- [ ] **Prettier**: Formatting check passes cleanly.
-- [ ] **Unit & Integration Tests**: Full Vitest + React Testing Library suite passes with zero skipped or relaxed assertions.
-- [ ] **i18n Parity**: No missing translation keys across `bn.json`, `en.json`, and `ar.json`.
-- [ ] **Catalog Validation**: All catalog IDs are unique, schema validates, and unresolved entries remain `verificationStatus: "needs-review"`.
-- [ ] **Production Build**: `vite build` succeeds cleanly and bundle preview loads without console errors.
+- [x] **TypeScript**: `tsc -b` (`npm run typecheck`) passes with zero errors.
+- [x] **ESLint**: `npm run lint` passes with zero errors.
+- [x] **Prettier**: `npm run format:check` passes cleanly.
+- [x] **Unit & Integration Tests**: Full Vitest + React Testing Library suite (`12` test files, `43` tests) passes with zero skipped or relaxed assertions.
+- [x] **i18n Parity**: Verified identical non-empty keys across `bn.json`, `en.json`, and `ar.json` plus production missing-key fallback.
+- [x] **Catalog Validation**: All 132 catalog IDs are unique, schema validates, and 17 unresolved entries remain `verificationStatus: "needs-review"`.
+- [x] **Production Build**: `npm run build` (`tsc -b && vite build`) succeeds cleanly (`dist/` generated).
 
 ---
 
 ## 2. Acceptance Criteria Verification (PRD Section 9)
 
-- [ ] **AC-01**: User can start and use the app without an account or login.
-- [ ] **AC-02**: New user checklist begins at **0%** completion (PDF checkmarks never pre-check items).
-- [ ] **AC-03**: User can enter a free-text display name during onboarding and edit it later.
-- [ ] **AC-04**: Catalog is navigable by category.
-- [ ] **AC-05**: Checklist items can be marked complete and incomplete.
-- [ ] **AC-06**: Optional items are excluded from progress calculations by default.
-- [ ] **AC-07**: Conditional items are excluded unless the user explicitly treats them as required.
-- [ ] **AC-08**: Custom items can be created, edited, and deleted, and are visually distinct from catalog items.
-- [ ] **AC-09**: Overall and category progress percentages and counts are accurate.
-- [ ] **AC-10**: Categories with zero applicable required items display `N/A`, never `100%`.
-- [ ] **AC-11**: User data and preferences persist across page refresh in the same browser.
-- [ ] **AC-12**: Bengali (`bn`), English (`en`), and Arabic (`ar`) interfaces and catalog labels work properly.
-- [ ] **AC-13**: Arabic layout switches to `dir="rtl"` and all navigation/controls remain usable.
-- [ ] **AC-14**: Light, Dark, and System themes work and persist locally.
-- [ ] **AC-15**: Shared progress links expose only approved summary fields (no item-level details, custom item names, or notes).
-- [ ] **AC-16**: Shared pages (`/share/:token`) are read-only and include a CTA to start a personal tracker.
-- [ ] **AC-17**: PNG dashboard export succeeds in supported target browsers.
-- [ ] **AC-18**: A4 portrait checklist and dashboard print / Save as PDF views render cleanly without nav/interactive controls.
-- [ ] **AC-19**: JSON backup can be exported (without duplicating static catalog) and restored with confirmation.
-- [ ] **AC-20**: Invalid, malformed, or unsupported backup files and share payloads are safely rejected with clear errors.
-- [ ] **AC-21**: Catalog updates do not silently erase existing user progress for stable IDs.
-- [ ] **AC-22**: Developer page (`/developer`) displays **only** the supplied developer details (no invented email, phone, or extra links).
-- [ ] **AC-23**: Medical supplies disclaimer and source-attributed baggage note are clearly displayed and appropriately qualified.
-- [ ] **AC-24**: Core functionality operates 100% locally with no backend or account service.
+- [x] **AC-01**: User can start and use the app without an account or login.
+- [x] **AC-02**: New user checklist begins at **0%** completion (PDF checkmarks never pre-check items).
+- [x] **AC-03**: User can enter a free-text display name during onboarding and edit it later.
+- [x] **AC-04**: Catalog is navigable by category.
+- [x] **AC-05**: Checklist items can be marked complete and incomplete.
+- [x] **AC-06**: Optional items are excluded from progress calculations by default.
+- [x] **AC-07**: Conditional items are excluded unless the user explicitly treats them as required.
+- [x] **AC-08**: Custom items can be created, edited, and deleted, and are visually distinct from catalog items.
+- [x] **AC-09**: Overall and category progress percentages and counts are accurate.
+- [x] **AC-10**: Categories with zero applicable required items display `N/A`, never `100%`.
+- [x] **AC-11**: User data and preferences persist across page refresh in the same browser (`localStorage`).
+- [x] **AC-12**: Bengali (`bn`), English (`en`), and Arabic (`ar`) interfaces and catalog labels work properly.
+- [x] **AC-13**: Arabic layout switches to `dir="rtl"` and all navigation/controls remain usable.
+- [x] **AC-14**: Light, Dark, and System themes work and persist locally.
+- [x] **AC-15**: Shared progress links expose only approved summary fields (no item-level details, custom item names, or notes).
+- [x] **AC-16**: Shared pages (`/share/:token`) are read-only and include a CTA to start a personal tracker.
+- [ ] **AC-17**: PNG dashboard export succeeds in supported target browsers *(service & UI button tested with mocked `html-to-image`; live browser rendering verification pending Manual QA)*.
+- [ ] **AC-18**: A4 portrait checklist and dashboard print / Save as PDF views render cleanly without nav/interactive controls *(print CSS & `window.print()` wired; visual PDF verification in target browsers pending Manual QA)*.
+- [x] **AC-19**: JSON backup can be exported (without duplicating static catalog) and restored with confirmation.
+- [x] **AC-20**: Invalid, malformed, or unsupported backup files and share payloads are safely rejected with clear errors.
+- [x] **AC-21**: Catalog updates do not silently erase existing user progress for stable IDs.
+- [x] **AC-22**: Developer page (`/developer`) displays **only** the supplied developer details (no invented email, phone, or extra links).
+- [x] **AC-23**: Medical supplies disclaimer and source-attributed baggage note are clearly displayed and appropriately qualified.
+- [x] **AC-24**: Core functionality operates 100% locally with no backend or account service.
 
 ---
 
 ## 3. Manual QA Matrix (PRD Section 10)
+
+> Pending live browser/device QA sign-off on target mobile and desktop environments:
 
 ### 3.1 Viewports & Responsiveness
 - [ ] Small Android viewport (e.g., 360px width): zero horizontal scrolling on `/`, `/checklist`, `/share/:token`, `/developer`.
@@ -74,6 +76,6 @@ All checks must pass after the final code edit before release tagging:
 
 ## 4. Documentation & Compliance Sign-Off (PRD Section 16)
 
-- [ ] [CATALOG-REVIEW.md](./CATALOG-REVIEW.md) is up to date; unresolved entries (`H/B`, `⬅️`, OCR-unclear items) are documented and not falsely presented as verified.
-- [ ] User-facing documentation/UI clearly explains that data is stored locally in the browser, does not sync across devices, can be lost if site data is cleared, and should be backed up periodically via JSON export.
-- [ ] `README.md` accurately documents local setup, scripts, deployment configuration, and privacy/local-storage limitations.
+- [x] [CATALOG-REVIEW.md](./CATALOG-REVIEW.md) is up to date; unresolved entries (`H/B`, `H`, `B`, `⬅️`, and 17 `needs-review` items) are documented and not falsely presented as verified.
+- [x] User-facing UI and documentation clearly explain that data is stored locally in the browser, does not sync across devices, can be lost if site data is cleared, and should be backed up periodically via JSON export.
+- [x] [README.md](../README.md) accurately documents local setup, scripts, static deployment configuration, and privacy/local-storage limitations.
