@@ -30,6 +30,7 @@
   },
   "homepage": "https://github.com/MSabbirHossen/Madinah-Prep#readme",
   "dependencies": {
+    "html-to-image": "^1.11.13",
     "i18next": "^27.2.10",
     "lucide-react": "^1.84.0",
     "react": "^19.3.1",
