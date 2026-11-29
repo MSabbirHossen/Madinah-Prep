@@ -1,0 +1,58 @@
+import { render, screen } from "@testing-library/react";
+import userEvent from "@testing-library/user-event";
+import { MemoryRouter } from "react-router";
+import { describe, expect, it } from "vitest";
+import "../i18n";
+import { AppPreferencesProvider } from "../app/providers/AppPreferencesProvider";
+import { AppRoutes } from "../app/router";
+import { decodeShareToken } from "../services/sharing/sharePayload";
+import { saveUserData } from "../services/storage/userData";
+
+describe("DashboardPage sharing", () => {
+  it("generates a summary-only share link only on explicit user action", async () => {
+    saveUserData({
+      schemaVersion: 1,
+      displayName: "Hamza",
+      preferences: { language: "en", theme: "light" },
+      checklistState: [{ itemId: "doc-photos", completed: true }],
+      customItems: [
+        {
+          id: "c-secret",
+          categoryId: "essentials",
+          name: "Secret Custom Checklist Entry",
+          completed: true,
+          requirement: "required",
+          createdAt: "2026-11-30T00:00:00.000Z",
+          updatedAt: "2026-11-30T00:00:00.000Z",
+        },
+      ],
+      updatedAt: "2026-11-30T00:00:00.000Z",
+    });
+
+    const user = userEvent.setup();
+    render(
+      <AppPreferencesProvider>
+        <MemoryRouter initialEntries={["/"]}>
+          <AppRoutes />
+        </MemoryRouter>
+      </AppPreferencesProvider>,
+    );
+
+    expect(screen.queryByLabelText("Read-only share link")).not.toBeInTheDocument();
+
+    await user.click(screen.getByRole("button", { name: "Create share link" }));
+    const linkInput = screen.getByLabelText("Read-only share link") as HTMLInputElement;
+    expect(linkInput.value).toContain("/share/snapshot#");
+
+    const token = linkInput.value.split("#")[1] ?? "";
+    const decoded = decodeShareToken(token);
+    expect(decoded.ok).toBe(true);
+    if (decoded.ok) {
+      expect(decoded.data.name).toBe("Hamza");
+      expect(decoded.data.overall.completed).toBe(2);
+      const rawJson = JSON.stringify(decoded.data);
+      expect(rawJson).not.toContain("Secret Custom Checklist Entry");
+      expect(rawJson).not.toContain("doc-photos");
+    }
+  });
+});

@@ -1,6 +1,7 @@
 import { ArrowRight } from "lucide-react";
 import { useTranslation } from "react-i18next";
 import { Link } from "react-router";
+import { ShareSummaryCard } from "../components/dashboard/ShareSummaryCard";
 import { DisplayNameForm } from "../components/forms/DisplayNameForm";
 import { catalogCategories, catalogItems } from "../data/catalog";
 import { useAppPreferences } from "../hooks/useAppPreferences";
@@ -56,7 +57,7 @@ export function DashboardPage() {
           </div>
         </div>
 
-        <div className="mt-5">
+        <div className="no-print mt-5">
           <Link
             to="/checklist"
             className="inline-flex items-center gap-2 rounded-lg bg-blue-600 px-4 py-2.5 text-sm font-medium text-white transition-colors hover:bg-blue-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600"
@@ -67,44 +68,54 @@ export function DashboardPage() {
         </div>
       </div>
 
-      <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-        {byCategory.map((stats) => {
-          const category = catalogCategories.find((c) => c.id === stats.categoryId);
-          if (!category) {
-            return null;
-          }
-          const percentLabel =
-            stats.percentage === null ? t("dashboard.notApplicable") : `${stats.percentage}%`;
+      <ShareSummaryCard />
 
-          return (
-            <Link
-              key={category.id}
-              to={`/checklist?category=${category.id}`}
-              className="rounded-xl border border-slate-200 bg-white p-4 transition-colors hover:border-blue-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600 dark:border-slate-800 dark:bg-slate-900 dark:hover:border-blue-700"
-            >
-              <div className="flex items-baseline justify-between gap-2">
-                <h2 className="text-sm font-semibold text-slate-900 dark:text-slate-100">
-                  {category.name[language]}
-                </h2>
-                <span className="text-sm font-semibold text-emerald-700 dark:text-emerald-400">
-                  {percentLabel}
-                </span>
-              </div>
-              <div className="mt-2 h-1.5 w-full overflow-hidden rounded-full bg-slate-200 dark:bg-slate-800">
-                <div
-                  className="h-full rounded-full bg-emerald-600 dark:bg-emerald-500"
-                  style={{ width: `${stats.percentage ?? 0}%` }}
-                />
-              </div>
-              <p className="mt-2 text-xs text-slate-600 dark:text-slate-400">
-                {t("dashboard.completedCount", {
-                  completed: stats.completed,
-                  total: stats.total,
-                })}
-              </p>
-            </Link>
-          );
-        })}
+      <div className="space-y-3">
+        <h2 className="text-base font-semibold text-slate-900 dark:text-slate-100">
+          {t("dashboard.categorySummaryTitle")}
+        </h2>
+        <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          {byCategory.map((stats) => {
+            const category = catalogCategories.find((c) => c.id === stats.categoryId);
+            if (!category) {
+              return null;
+            }
+            const percentLabel =
+              stats.percentage === null ? t("dashboard.notApplicable") : `${stats.percentage}%`;
+
+            return (
+              <Link
+                key={category.id}
+                to={`/checklist?category=${category.id}`}
+                className="rounded-xl border border-slate-200 bg-white p-4 transition-colors hover:border-blue-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600 dark:border-slate-800 dark:bg-slate-900 dark:hover:border-blue-700"
+              >
+                <div className="flex items-baseline justify-between gap-2">
+                  <h3 className="text-sm font-semibold text-slate-900 dark:text-slate-100">
+                    {category.name[language]}
+                  </h3>
+                  <span className="text-sm font-semibold text-emerald-700 dark:text-emerald-400">
+                    {percentLabel}
+                  </span>
+                </div>
+                <div className="mt-2 h-1.5 w-full overflow-hidden rounded-full bg-slate-200 dark:bg-slate-800">
+                  <div
+                    className="h-full rounded-full bg-emerald-600 dark:bg-emerald-500"
+                    style={{ width: `${stats.percentage ?? 0}%` }}
+                  />
+                </div>
+                <div className="mt-2 flex flex-wrap items-center justify-between gap-2 text-xs text-slate-600 dark:text-slate-400">
+                  <span>
+                    {t("dashboard.completedCount", {
+                      completed: stats.completed,
+                      total: stats.total,
+                    })}
+                  </span>
+                  <span>{t("dashboard.remainingCount", { count: stats.remaining })}</span>
+                </div>
+              </Link>
+            );
+          })}
+        </div>
       </div>
     </section>
   );
