@@ -22,7 +22,7 @@ Keep the subject line under 72 characters, use imperative/present tense (`add`, 
 ### Project Scopes
 Use a concise scope matching the affected area of Madinah Prep:
 - `setup`, `router`, `theme`, `layout`, `a11y`
-- `catalog`, `onboarding`, `checklist`, `dashboard`
+- `catalog`, `onboarding`, `checklist`, `progress`, `dashboard`
 - `storage`, `backup`, `sharing`, `export`, `print`
 - `i18n`, `rtl`, `developer`, `docs`, `ci`, `rules`
 
@@ -43,7 +43,7 @@ Use a concise scope matching the affected area of Madinah Prep:
 1. **Atomic Commits**: Commit every logical change separately. Never bundle unrelated changes (e.g., catalog edits + UI styling + backup refactor) into a single giant commit.
 2. **Pre-Commit Workflow**:
    - Make one small, focused logical change.
-   - Run relevant checks (`npm run lint`, typecheck, and affected Vitest tests; run `npm run build` for structural or release changes).
+   - Run relevant checks (ESLint, Prettier formatting check, TypeScript typecheck, and affected Vitest tests; run `npm run build` for structural or release changes).
    - Inspect the diff (`git diff` / `git status`) to ensure no debug code, unused imports, hardcoded UI strings, or leaked sample data remain.
    - Stage only the intended files and commit with a descriptive Conventional Commit message.
    - Proceed to the next task.

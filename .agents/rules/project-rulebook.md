@@ -6,19 +6,23 @@ This rulebook defines the non-negotiable engineering, data integrity, privacy, a
 
 ## 1. Architecture & Tech Stack Discipline
 - **Approved Stack**: React, TypeScript, Vite, Tailwind CSS, React Router, Lucide React, `i18next` / `react-i18next`, `html-to-image`, Vitest + React Testing Library, ESLint, and Prettier.
+- **Canonical Routes**: Support `/`, `/checklist`, `/share/:token`, `/developer`, and `*` (Not-found page).
 - **Separation of Concerns**: Keep domain logic strictly separated across `src/data/catalog/`, `src/services/{storage,backup,sharing,export}/`, `src/i18n/`, `src/components/`, and `src/pages/`. Never embed storage parsing, backup migration, or progress math inside presentational components.
 - **Dependency Restraint**: Avoid adding heavy third-party libraries when built-in Web APIs, Tailwind utilities, or existing dependencies suffice. Keep mobile bundle load fast.
 
-### Prohibited
-- Adding a backend server, database, authentication/login flow, or third-party analytics/telemetry in v1.
+### Prohibited (v1 Non-Goals)
+- Adding a backend server, hosted database, authentication/login flow, live collaboration, or third-party analytics/telemetry.
+- Adding shopping/payment/vendor integrations, official university integrations, airline-rule verification APIs, or native mobile wrappers.
 
 ---
 
 ## 2. Local-First Privacy & Untrusted Input
-- **Zero Off-Device Transmission**: User display names, checklist completion states, custom items, and personal notes must remain in browser `localStorage` unless the user explicitly exports a file or creates a share link.
-- **Explicit Share Consent & Minimal Payload**:
-  - Generate read-only share snapshots only on explicit user action.
+- **Zero Off-Device Transmission**: User display names, checklist completion states, custom items, and personal notes must remain in browser `localStorage` unless the user explicitly exports a file or creates a share link. Never store secrets or sensitive identity information in `localStorage`.
+- **Local-Storage Transparency**: Clearly inform users in the UI and documentation that local data does not sync across devices, clearing browser/site data may erase progress, and periodic JSON backups are recommended.
+- **Explicit Share Consent & Read-Only Snapshot**:
+  - Generate read-only share snapshots only on explicit user action; make clear that a share link is a point-in-time snapshot that does not auto-update.
   - A share payload (`/share/:token` or URL hash) may contain **only** display name, overall progress, category-level progress, completed/remaining counts, and version/branding metadata.
+  - Shared pages must be strictly read-only and include a call to action to start a personal tracker.
   - **Never** include item-level checklist details, custom item names, or private notes in a share link.
 - **Untrusted Input Validation**:
   - Treat every imported JSON backup and URL share payload as untrusted input.
@@ -33,18 +37,19 @@ This rulebook defines the non-negotiable engineering, data integrity, privacy, a
 The initial catalog is sourced from `মদিনা-বাজার.pdf` and must remain auditable.
 
 1. **Zero Pre-Checked Progress**: Source PDF checkmarks are historical metadata only. A new user's checklist must always start at **0%** completion.
-2. **Stable IDs**: Every catalog item must have a stable unique `id` so catalog updates never silently orphan or erase user progress.
+2. **Stable IDs & Catalog Metadata**: Every catalog item must have a stable unique `id` so catalog updates never silently orphan or erase user progress. Include catalog version metadata (`catalog-meta.json`) and base requirement classifications on explicit source wording where possible (flagging unclear ones for review).
 3. **Preserve Unresolved Markers**:
    - `SA` = can/should be purchased in Saudi Arabia.
    - `H/B` and `⬅️` = **unknown meaning**; keep them preserved as unresolved until explicitly clarified.
 4. **No Guessing or Invented Translations**:
    - Never fabricate English or Arabic translations, quantities, or units for garbled OCR text or ambiguous entries (e.g., unclear notebook/diary entries, `মাহি এক্সচেঞ্জ`, `মিসবাহ`, `লেজার`, `মেরিন`, ambiguous spice/sugar/salt units).
-   - Mark uncertain items with `verificationStatus: "needs-review"` and track them in the catalog review report (`docs/CATALOG-REVIEW.md`).
-5. **Traceable Consolidation**: Merge duplicate source items only when they clearly refer to the exact same item, and retain all source page references and original text. Never silently delete important source items.
+   - Mark uncertain items with `verificationStatus: "needs-review"` and track them in the catalog review report (`docs/CATALOG-REVIEW.md`); never present unresolved items as verified.
+5. **Traceable Consolidation**: Merge duplicate source items only when they clearly refer to the exact same item, and retain all source page references and original text. Never silently delete important source items; document any merged, removed, or reclassified entries in `docs/CATALOG-REVIEW.md`.
 
 ---
 
-## 4. Progress Calculation & Checklist Rules
+## 4. Onboarding, Progress & Checklist Rules
+- **Free-Text Display Name**: Allow users to enter their display name as free text (never force selection from a predefined name list) and change it later anytime.
 - **Requirement Classifications**: Every item is classified as `required`, `optional`, or `conditional`.
 - **Progress Formula**:
   - `Overall progress = completed applicable required items / total applicable required items × 100`
