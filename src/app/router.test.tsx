@@ -45,9 +45,11 @@ describe("AppRoutes & Foundation Shell", () => {
     expect(screen.getByRole("heading", { name: "Preparation Checklist" })).toBeInTheDocument();
   });
 
-  it("renders read-only shared progress shell at /share/:token", () => {
+  it("renders invalid share link error safely on malformed /share/:token", () => {
     renderAtRoute("/share/sample-token");
-    expect(screen.getByRole("heading", { name: "Shared Progress Summary" })).toBeInTheDocument();
+    expect(
+      screen.getByRole("heading", { name: "Invalid or unsupported share link" }),
+    ).toBeInTheDocument();
     expect(screen.getByRole("link", { name: "Start Your Own Tracker" })).toHaveAttribute(
       "href",
       "/",
