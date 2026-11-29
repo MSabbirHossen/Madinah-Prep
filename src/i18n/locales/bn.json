@@ -1,0 +1,60 @@
+{
+  "app": {
+    "name": "Madinah Prep",
+    "tagline": "Your journey to Madinah, organized.",
+    "localPrivacyNote": "আপনার সব অগ্রগতি আপনার ব্রাউজারেই স্থানীয়ভাবে সংরক্ষিত থাকে। এটি ডিভাইসগুলোর মধ্যে সিঙ্ক হয় না এবং ব্রাউজার ডেটা মুছলে হারিয়ে যেতে পারে—নিয়মিত JSON ব্যাকআপ নিন।"
+  },
+  "nav": {
+    "mainLabel": "প্রধান নেভিগেশন",
+    "dashboard": "ড্যাশবোর্ড",
+    "checklist": "চেকলিস্ট",
+    "developer": "ডেভেলপার"
+  },
+  "controls": {
+    "languageLabel": "ভাষা",
+    "themeLabel": "থিম",
+    "languages": {
+      "en": "English",
+      "bn": "বাংলা",
+      "ar": "العربية"
+    },
+    "themes": {
+      "system": "সিস্টেম",
+      "light": "লাইট",
+      "dark": "ডার্ক"
+    }
+  },
+  "dashboard": {
+    "title": "প্রস্তুতি ড্যাশবোর্ড",
+    "subtitle": "অ্যাকাউন্ট ছাড়াই স্থানীয়ভাবে আপনার মদিনা যাত্রা ও পড়াশোনার প্রস্তুতি ট্র্যাক করুন।",
+    "foundationBadge": "ভিত্তি প্রস্তুত",
+    "openChecklist": "চেকলিস্ট খুলুন"
+  },
+  "checklist": {
+    "title": "প্রস্তুতি চেকলিস্ট",
+    "subtitle": "ক্যাটালগ যুক্ত হলে এখানে বিভাগভিত্তিক তালিকা এবং ব্যক্তিগত আইটেম দেখা যাবে।",
+    "emptyTitle": "ক্যাটালগ প্রস্তুতি চলমান",
+    "emptyDescription": "কোনো আইটেম আগে থেকেই টিক দেওয়া থাকবে না। নতুন চেকলিস্ট সবসময় ০% থেকে শুরু হয়।"
+  },
+  "share": {
+    "title": "শেয়ার করা অগ্রগতির সারসংক্ষেপ",
+    "subtitle": "শুধুমাত্র দেখার জন্য সারসংক্ষেপ। ব্যক্তিগত আইটেম বা নোট কখনো শেয়ার করা হয় না।",
+    "startOwn": "আপনার নিজের ট্র্যাকার শুরু করুন"
+  },
+  "developer": {
+    "title": "ডেভেলপার পরিচিতি",
+    "subtitle": "প্রকল্প নির্মাতা ও সোর্স রিপোজিটরি লিংক।",
+    "nameLabel": "নাম",
+    "nameValue": "Md. Sabbir Hossen",
+    "roleLabel": "পদবি",
+    "roleValue": "Junior MERN Stack Developer",
+    "portfolioLabel": "পোর্টফোলিও",
+    "githubLabel": "গিটহাব",
+    "linkedinLabel": "লিংকডইন"
+  },
+  "notFound": {
+    "title": "পৃষ্ঠা পাওয়া যায়নি",
+    "description": "আপনি যে পৃষ্ঠাটি খুঁজছেন তা Madinah Prep-এ নেই।",
+    "backHome": "ড্যাশবোর্ডে ফিরে যান"
+  }
+}

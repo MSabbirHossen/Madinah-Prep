@@ -1,0 +1,60 @@
+{
+  "app": {
+    "name": "Madinah Prep",
+    "tagline": "Your journey to Madinah, organized.",
+    "localPrivacyNote": "All progress stays locally in your browser. Data does not sync across devices and may be cleared if site data is removed—use JSON backup periodically."
+  },
+  "nav": {
+    "mainLabel": "Primary navigation",
+    "dashboard": "Dashboard",
+    "checklist": "Checklist",
+    "developer": "Developer"
+  },
+  "controls": {
+    "languageLabel": "Language",
+    "themeLabel": "Theme",
+    "languages": {
+      "en": "English",
+      "bn": "বাংলা",
+      "ar": "العربية"
+    },
+    "themes": {
+      "system": "System",
+      "light": "Light",
+      "dark": "Dark"
+    }
+  },
+  "dashboard": {
+    "title": "Preparation Dashboard",
+    "subtitle": "Track your Madinah travel and study readiness locally, without an account.",
+    "foundationBadge": "Foundation Ready",
+    "openChecklist": "Open Checklist"
+  },
+  "checklist": {
+    "title": "Preparation Checklist",
+    "subtitle": "Categorized items and personal additions will appear here once the catalog is loaded.",
+    "emptyTitle": "Catalog setup in progress",
+    "emptyDescription": "No items are pre-checked. New checklists always begin at 0%."
+  },
+  "share": {
+    "title": "Shared Progress Summary",
+    "subtitle": "Read-only summary snapshot. Individual checklist items and custom notes are never shared.",
+    "startOwn": "Start Your Own Tracker"
+  },
+  "developer": {
+    "title": "Developer Information",
+    "subtitle": "Project creator and source repository links.",
+    "nameLabel": "Name",
+    "nameValue": "Md. Sabbir Hossen",
+    "roleLabel": "Role",
+    "roleValue": "Junior MERN Stack Developer",
+    "portfolioLabel": "Portfolio",
+    "githubLabel": "GitHub",
+    "linkedinLabel": "LinkedIn"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "description": "The page you requested does not exist in Madinah Prep.",
+    "backHome": "Back to Dashboard"
+  }
+}
