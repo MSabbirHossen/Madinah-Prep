@@ -24,17 +24,87 @@
       "dark": "ডার্ক"
     }
   },
+  "onboarding": {
+    "welcomeTitle": "Madinah Prep-এ স্বাগতম",
+    "welcomeSubtitle": "আপনার স্থানীয় ট্র্যাকার সাজাতে নাম লিখুন। কোনো অ্যাকাউন্ট বা লগইনের প্রয়োজন নেই, এবং নতুন চেকলিস্ট সবসময় ০% থেকে শুরু হয়।",
+    "nameLabel": "প্রদর্শিত নাম",
+    "namePlaceholder": "আপনার নাম লিখুন",
+    "saveName": "নাম সংরক্ষণ করুন",
+    "editName": "নাম পরিবর্তন করুন",
+    "cancel": "বাতিল",
+    "greeting": "আসসালামু আলাইকুম, {{name}}",
+    "anonymousGreeting": "আপনার প্রস্তুতির সারসংক্ষেপ"
+  },
   "dashboard": {
     "title": "প্রস্তুতি ড্যাশবোর্ড",
     "subtitle": "অ্যাকাউন্ট ছাড়াই স্থানীয়ভাবে আপনার মদিনা যাত্রা ও পড়াশোনার প্রস্তুতি ট্র্যাক করুন।",
-    "foundationBadge": "ভিত্তি প্রস্তুত",
+    "overallProgress": "মোট আবশ্যিক অগ্রগতি",
+    "completedCount": "{{total}}-এর মধ্যে {{completed}}টি সম্পন্ন",
+    "remainingCount": "{{count}}টি বাকি",
+    "notApplicable": "N/A",
     "openChecklist": "চেকলিস্ট খুলুন"
   },
   "checklist": {
     "title": "প্রস্তুতি চেকলিস্ট",
-    "subtitle": "ক্যাটালগ যুক্ত হলে এখানে বিভাগভিত্তিক তালিকা এবং ব্যক্তিগত আইটেম দেখা যাবে।",
-    "emptyTitle": "ক্যাটালগ প্রস্তুতি চলমান",
-    "emptyDescription": "কোনো আইটেম আগে থেকেই টিক দেওয়া থাকবে না। নতুন চেকলিস্ট সবসময় ০% থেকে শুরু হয়।"
+    "subtitle": "মূল ক্যাটালগের আবশ্যিক, শর্তসাপেক্ষ ও ঐচ্ছিক আইটেমের সাথে আপনার ব্যক্তিগত আইটেম ট্র্যাক করুন।",
+    "searchLabel": "আইটেম খুঁজুন",
+    "searchPlaceholder": "আইটেমের নাম বা নোট দিয়ে খুঁজুন...",
+    "categoryFilterLabel": "বিভাগসমূহ",
+    "allCategories": "সব বিভাগ",
+    "requirementFilterLabel": "প্রয়োজনীয়তা",
+    "statusFilterLabel": "অবস্থা",
+    "locationFilterLabel": "ক্রয়ের স্থান",
+    "allOption": "সব",
+    "statusRemaining": "বাকি",
+    "statusCompleted": "সম্পন্ন",
+    "locations": {
+      "before-travel": "যাত্রার আগে",
+      "saudi-arabia": "সৌদি আরবে কিনতে হবে (SA)",
+      "either": "যেকোনো স্থান",
+      "undetermined": "স্থান অনির্ণীত"
+    },
+    "requirements": {
+      "required": "আবশ্যিক",
+      "optional": "ঐচ্ছিক",
+      "conditional": "শর্তসাপেক্ষ"
+    },
+    "badges": {
+      "custom": "ব্যক্তিগত",
+      "sa": "সৌদি আরবে কিনুন (SA)",
+      "needsReview": "পর্যালোচনা প্রয়োজন",
+      "pageRef": "উৎস পৃষ্ঠা {{pages}}",
+      "markers": "চিহ্ন: {{markers}}",
+      "conditionalExcluded": "ডিফল্টভাবে অগ্রগতিতে গণনা হয় না",
+      "conditionalIncluded": "আবশ্যিক হিসেবে গণ্য"
+    },
+    "actions": {
+      "includeConditional": "আবশ্যিক হিসেবে ধরুন",
+      "excludeConditional": "শর্তসাপেক্ষে ফেরান",
+      "markComplete": "{{name}} সম্পন্ন চিহ্নিত করুন",
+      "markIncomplete": "{{name}} অসম্পন্ন চিহ্নিত করুন",
+      "addCustomItem": "ব্যক্তিগত আইটেম যোগ করুন",
+      "editItem": "{{name}} সম্পাদনা করুন",
+      "deleteItem": "{{name}} মুছুন",
+      "saveChanges": "সংরক্ষণ",
+      "cancel": "বাতিল"
+    },
+    "customForm": {
+      "heading": "ব্যক্তিগত আইটেম যোগ করুন",
+      "nameLabel": "আইটেমের নাম",
+      "namePlaceholder": "যেমন: অতিরিক্ত প্রেসক্রিপশনের কপি",
+      "categoryLabel": "বিভাগ",
+      "requirementLabel": "প্রয়োজনীয়তা",
+      "submit": "আইটেম যোগ করুন",
+      "nameRequired": "অনুগ্রহ করে আইটেমের নাম লিখুন।"
+    },
+    "disclaimers": {
+      "medicalTitle": "শুধুমাত্র তথ্যমূলক ঔষধ তালিকা",
+      "medicalBody": "এই তালিকাটি কেবল মূল চেকলিস্ট থেকে নেওয়া তথ্যের রেকর্ড—এটি কোনো চিকিৎসা পরামর্শ, ডোজ বা চিকিৎসার নির্দেশনা নয়। প্রয়োজনে যোগ্য চিকিৎসক বা ফার্মাসিস্টের পরামর্শ নিন।",
+      "baggageTitle": "মূল পিডিএফ-এর লাগেজ নির্দেশনা",
+      "baggageBody": "মূল পিডিএফ অনুযায়ী তেল, মধু বা তরল পদার্থ এবং ছুরি, ব্লেডের মতো ধারালো জিনিস হাত ব্যাগে না রেখে চেকড লাগেজে নিতে বলা হয়েছে। ভ্রমণের আগে সংশ্লিষ্ট এয়ারলাইন ও বিমানবন্দরের বর্তমান নিয়ম যাচাই করুন।"
+    },
+    "emptyTitle": "কোনো মিল পাওয়া যায়নি",
+    "emptyDescription": "সার্চ বা ফিল্টার পরিষ্কার করে দেখুন অথবা একটি ব্যক্তিগত আইটেম যোগ করুন।"
   },
   "share": {
     "title": "শেয়ার করা অগ্রগতির সারসংক্ষেপ",

@@ -24,17 +24,87 @@
       "dark": "داكن"
     }
   },
+  "onboarding": {
+    "welcomeTitle": "مرحبًا بك في Madinah Prep",
+    "welcomeSubtitle": "أدخل اسمك لتخصيص متابعك المحلي. لا يتطلب الأمر إنشاء حساب، وتبدأ كل قائمة دائمًا بنسبة 0%.",
+    "nameLabel": "الاسم المعروض",
+    "namePlaceholder": "أدخل اسمك",
+    "saveName": "حفظ الاسم",
+    "editName": "تعديل الاسم",
+    "cancel": "إلغاء",
+    "greeting": "السلام عليكم، {{name}}",
+    "anonymousGreeting": "ملخص استعدادك"
+  },
   "dashboard": {
     "title": "لوحة متابعة الاستعداد",
     "subtitle": "تابع استعدادك للسفر والدراسة في المدينة المنورة محليًا دون الحاجة إلى حساب.",
-    "foundationBadge": "الأساس جاهز",
+    "overallProgress": "التقدم الإجمالي للعناصر الأساسية",
+    "completedCount": "تم إنجاز {{completed}} من {{total}}",
+    "remainingCount": "المتبقي {{count}}",
+    "notApplicable": "N/A",
     "openChecklist": "فتح قائمة التحضير"
   },
   "checklist": {
     "title": "قائمة التحضير",
-    "subtitle": "ستظهر العناصر المصنفة وإضافاتك الشخصية هنا بعد تحميل الدليل.",
-    "emptyTitle": "إعداد الدليل قيد التنفيذ",
-    "emptyDescription": "لا يتم تحديد أي عنصر مسبقًا. تبدأ أي قائمة جديدة دائمًا بنسبة 0%."
+    "subtitle": "تابع العناصر الأساسية والمشروطة والاختيارية من الدليل مع إضافاتك الشخصية.",
+    "searchLabel": "ابحث في العناصر",
+    "searchPlaceholder": "ابحث باسم العنصر أو الملاحظة...",
+    "categoryFilterLabel": "الفئات",
+    "allCategories": "جميع الفئات",
+    "requirementFilterLabel": "التصنيف",
+    "statusFilterLabel": "الحالة",
+    "locationFilterLabel": "مكان الشراء",
+    "allOption": "الكل",
+    "statusRemaining": "المتبقي",
+    "statusCompleted": "مكتمل",
+    "locations": {
+      "before-travel": "قبل السفر",
+      "saudi-arabia": "يُشترى في السعودية (SA)",
+      "either": "في أي مكان",
+      "undetermined": "غير محدد"
+    },
+    "requirements": {
+      "required": "أساسي",
+      "optional": "اختياري",
+      "conditional": "مشروط"
+    },
+    "badges": {
+      "custom": "مخصص",
+      "sa": "يُشترى في السعودية (SA)",
+      "needsReview": "يحتاج مراجعة",
+      "pageRef": "صفحة المصدر {{pages}}",
+      "markers": "الرموز: {{markers}}",
+      "conditionalExcluded": "مستبعد من التقدم افتراضيًا",
+      "conditionalIncluded": "مشمول كعنصر أساسي"
+    },
+    "actions": {
+      "includeConditional": "احتسابه كأساسي",
+      "excludeConditional": "إعادته كمشروط",
+      "markComplete": "تحديد {{name}} كمكتمل",
+      "markIncomplete": "تحديد {{name}} كغير مكتمل",
+      "addCustomItem": "إضافة عنصر مخصص",
+      "editItem": "تعديل {{name}}",
+      "deleteItem": "حذف {{name}}",
+      "saveChanges": "حفظ",
+      "cancel": "إلغاء"
+    },
+    "customForm": {
+      "heading": "إضافة عنصر شخصي",
+      "nameLabel": "اسم العنصر",
+      "namePlaceholder": "مثال: نسخة إضافية من الوصفة الطبية",
+      "categoryLabel": "الفئة",
+      "requirementLabel": "التصنيف",
+      "submit": "إضافة العنصر",
+      "nameRequired": "يرجى إدخال اسم العنصر."
+    },
+    "disclaimers": {
+      "medicalTitle": "سجل معلوماتي للأدوية فقط",
+      "medicalBody": "هذه القائمة مسجلة من القائمة المصدرية للمعلومات فقط، ولا تُعد نصيحة طبية أو توصية بجرعات أو علاج. يُرجى استشارة طبيب أو صيدلي مؤهل.",
+      "baggageTitle": "ملاحظة الأمتعة من الملف المصدري",
+      "baggageBody": "يشير الملف المصدري إلى وضع السوائل (مثل الزيت والعسل) والأدوات الحادة (مثل السكاكين والشفرات) في الأمتعة المسجلة بدلًا من حقيبة اليد. تحقق دائمًا من قواعد شركة الطيران والمطار الحالية."
+    },
+    "emptyTitle": "لا توجد عناصر مطابقة",
+    "emptyDescription": "جرّب مسح البحث أو عوامل التصفية، أو أضف عنصرًا مخصصًا."
   },
   "share": {
     "title": "ملخص التقدم المشارَك",

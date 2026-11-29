@@ -24,17 +24,87 @@
       "dark": "Dark"
     }
   },
+  "onboarding": {
+    "welcomeTitle": "Welcome to Madinah Prep",
+    "welcomeSubtitle": "Enter your name to personalize your local tracker. No account or login is required, and every checklist starts at 0%.",
+    "nameLabel": "Display name",
+    "namePlaceholder": "Enter your name",
+    "saveName": "Save name",
+    "editName": "Edit name",
+    "cancel": "Cancel",
+    "greeting": "Assalamu Alaikum, {{name}}",
+    "anonymousGreeting": "Your Preparation Overview"
+  },
   "dashboard": {
     "title": "Preparation Dashboard",
     "subtitle": "Track your Madinah travel and study readiness locally, without an account.",
-    "foundationBadge": "Foundation Ready",
+    "overallProgress": "Overall Required Progress",
+    "completedCount": "{{completed}} of {{total}} completed",
+    "remainingCount": "{{count}} remaining",
+    "notApplicable": "N/A",
     "openChecklist": "Open Checklist"
   },
   "checklist": {
     "title": "Preparation Checklist",
-    "subtitle": "Categorized items and personal additions will appear here once the catalog is loaded.",
-    "emptyTitle": "Catalog setup in progress",
-    "emptyDescription": "No items are pre-checked. New checklists always begin at 0%."
+    "subtitle": "Track required, conditional, and optional items from the curated catalog alongside your personal items.",
+    "searchLabel": "Search items",
+    "searchPlaceholder": "Search by item name or note...",
+    "categoryFilterLabel": "Categories",
+    "allCategories": "All Categories",
+    "requirementFilterLabel": "Requirement",
+    "statusFilterLabel": "Status",
+    "locationFilterLabel": "Purchase location",
+    "allOption": "All",
+    "statusRemaining": "Remaining",
+    "statusCompleted": "Completed",
+    "locations": {
+      "before-travel": "Before travel",
+      "saudi-arabia": "Buy in Saudi Arabia (SA)",
+      "either": "Either location",
+      "undetermined": "Location unspecified"
+    },
+    "requirements": {
+      "required": "Required",
+      "optional": "Optional",
+      "conditional": "Conditional"
+    },
+    "badges": {
+      "custom": "Custom",
+      "sa": "Buy in Saudi Arabia (SA)",
+      "needsReview": "Needs review",
+      "pageRef": "Source p. {{pages}}",
+      "markers": "Markers: {{markers}}",
+      "conditionalExcluded": "Excluded from progress by default",
+      "conditionalIncluded": "Included as required"
+    },
+    "actions": {
+      "includeConditional": "Count as required",
+      "excludeConditional": "Reset to conditional",
+      "markComplete": "Mark {{name}} complete",
+      "markIncomplete": "Mark {{name}} incomplete",
+      "addCustomItem": "Add custom item",
+      "editItem": "Edit {{name}}",
+      "deleteItem": "Delete {{name}}",
+      "saveChanges": "Save",
+      "cancel": "Cancel"
+    },
+    "customForm": {
+      "heading": "Add Personal Item",
+      "nameLabel": "Item name",
+      "namePlaceholder": "e.g., Extra prescription copy",
+      "categoryLabel": "Category",
+      "requirementLabel": "Requirement",
+      "submit": "Add item",
+      "nameRequired": "Please enter an item name."
+    },
+    "disclaimers": {
+      "medicalTitle": "Informational Medical List Only",
+      "medicalBody": "These items are recorded from the source checklist for reference only and do not constitute medical advice, dosage guidance, or treatment recommendations. Please consult a qualified doctor or pharmacist.",
+      "baggageTitle": "Source PDF Baggage Note",
+      "baggageBody": "The source PDF advises placing liquids (such as oil and honey) and sharp objects (such as knives and blades) in checked luggage rather than hand luggage. Always check current airline, airport, and route rules before traveling."
+    },
+    "emptyTitle": "No matching items",
+    "emptyDescription": "Try clearing your search or filter criteria, or add a custom preparation item."
   },
   "share": {
     "title": "Shared Progress Summary",
