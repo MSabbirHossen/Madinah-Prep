@@ -45,6 +45,12 @@ describe("SharedProgressPage", () => {
       catalogItems,
       "2026-11-30T00:15:00.000Z",
     );
+    snapshot.categories.push({
+      id: "empty-category-check",
+      completed: 0,
+      total: 0,
+      percentage: null,
+    });
     const token = encodeShareSnapshot(snapshot);
 
     renderSharedRoute(`/share/snapshot#${token}`);
@@ -53,6 +59,7 @@ describe("SharedProgressPage", () => {
       screen.getByRole("heading", { name: /Zayd — Shared Progress Summary/i }),
     ).toBeInTheDocument();
     expect(screen.getByText("Read-only snapshot")).toBeInTheDocument();
+    expect(screen.getByText("N/A")).toBeInTheDocument();
     expect(screen.getByRole("link", { name: "Start Your Own Tracker" })).toHaveAttribute(
       "href",
       "/",
