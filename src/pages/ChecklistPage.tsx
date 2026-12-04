@@ -161,107 +161,64 @@ export function ChecklistPage() {
     selectedCategory === "all" || selectedCategory === "food" || selectedCategory === "household";
 
   return (
-    <section className="space-y-6">
-      <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-xs dark:border-slate-800 dark:bg-slate-900">
-        <div className="flex flex-wrap items-baseline justify-between gap-3">
-          <div>
-            <h1 className="text-2xl font-semibold tracking-tight text-slate-900 dark:text-slate-100">
+    <div className="grid grid-cols-1 gap-6 lg:grid-cols-[20rem_minmax(0,1fr)] lg:items-start print:block">
+      <aside className="sidebar-scroll rounded-2xl border border-slate-200 bg-white p-5 shadow-xs lg:sticky lg:top-20 lg:max-h-[calc(100vh-6.5rem)] lg:overflow-y-auto lg:overscroll-contain dark:border-slate-800 dark:bg-slate-900 print:mb-4 print:max-h-none print:overflow-visible print:border-0 print:p-0 print:shadow-none">
+        <div className="flex items-start justify-between gap-3">
+          <div className="min-w-0">
+            <h1 className="text-xl font-semibold tracking-tight text-slate-900 dark:text-slate-100">
               {t("checklist.title")}
             </h1>
-            <p className="mt-1 text-sm text-slate-600 dark:text-slate-300">
+            <p className="mt-1 text-xs leading-relaxed text-slate-600 dark:text-slate-300">
               {t("checklist.subtitle")}
             </p>
           </div>
-          <div className="flex items-center gap-4 text-end">
-            <button
-              type="button"
-              onClick={triggerPrint}
-              className="no-print inline-flex items-center gap-1.5 rounded-lg border border-slate-300 bg-white px-3 py-1.5 text-xs font-medium text-slate-700 transition-colors hover:bg-slate-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200 dark:hover:bg-slate-700"
-            >
-              <Printer className="h-3.5 w-3.5" aria-hidden="true" />
-              <span>{t("exportBackup.printChecklist")}</span>
-            </button>
-            <div>
-              <p className="text-xl font-semibold text-emerald-700 dark:text-emerald-400">
-                {overallStats.percentage === null
-                  ? t("dashboard.notApplicable")
-                  : `${overallStats.percentage}%`}
-              </p>
-              <p className="text-xs text-slate-600 dark:text-slate-400">
-                {t("dashboard.completedCount", {
-                  completed: overallStats.completed,
-                  total: overallStats.total,
-                })}
-              </p>
-            </div>
+          <div className="shrink-0 text-end">
+            <p className="text-xl font-semibold text-emerald-700 dark:text-emerald-400">
+              {overallStats.percentage === null
+                ? t("dashboard.notApplicable")
+                : `${overallStats.percentage}%`}
+            </p>
+            <p className="text-xs text-slate-600 dark:text-slate-400">
+              {t("dashboard.completedCount", {
+                completed: overallStats.completed,
+                total: overallStats.total,
+              })}
+            </p>
           </div>
         </div>
 
-        <div className="no-print mt-5 space-y-4 border-t border-slate-200 pt-4 dark:border-slate-800">
-          <div
-            className="flex flex-wrap gap-2"
-            role="group"
-            aria-label={t("checklist.categoryFilterLabel")}
+        <div className="no-print mt-4">
+          <button
+            type="button"
+            onClick={triggerPrint}
+            className="inline-flex w-full items-center justify-center gap-1.5 rounded-lg border border-slate-300 bg-white px-3 py-2 text-xs font-medium text-slate-700 transition-colors hover:bg-slate-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200 dark:hover:bg-slate-700"
           >
-            <button
-              type="button"
-              onClick={() => handleCategoryChange("all")}
-              className={[
-                "rounded-full px-3 py-1.5 text-xs font-medium transition-colors",
-                "focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600",
-                selectedCategory === "all"
-                  ? "bg-blue-600 text-white"
-                  : "bg-slate-100 text-slate-700 hover:bg-slate-200 dark:bg-slate-800 dark:text-slate-200 dark:hover:bg-slate-700",
-              ].join(" ")}
-            >
-              {t("checklist.allCategories")}
-            </button>
-            {catalogCategories.map((category) => {
-              const stats = categoryStats.get(category.id);
-              const badge =
-                stats?.percentage === null || stats === undefined
-                  ? t("dashboard.notApplicable")
-                  : `${stats.percentage}%`;
+            <Printer className="h-3.5 w-3.5" aria-hidden="true" />
+            <span>{t("exportBackup.printChecklist")}</span>
+          </button>
+        </div>
 
-              return (
-                <button
-                  key={category.id}
-                  type="button"
-                  onClick={() => handleCategoryChange(category.id)}
-                  className={[
-                    "rounded-full px-3 py-1.5 text-xs font-medium transition-colors",
-                    "focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600",
-                    selectedCategory === category.id
-                      ? "bg-blue-600 text-white"
-                      : "bg-slate-100 text-slate-700 hover:bg-slate-200 dark:bg-slate-800 dark:text-slate-200 dark:hover:bg-slate-700",
-                  ].join(" ")}
-                >
-                  {category.name[language]} ({badge})
-                </button>
-              );
-            })}
+        <div className="no-print mt-4 space-y-3 border-t border-slate-200 pt-4 dark:border-slate-800">
+          <div className="relative">
+            <label htmlFor="checklist-search" className="sr-only">
+              {t("checklist.searchLabel")}
+            </label>
+            <Search
+              className="pointer-events-none absolute start-3 top-2.5 h-4 w-4 text-slate-400"
+              aria-hidden="true"
+            />
+            <input
+              id="checklist-search"
+              type="search"
+              value={searchQuery}
+              onChange={(event) => setSearchQuery(event.target.value)}
+              placeholder={t("checklist.searchPlaceholder")}
+              className="w-full rounded-lg border border-slate-300 bg-white py-2 ps-9 pe-3 text-sm text-slate-900 placeholder:text-slate-400 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-100"
+            />
           </div>
 
-          <div className="grid gap-3 sm:grid-cols-12">
-            <div className="relative sm:col-span-5">
-              <label htmlFor="checklist-search" className="sr-only">
-                {t("checklist.searchLabel")}
-              </label>
-              <Search
-                className="pointer-events-none absolute start-3 top-2.5 h-4 w-4 text-slate-400"
-                aria-hidden="true"
-              />
-              <input
-                id="checklist-search"
-                type="search"
-                value={searchQuery}
-                onChange={(event) => setSearchQuery(event.target.value)}
-                placeholder={t("checklist.searchPlaceholder")}
-                className="w-full rounded-lg border border-slate-300 bg-white py-2 ps-9 pe-3 text-sm text-slate-900 placeholder:text-slate-400 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-100"
-              />
-            </div>
-
-            <div className="sm:col-span-2">
+          <div className="grid grid-cols-1 gap-2 sm:grid-cols-3 lg:grid-cols-1">
+            <div>
               <label htmlFor="filter-requirement" className="sr-only">
                 {t("checklist.requirementFilterLabel")}
               </label>
@@ -272,7 +229,7 @@ export function ChecklistPage() {
                 onChange={(event) =>
                   setRequirementFilter(event.target.value as Requirement | "all")
                 }
-                className="w-full rounded-lg border border-slate-300 bg-white px-2.5 py-2 text-sm text-slate-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-100"
+                className="w-full rounded-lg border border-slate-300 bg-white px-2.5 py-2 text-xs text-slate-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-100"
               >
                 <option value="all">
                   {t("checklist.requirementFilterLabel")}: {t("checklist.allOption")}
@@ -283,7 +240,7 @@ export function ChecklistPage() {
               </select>
             </div>
 
-            <div className="sm:col-span-2">
+            <div>
               <label htmlFor="filter-status" className="sr-only">
                 {t("checklist.statusFilterLabel")}
               </label>
@@ -292,7 +249,7 @@ export function ChecklistPage() {
                 aria-label={t("checklist.statusFilterLabel")}
                 value={statusFilter}
                 onChange={(event) => setStatusFilter(event.target.value as StatusFilter)}
-                className="w-full rounded-lg border border-slate-300 bg-white px-2.5 py-2 text-sm text-slate-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-100"
+                className="w-full rounded-lg border border-slate-300 bg-white px-2.5 py-2 text-xs text-slate-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-100"
               >
                 <option value="all">
                   {t("checklist.statusFilterLabel")}: {t("checklist.allOption")}
@@ -302,7 +259,7 @@ export function ChecklistPage() {
               </select>
             </div>
 
-            <div className="sm:col-span-3">
+            <div>
               <label htmlFor="filter-location" className="sr-only">
                 {t("checklist.locationFilterLabel")}
               </label>
@@ -313,7 +270,7 @@ export function ChecklistPage() {
                 onChange={(event) =>
                   setLocationFilter(event.target.value as PurchaseLocation | "all")
                 }
-                className="w-full rounded-lg border border-slate-300 bg-white px-2.5 py-2 text-sm text-slate-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-100"
+                className="w-full rounded-lg border border-slate-300 bg-white px-2.5 py-2 text-xs text-slate-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-100"
               >
                 <option value="all">
                   {t("checklist.locationFilterLabel")}: {t("checklist.allOption")}
@@ -324,99 +281,159 @@ export function ChecklistPage() {
               </select>
             </div>
           </div>
-        </div>
-      </div>
 
-      <CustomItemForm defaultCategoryId={selectedCategory} onAdd={addCustomItem} />
-
-      <ChecklistDisclaimers
-        showMedical={showMedicalDisclaimer}
-        showBaggage={showBaggageDisclaimer}
-      />
-
-      {groupedSections.length === 0 ? (
-        <div className="rounded-2xl border border-dashed border-slate-300 bg-white/70 p-6 text-start dark:border-slate-700 dark:bg-slate-900/50">
-          <h2 className="text-base font-medium text-slate-900 dark:text-slate-100">
-            {t("checklist.emptyTitle")}
-          </h2>
-          <p className="mt-1 text-sm text-slate-600 dark:text-slate-400">
-            {t("checklist.emptyDescription")}
-          </p>
-          {(selectedCategory !== "all" ||
-            searchQuery.trim().length > 0 ||
-            requirementFilter !== "all" ||
-            statusFilter !== "all" ||
-            locationFilter !== "all") && (
-            <button
-              type="button"
-              onClick={() => {
-                handleCategoryChange("all");
-                setSearchQuery("");
-                setRequirementFilter("all");
-                setStatusFilter("all");
-                setLocationFilter("all");
-              }}
-              className="mt-4 rounded-lg border border-slate-300 bg-white px-3 py-1.5 text-xs font-medium text-slate-700 hover:bg-slate-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200 dark:hover:bg-slate-700"
+          <div className="border-t border-slate-200 pt-3 dark:border-slate-800">
+            <p className="mb-2 text-xs font-semibold text-slate-600 dark:text-slate-400">
+              {t("checklist.categoryFilterLabel")}
+            </p>
+            <div
+              className="flex flex-wrap gap-1.5 lg:flex-col"
+              role="group"
+              aria-label={t("checklist.categoryFilterLabel")}
             >
-              {t("checklist.actions.resetFilters")}
-            </button>
-          )}
+              <button
+                type="button"
+                onClick={() => handleCategoryChange("all")}
+                className={[
+                  "flex items-center justify-between gap-2 rounded-lg px-3 py-1.5 text-start text-xs font-medium transition-colors",
+                  "focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600",
+                  selectedCategory === "all"
+                    ? "bg-blue-600 text-white"
+                    : "bg-slate-100 text-slate-700 hover:bg-slate-200 dark:bg-slate-800/80 dark:text-slate-200 dark:hover:bg-slate-800",
+                ].join(" ")}
+              >
+                <span>{t("checklist.allCategories")}</span>
+              </button>
+              {catalogCategories.map((category) => {
+                const stats = categoryStats.get(category.id);
+                const badge =
+                  stats?.percentage === null || stats === undefined
+                    ? t("dashboard.notApplicable")
+                    : `${stats.percentage}%`;
+
+                return (
+                  <button
+                    key={category.id}
+                    type="button"
+                    onClick={() => handleCategoryChange(category.id)}
+                    className={[
+                      "flex items-center justify-between gap-2 rounded-lg px-3 py-1.5 text-start text-xs font-medium transition-colors",
+                      "focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600",
+                      selectedCategory === category.id
+                        ? "bg-blue-600 text-white"
+                        : "bg-slate-100 text-slate-700 hover:bg-slate-200 dark:bg-slate-800/80 dark:text-slate-200 dark:hover:bg-slate-800",
+                    ].join(" ")}
+                  >
+                    <span className="truncate">{category.name[language]}</span>
+                    <span
+                      className={
+                        selectedCategory === category.id
+                          ? "shrink-0 text-[11px] text-blue-100"
+                          : "shrink-0 text-[11px] text-slate-500 dark:text-slate-400"
+                      }
+                    >
+                      {badge}
+                    </span>
+                  </button>
+                );
+              })}
+            </div>
+          </div>
         </div>
-      ) : (
-        <div className="space-y-6">
-          {groupedSections.map(({ category, customMatches, catalogMatches }) => {
-            const stats = categoryStats.get(category.id);
-            const badge =
-              stats?.percentage === null || stats === undefined
-                ? t("dashboard.notApplicable")
-                : `${stats.percentage}%`;
+      </aside>
 
-            return (
-              <section key={category.id} className="space-y-3">
-                <div className="flex flex-wrap items-baseline justify-between gap-2">
-                  <h2 className="text-lg font-semibold text-slate-900 dark:text-slate-100">
-                    {category.name[language]}
-                  </h2>
-                  <p className="text-xs font-medium text-slate-600 dark:text-slate-400">
-                    {t("dashboard.completedCount", {
-                      completed: stats?.completed ?? 0,
-                      total: stats?.total ?? 0,
-                    })}{" "}
-                    · {badge}
-                  </p>
-                </div>
+      <div className="min-w-0 space-y-6">
+        <CustomItemForm defaultCategoryId={selectedCategory} onAdd={addCustomItem} />
 
-                <ul className="space-y-2.5">
-                  {customMatches.map((item) => (
-                    <ChecklistItemRow
-                      key={item.id}
-                      kind="custom"
-                      item={item}
-                      onToggle={toggleCustomItem}
-                      onUpdate={updateCustomItem}
-                      onDelete={deleteCustomItem}
-                    />
-                  ))}
-                  {catalogMatches.map((item) => {
-                    const state = stateById.get(item.id);
-                    return (
+        <ChecklistDisclaimers
+          showMedical={showMedicalDisclaimer}
+          showBaggage={showBaggageDisclaimer}
+        />
+
+        {groupedSections.length === 0 ? (
+          <div className="rounded-2xl border border-dashed border-slate-300 bg-white/70 p-6 text-start dark:border-slate-700 dark:bg-slate-900/50">
+            <h2 className="text-base font-medium text-slate-900 dark:text-slate-100">
+              {t("checklist.emptyTitle")}
+            </h2>
+            <p className="mt-1 text-sm text-slate-600 dark:text-slate-400">
+              {t("checklist.emptyDescription")}
+            </p>
+            {(selectedCategory !== "all" ||
+              searchQuery.trim().length > 0 ||
+              requirementFilter !== "all" ||
+              statusFilter !== "all" ||
+              locationFilter !== "all") && (
+              <button
+                type="button"
+                onClick={() => {
+                  handleCategoryChange("all");
+                  setSearchQuery("");
+                  setRequirementFilter("all");
+                  setStatusFilter("all");
+                  setLocationFilter("all");
+                }}
+                className="mt-4 rounded-lg border border-slate-300 bg-white px-3 py-1.5 text-xs font-medium text-slate-700 hover:bg-slate-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200 dark:hover:bg-slate-700"
+              >
+                {t("checklist.actions.resetFilters")}
+              </button>
+            )}
+          </div>
+        ) : (
+          <div className="space-y-6">
+            {groupedSections.map(({ category, customMatches, catalogMatches }) => {
+              const stats = categoryStats.get(category.id);
+              const badge =
+                stats?.percentage === null || stats === undefined
+                  ? t("dashboard.notApplicable")
+                  : `${stats.percentage}%`;
+
+              return (
+                <section key={category.id} className="space-y-3">
+                  <div className="flex flex-wrap items-baseline justify-between gap-2">
+                    <h2 className="text-lg font-semibold text-slate-900 dark:text-slate-100">
+                      {category.name[language]}
+                    </h2>
+                    <p className="text-xs font-medium text-slate-600 dark:text-slate-400">
+                      {t("dashboard.completedCount", {
+                        completed: stats?.completed ?? 0,
+                        total: stats?.total ?? 0,
+                      })}{" "}
+                      · {badge}
+                    </p>
+                  </div>
+
+                  <ul className="space-y-2.5">
+                    {customMatches.map((item) => (
                       <ChecklistItemRow
                         key={item.id}
-                        kind="catalog"
+                        kind="custom"
                         item={item}
-                        completed={state?.completed ?? false}
-                        requirementOverride={state?.requirementOverride}
-                        onToggle={toggleCatalogItem}
-                        onSetRequirementOverride={setCatalogItemRequirementOverride}
+                        onToggle={toggleCustomItem}
+                        onUpdate={updateCustomItem}
+                        onDelete={deleteCustomItem}
                       />
-                    );
-                  })}
-                </ul>
-              </section>
-            );
-          })}
-        </div>
-      )}
-    </section>
+                    ))}
+                    {catalogMatches.map((item) => {
+                      const state = stateById.get(item.id);
+                      return (
+                        <ChecklistItemRow
+                          key={item.id}
+                          kind="catalog"
+                          item={item}
+                          completed={state?.completed ?? false}
+                          requirementOverride={state?.requirementOverride}
+                          onToggle={toggleCatalogItem}
+                          onSetRequirementOverride={setCatalogItemRequirementOverride}
+                        />
+                      );
+                    })}
+                  </ul>
+                </section>
+              );
+            })}
+          </div>
+        )}
+      </div>
+    </div>
   );
 }

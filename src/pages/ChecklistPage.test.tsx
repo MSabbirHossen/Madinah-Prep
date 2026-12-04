@@ -21,7 +21,7 @@ describe("ChecklistPage Core Tracker", () => {
     const user = userEvent.setup();
     const { unmount } = renderChecklist();
 
-    expect(screen.getByText("0%")).toBeInTheDocument();
+    expect(screen.getAllByText("0%")).toHaveLength(10);
 
     const photoCheckbox = screen.getByLabelText("Mark Passport-size photos complete");
     expect(photoCheckbox).toHaveAttribute("role", "checkbox");
