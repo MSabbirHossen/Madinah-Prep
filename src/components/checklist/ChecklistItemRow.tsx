@@ -29,8 +29,14 @@ type ChecklistItemRowProps = CatalogRowProps | CustomRowProps;
 
 const REQUIREMENTS: Requirement[] = ["required", "conditional", "optional"];
 
-const INTERACTIVE_CARD_CLASS =
-  "print-avoid-break group flex h-full cursor-pointer flex-wrap items-start justify-between gap-2.5 rounded-xl border border-slate-200 bg-white p-3.5 transition-colors hover:border-blue-300 hover:bg-slate-50/60 sm:gap-3 sm:p-4 dark:border-slate-800 dark:bg-slate-900 dark:hover:border-blue-700 dark:hover:bg-slate-800/40 print:gap-2 print:rounded-lg print:px-3 print:py-2";
+function cardClass(completed: boolean): string {
+  return [
+    "print-avoid-break group flex h-full cursor-pointer flex-col justify-between gap-2.5 rounded-xl border p-3.5 transition-colors sm:p-4 print:gap-1.5 print:rounded-lg print:px-3 print:py-2",
+    completed
+      ? "border-emerald-200/90 bg-emerald-50/40 hover:border-emerald-300 hover:bg-emerald-50/70 dark:border-emerald-800/50 dark:bg-emerald-950/20 dark:hover:border-emerald-700/70 dark:hover:bg-emerald-950/35"
+      : "border-slate-200 bg-white shadow-2xs hover:border-blue-300 hover:bg-slate-50/70 dark:border-slate-700/80 dark:bg-slate-900 dark:hover:border-blue-600 dark:hover:bg-slate-800/60",
+  ].join(" ");
+}
 
 function checkboxButtonClass(checked: boolean): string {
   return [
@@ -38,7 +44,7 @@ function checkboxButtonClass(checked: boolean): string {
     "focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600",
     checked
       ? "border-emerald-600 bg-emerald-600 text-white dark:border-emerald-500 dark:bg-emerald-500"
-      : "border-slate-400 bg-white group-hover:border-blue-500 dark:border-slate-600 dark:bg-slate-950",
+      : "border-slate-400 bg-white group-hover:border-blue-500 dark:border-slate-500 dark:bg-slate-950",
   ].join(" ");
 }
 
@@ -55,12 +61,12 @@ function handleCardClick(event: MouseEvent<HTMLElement>, onToggle: () => void): 
 
 function requirementBadgeClass(requirement: Requirement): string {
   if (requirement === "required") {
-    return "bg-blue-50 text-blue-700 dark:bg-blue-950/60 dark:text-blue-300";
+    return "border border-blue-200 bg-blue-50 text-blue-700 dark:border-blue-800/80 dark:bg-blue-950/60 dark:text-blue-300";
   }
   if (requirement === "conditional") {
-    return "bg-amber-50 text-amber-800 dark:bg-amber-950/60 dark:text-amber-300";
+    return "border border-amber-200 bg-amber-50 text-amber-800 dark:border-amber-800/80 dark:bg-amber-950/60 dark:text-amber-300";
   }
-  return "bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-300";
+  return "border border-slate-200 bg-slate-100 text-slate-700 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-300";
 }
 
 export function ChecklistItemRow(props: ChecklistItemRowProps) {
@@ -149,9 +155,9 @@ export function ChecklistItemRow(props: ChecklistItemRowProps) {
     return (
       <li
         onClick={(event) => handleCardClick(event, () => onToggle(item.id))}
-        className={INTERACTIVE_CARD_CLASS}
+        className={cardClass(item.completed)}
       >
-        <div className="flex min-w-0 flex-1 items-start gap-3">
+        <div className="flex min-w-0 items-start gap-2.5">
           <button
             type="button"
             role="checkbox"
@@ -167,52 +173,53 @@ export function ChecklistItemRow(props: ChecklistItemRowProps) {
             {item.completed && <Check className="h-3.5 w-3.5" aria-hidden="true" />}
           </button>
 
-          <div className="min-w-0 flex-1">
-            <p
-              className={[
-                "text-sm font-medium",
-                item.completed
-                  ? "text-slate-500 line-through dark:text-slate-400"
-                  : "text-slate-900 dark:text-slate-100",
-              ].join(" ")}
-            >
-              {item.name}
-            </p>
-            <div className="mt-1.5 flex flex-wrap items-center gap-1.5 text-xs">
-              <span className="rounded-md bg-violet-50 px-2 py-0.5 font-medium text-violet-700 dark:bg-violet-950/60 dark:text-violet-300">
-                {t("checklist.badges.custom")}
-              </span>
-              <span
-                className={`rounded-md px-2 py-0.5 font-medium ${requirementBadgeClass(item.requirement)}`}
-              >
-                {t(`checklist.requirements.${item.requirement}`)}
-              </span>
-            </div>
-          </div>
+          <p
+            className={[
+              "min-w-0 flex-1 text-sm font-medium leading-snug",
+              item.completed
+                ? "text-slate-600 line-through decoration-emerald-600/50 decoration-1 dark:text-slate-300 dark:decoration-emerald-400/50"
+                : "text-slate-900 dark:text-slate-50",
+            ].join(" ")}
+          >
+            {item.name}
+          </p>
         </div>
 
-        <div className="no-print flex items-center gap-1">
-          <button
-            type="button"
-            aria-label={t("checklist.actions.editItem", { name: item.name })}
-            onClick={() => {
-              setEditName(item.name);
-              setEditCategoryId(item.categoryId);
-              setEditRequirement(item.requirement);
-              setIsEditing(true);
-            }}
-            className="rounded-lg p-1.5 text-slate-500 hover:bg-slate-100 hover:text-slate-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600 dark:text-slate-400 dark:hover:bg-slate-800 dark:hover:text-slate-100"
-          >
-            <Pencil className="h-4 w-4" aria-hidden="true" />
-          </button>
-          <button
-            type="button"
-            aria-label={t("checklist.actions.deleteItem", { name: item.name })}
-            onClick={() => onDelete(item.id)}
-            className="rounded-lg p-1.5 text-slate-500 hover:bg-rose-50 hover:text-rose-600 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600 dark:text-slate-400 dark:hover:bg-rose-950/50 dark:hover:text-rose-400"
-          >
-            <Trash2 className="h-4 w-4" aria-hidden="true" />
-          </button>
+        <div className="flex flex-wrap items-center justify-between gap-2 ps-7">
+          <div className="flex flex-wrap items-center gap-1.5 text-xs">
+            <span className="rounded-md border border-violet-200 bg-violet-50 px-2 py-0.5 font-medium text-violet-700 dark:border-violet-800/80 dark:bg-violet-950/60 dark:text-violet-300">
+              {t("checklist.badges.custom")}
+            </span>
+            <span
+              className={`rounded-md px-2 py-0.5 font-medium ${requirementBadgeClass(item.requirement)}`}
+            >
+              {t(`checklist.requirements.${item.requirement}`)}
+            </span>
+          </div>
+
+          <div className="no-print ms-auto flex shrink-0 items-center gap-1">
+            <button
+              type="button"
+              aria-label={t("checklist.actions.editItem", { name: item.name })}
+              onClick={() => {
+                setEditName(item.name);
+                setEditCategoryId(item.categoryId);
+                setEditRequirement(item.requirement);
+                setIsEditing(true);
+              }}
+              className="rounded-lg p-1.5 text-slate-500 hover:bg-slate-100 hover:text-slate-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600 dark:text-slate-400 dark:hover:bg-slate-800 dark:hover:text-slate-100"
+            >
+              <Pencil className="h-4 w-4" aria-hidden="true" />
+            </button>
+            <button
+              type="button"
+              aria-label={t("checklist.actions.deleteItem", { name: item.name })}
+              onClick={() => onDelete(item.id)}
+              className="rounded-lg p-1.5 text-slate-500 hover:bg-rose-50 hover:text-rose-600 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600 dark:text-slate-400 dark:hover:bg-rose-950/50 dark:hover:text-rose-400"
+            >
+              <Trash2 className="h-4 w-4" aria-hidden="true" />
+            </button>
+          </div>
         </div>
       </li>
     );
@@ -230,9 +237,9 @@ export function ChecklistItemRow(props: ChecklistItemRowProps) {
   return (
     <li
       onClick={(event) => handleCardClick(event, () => onToggle(item.id))}
-      className={INTERACTIVE_CARD_CLASS}
+      className={cardClass(completed)}
     >
-      <div className="flex min-w-0 flex-1 items-start gap-2.5">
+      <div className="flex min-w-0 items-start gap-2.5">
         <button
           type="button"
           role="checkbox"
@@ -249,80 +256,82 @@ export function ChecklistItemRow(props: ChecklistItemRowProps) {
         </button>
 
         <div className="min-w-0 flex-1">
-          <div className="flex flex-wrap items-baseline gap-2">
+          <div className="flex flex-wrap items-baseline gap-x-2 gap-y-0.5">
             <p
               className={[
-                "text-sm font-medium",
+                "text-sm font-medium leading-snug",
                 completed
-                  ? "text-slate-500 line-through dark:text-slate-400"
-                  : "text-slate-900 dark:text-slate-100",
+                  ? "text-slate-600 line-through decoration-emerald-600/50 decoration-1 dark:text-slate-300 dark:decoration-emerald-400/50"
+                  : "text-slate-900 dark:text-slate-50",
               ].join(" ")}
             >
               {localizedName}
             </p>
             {localizedQuantity && (
-              <span className="text-xs font-medium text-slate-600 dark:text-slate-400">
+              <span className="text-xs font-medium text-slate-500 dark:text-slate-400">
                 ({localizedQuantity})
               </span>
             )}
           </div>
 
           {localizedNote && (
-            <p className="mt-1 text-xs leading-snug text-slate-600 dark:text-slate-400 print:mt-0.5">
+            <p className="mt-1 text-xs leading-relaxed text-slate-600 dark:text-slate-300/90 print:mt-0.5">
               {localizedNote}
             </p>
           )}
-
-          <div className="mt-2 flex flex-wrap items-center gap-1.5 text-xs print:mt-1 print:gap-1">
-            <span
-              className={`rounded-md px-2 py-0.5 font-medium ${requirementBadgeClass(effectiveRequirement)}`}
-            >
-              {t(`checklist.requirements.${effectiveRequirement}`)}
-            </span>
-
-            {item.purchaseLocation === "saudi-arabia" && (
-              <span className="rounded-md bg-emerald-50 px-2 py-0.5 font-medium text-emerald-700 dark:bg-emerald-950/60 dark:text-emerald-300">
-                {t("checklist.badges.sa")}
-              </span>
-            )}
-
-            {item.source.verificationStatus === "needs-review" && (
-              <span className="inline-flex items-center gap-1 rounded-md bg-amber-50 px-2 py-0.5 font-medium text-amber-800 dark:bg-amber-950/60 dark:text-amber-300">
-                <AlertTriangle className="h-3 w-3" aria-hidden="true" />
-                <span>{t("checklist.badges.needsReview")}</span>
-              </span>
-            )}
-
-            {unresolvedMarkers.length > 0 && (
-              <span className="rounded-md bg-slate-100 px-2 py-0.5 text-slate-600 dark:bg-slate-800 dark:text-slate-400">
-                {t("checklist.badges.markers", { markers: unresolvedMarkers.join(" ") })}
-              </span>
-            )}
-          </div>
         </div>
       </div>
 
-      {item.requirement === "conditional" && (
-        <div className="no-print flex items-center">
-          {requirementOverride === "required" ? (
-            <button
-              type="button"
-              onClick={() => onSetRequirementOverride(item.id, undefined)}
-              className="rounded-lg border border-slate-300 bg-white px-2.5 py-1 text-xs font-medium text-slate-700 hover:bg-slate-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200 dark:hover:bg-slate-700"
-            >
-              {t("checklist.actions.excludeConditional")}
-            </button>
-          ) : (
-            <button
-              type="button"
-              onClick={() => onSetRequirementOverride(item.id, "required")}
-              className="rounded-lg border border-blue-200 bg-blue-50 px-2.5 py-1 text-xs font-medium text-blue-700 hover:bg-blue-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600 dark:border-blue-900 dark:bg-blue-950/60 dark:text-blue-300 dark:hover:bg-blue-900/60"
-            >
-              {t("checklist.actions.includeConditional")}
-            </button>
+      <div className="flex flex-wrap items-center justify-between gap-2 ps-7">
+        <div className="flex flex-wrap items-center gap-1.5 text-xs print:gap-1">
+          <span
+            className={`rounded-md px-2 py-0.5 font-medium ${requirementBadgeClass(effectiveRequirement)}`}
+          >
+            {t(`checklist.requirements.${effectiveRequirement}`)}
+          </span>
+
+          {item.purchaseLocation === "saudi-arabia" && (
+            <span className="rounded-md border border-emerald-200 bg-emerald-50 px-2 py-0.5 font-medium text-emerald-700 dark:border-emerald-800/80 dark:bg-emerald-950/60 dark:text-emerald-300">
+              {t("checklist.badges.sa")}
+            </span>
+          )}
+
+          {item.source.verificationStatus === "needs-review" && (
+            <span className="inline-flex items-center gap-1 rounded-md border border-amber-200 bg-amber-50 px-2 py-0.5 font-medium text-amber-800 dark:border-amber-800/80 dark:bg-amber-950/60 dark:text-amber-300">
+              <AlertTriangle className="h-3 w-3 shrink-0" aria-hidden="true" />
+              <span>{t("checklist.badges.needsReview")}</span>
+            </span>
+          )}
+
+          {unresolvedMarkers.length > 0 && (
+            <span className="rounded-md border border-slate-200 bg-slate-100 px-2 py-0.5 text-slate-600 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-300">
+              {t("checklist.badges.markers", { markers: unresolvedMarkers.join(" ") })}
+            </span>
           )}
         </div>
-      )}
+
+        {item.requirement === "conditional" && (
+          <div className="no-print ms-auto flex shrink-0 items-center">
+            {requirementOverride === "required" ? (
+              <button
+                type="button"
+                onClick={() => onSetRequirementOverride(item.id, undefined)}
+                className="rounded-lg border border-slate-300 bg-white px-2.5 py-1 text-xs font-medium whitespace-nowrap text-slate-700 hover:bg-slate-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200 dark:hover:bg-slate-700"
+              >
+                {t("checklist.actions.excludeConditional")}
+              </button>
+            ) : (
+              <button
+                type="button"
+                onClick={() => onSetRequirementOverride(item.id, "required")}
+                className="rounded-lg border border-blue-200 bg-blue-50 px-2.5 py-1 text-xs font-medium whitespace-nowrap text-blue-700 hover:bg-blue-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600 dark:border-blue-900 dark:bg-blue-950/60 dark:text-blue-300 dark:hover:bg-blue-900/60"
+              >
+                {t("checklist.actions.includeConditional")}
+              </button>
+            )}
+          </div>
+        )}
+      </div>
     </li>
   );
 }

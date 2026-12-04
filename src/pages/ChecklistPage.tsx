@@ -161,30 +161,47 @@ export function ChecklistPage() {
     selectedCategory === "all" || selectedCategory === "food" || selectedCategory === "household";
 
   return (
-    <div className="grid grid-cols-1 gap-4 lg:grid-cols-[19rem_minmax(0,1fr)] lg:items-start lg:gap-6 print:block">
-      <aside className="sidebar-scroll rounded-2xl border border-slate-200 bg-white p-4 shadow-xs sm:p-5 lg:sticky lg:top-20 lg:max-h-[calc(100vh-6.5rem)] lg:overflow-y-auto lg:overscroll-contain dark:border-slate-800 dark:bg-slate-900 print:mb-4 print:max-h-none print:overflow-visible print:border-0 print:p-0 print:shadow-none">
-        <div className="flex items-start justify-between gap-3">
-          <div className="min-w-0">
+    <div className="grid grid-cols-1 gap-4 lg:grid-cols-[17rem_minmax(0,1fr)] lg:items-start lg:gap-5 xl:grid-cols-[19rem_minmax(0,1fr)] xl:gap-6 print:block">
+      <aside className="sidebar-scroll rounded-2xl border border-slate-200 bg-white p-4 shadow-xs xl:p-5 lg:sticky lg:top-20 lg:max-h-[calc(100vh-6rem)] lg:overflow-y-auto lg:overscroll-contain dark:border-slate-800 dark:bg-slate-900 print:mb-4 print:max-h-none print:overflow-visible print:border-0 print:p-0 print:shadow-none">
+        <div>
+          <div className="flex items-baseline justify-between gap-2">
             <h1 className="text-xl font-semibold tracking-tight text-slate-900 dark:text-slate-100">
               {t("checklist.title")}
             </h1>
-            <p className="mt-1 text-xs leading-relaxed text-slate-600 dark:text-slate-300">
-              {t("checklist.subtitle")}
-            </p>
-          </div>
-          <div className="shrink-0 text-end">
-            <p className="text-xl font-semibold text-emerald-700 dark:text-emerald-400">
+            <span className="shrink-0 text-lg font-bold tabular-nums text-emerald-700 dark:text-emerald-400">
               {overallStats.percentage === null
                 ? t("dashboard.notApplicable")
                 : `${overallStats.percentage}%`}
-            </p>
-            <p className="text-xs text-slate-600 dark:text-slate-400">
+            </span>
+          </div>
+
+          <div
+            role="progressbar"
+            aria-label={t("dashboard.overallProgress")}
+            aria-valuemin={0}
+            aria-valuemax={100}
+            aria-valuenow={overallStats.percentage ?? 0}
+            className="mt-2 h-1.5 w-full overflow-hidden rounded-full bg-slate-200 dark:bg-slate-800"
+          >
+            <div
+              className="h-full rounded-full bg-emerald-600 transition-all dark:bg-emerald-500"
+              style={{ width: `${overallStats.percentage ?? 0}%` }}
+            />
+          </div>
+
+          <div className="mt-1.5 flex items-center justify-between gap-2 text-xs text-slate-600 tabular-nums dark:text-slate-400">
+            <span>
               {t("dashboard.completedCount", {
                 completed: overallStats.completed,
                 total: overallStats.total,
               })}
-            </p>
+            </span>
+            <span>{t("dashboard.remainingCount", { count: overallStats.remaining })}</span>
           </div>
+
+          <p className="mt-2.5 text-xs leading-relaxed text-slate-600 dark:text-slate-300">
+            {t("checklist.subtitle")}
+          </p>
         </div>
 
         <div className="no-print mt-4">
@@ -328,8 +345,8 @@ export function ChecklistPage() {
                     <span
                       className={
                         selectedCategory === category.id
-                          ? "shrink-0 text-[11px] text-blue-100"
-                          : "shrink-0 text-[11px] text-slate-500 dark:text-slate-400"
+                          ? "shrink-0 text-[11px] tabular-nums text-blue-100"
+                          : "shrink-0 text-[11px] tabular-nums text-slate-500 dark:text-slate-400"
                       }
                     >
                       {badge}
@@ -393,7 +410,7 @@ export function ChecklistPage() {
                     <h2 className="min-w-0 text-base font-semibold text-slate-900 sm:text-lg dark:text-slate-100">
                       {category.name[language]}
                     </h2>
-                    <p className="shrink-0 text-xs font-medium text-slate-600 dark:text-slate-400">
+                    <p className="shrink-0 text-xs font-medium tabular-nums text-slate-600 dark:text-slate-400">
                       {t("dashboard.completedCount", {
                         completed: stats?.completed ?? 0,
                         total: stats?.total ?? 0,
