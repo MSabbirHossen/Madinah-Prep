@@ -10,10 +10,12 @@ export type DeveloperPlatformKey =
   | "discordLabel";
 
 export function PlatformBrandIcon({ platform }: { platform: DeveloperPlatformKey }) {
+  const sizeClass = "h-11 w-11 shrink-0";
+
   switch (platform) {
     case "portfolioLabel":
       return (
-        <svg viewBox="0 0 24 24" className="h-7 w-7 shrink-0" fill="none" aria-hidden="true">
+        <svg viewBox="0 0 24 24" className={sizeClass} fill="none" aria-hidden="true">
           <circle cx="12" cy="12" r="10.5" fill="#6366F1" />
           <ellipse cx="12" cy="12" rx="4.5" ry="10" stroke="#FFFFFF" strokeWidth="1.6" />
           <path d="M2 12h20M4 7.5h16M4 16.5h16" stroke="#FFFFFF" strokeWidth="1.6" />
@@ -24,7 +26,7 @@ export function PlatformBrandIcon({ platform }: { platform: DeveloperPlatformKey
       return (
         <svg
           viewBox="0 0 24 24"
-          className="h-7 w-7 shrink-0 text-[#24292E] dark:text-slate-100"
+          className={`${sizeClass} text-[#24292E] dark:text-slate-100`}
           fill="currentColor"
           aria-hidden="true"
         >
@@ -38,7 +40,7 @@ export function PlatformBrandIcon({ platform }: { platform: DeveloperPlatformKey
 
     case "linkedinLabel":
       return (
-        <svg viewBox="0 0 24 24" className="h-7 w-7 shrink-0" fill="none" aria-hidden="true">
+        <svg viewBox="0 0 24 24" className={sizeClass} fill="none" aria-hidden="true">
           <rect x="1.5" y="1.5" width="21" height="21" rx="4" fill="#0A66C2" />
           <path
             d="M7.25 18.25H4.5V9.6h2.75v8.65ZM5.87 8.4a1.6 1.6 0 1 1 0-3.2 1.6 1.6 0 0 1 0 3.2ZM19.25 18.25h-2.75v-4.2c0-1-.02-2.29-1.4-2.29-1.4 0-1.61 1.09-1.61 2.22v4.27H10.75V9.6h2.64v1.18h.04c.37-.7 1.27-1.43 2.61-1.43 2.79 0 3.21 1.84 3.21 4.23v4.67Z"
@@ -49,7 +51,7 @@ export function PlatformBrandIcon({ platform }: { platform: DeveloperPlatformKey
 
     case "emailLabel":
       return (
-        <svg viewBox="0 0 24 24" className="h-7 w-7 shrink-0" fill="none" aria-hidden="true">
+        <svg viewBox="0 0 24 24" className={sizeClass} fill="none" aria-hidden="true">
           <rect x="1.5" y="3.5" width="21" height="17" rx="3.2" fill="#EA4335" />
           <path
             d="M3.5 6.25 12 12.6l8.5-6.35"
@@ -71,7 +73,7 @@ export function PlatformBrandIcon({ platform }: { platform: DeveloperPlatformKey
 
     case "whatsappLabel":
       return (
-        <svg viewBox="0 0 24 24" className="h-7 w-7 shrink-0" fill="none" aria-hidden="true">
+        <svg viewBox="0 0 24 24" className={sizeClass} fill="none" aria-hidden="true">
           <path
             d="M12 1.5a10.4 10.4 0 0 0-9.05 15.55L1.5 22.5l5.6-1.47A10.5 10.5 0 1 0 12 1.5Z"
             fill="#25D366"
@@ -85,7 +87,7 @@ export function PlatformBrandIcon({ platform }: { platform: DeveloperPlatformKey
 
     case "telegramLabel":
       return (
-        <svg viewBox="0 0 24 24" className="h-7 w-7 shrink-0" fill="none" aria-hidden="true">
+        <svg viewBox="0 0 24 24" className={sizeClass} fill="none" aria-hidden="true">
           <circle cx="12" cy="12" r="10.5" fill="#229ED9" />
           <path
             d="m17.5 7.4-2.1 9.9c-.16.7-.57.87-1.15.54l-3.18-2.34-1.53 1.48c-.17.17-.31.31-.64.31l.23-3.23 5.89-5.32c.25-.22-.06-.35-.4-.13l-7.28 4.58-3.13-.98c-.68-.21-.69-.68.14-1.01l12.23-4.72c.57-.2 1.07.14.92.92Z"
@@ -96,7 +98,7 @@ export function PlatformBrandIcon({ platform }: { platform: DeveloperPlatformKey
 
     case "youtubeLabel":
       return (
-        <svg viewBox="0 0 24 24" className="h-7 w-7 shrink-0" fill="none" aria-hidden="true">
+        <svg viewBox="0 0 24 24" className={sizeClass} fill="none" aria-hidden="true">
           <path
             d="M22.2 7.2a2.8 2.8 0 0 0-1.97-1.98C18.49 4.75 12 4.75 12 4.75s-6.49 0-8.23.47A2.8 2.8 0 0 0 1.8 7.2C1.33 8.95 1.33 12 1.33 12s0 3.05.47 4.8a2.8 2.8 0 0 0 1.97 1.98c1.74.47 8.23.47 8.23.47s6.49 0 8.23-.47a2.8 2.8 0 0 0 1.97-1.98c.47-1.75.47-4.8.47-4.8s0-3.05-.47-4.8Z"
             fill="#FF0000"
@@ -107,7 +109,7 @@ export function PlatformBrandIcon({ platform }: { platform: DeveloperPlatformKey
 
     case "facebookLabel":
       return (
-        <svg viewBox="0 0 24 24" className="h-7 w-7 shrink-0" fill="none" aria-hidden="true">
+        <svg viewBox="0 0 24 24" className={sizeClass} fill="none" aria-hidden="true">
           <circle cx="12" cy="12" r="10.5" fill="#1877F2" />
           <path
             d="M15.9 12.8l.46-3H13.5V7.85c0-.82.4-1.62 1.69-1.62H16.5V3.68s-1.19-.2-2.32-.2c-2.37 0-3.92 1.44-3.92 4.04v2.28H7.65v3h2.61v7.25a10.6 10.6 0 0 0 3.24 0V12.8h2.4Z"
@@ -118,7 +120,7 @@ export function PlatformBrandIcon({ platform }: { platform: DeveloperPlatformKey
 
     case "discordLabel":
       return (
-        <svg viewBox="0 0 24 24" className="h-7 w-7 shrink-0" fill="none" aria-hidden="true">
+        <svg viewBox="0 0 24 24" className={sizeClass} fill="none" aria-hidden="true">
           <rect x="1.5" y="1.5" width="21" height="21" rx="5" fill="#5865F2" />
           <path
             d="M17.3 8.1a12.8 12.8 0 0 0-3.17-.99l-.4.82a11.7 11.7 0 0 0-3.46 0l-.4-.82a12.8 12.8 0 0 0-3.17.99C4.7 11.1 4.15 14.03 4.42 16.91a12.9 12.9 0 0 0 3.88 1.98l.83-1.36a8.3 8.3 0 0 1-1.31-.64l.32-.25a9.1 9.1 0 0 0 7.72 0l.32.25c-.42.25-.86.46-1.31.64l.83 1.36a12.9 12.9 0 0 0 3.88-1.98c.32-3.34-.55-6.24-2.28-8.81ZM9.5 15.13c-.75 0-1.37-.7-1.37-1.55s.61-1.56 1.37-1.56 1.38.7 1.37 1.56c0 .85-.61 1.55-1.37 1.55Zm5 0c-.75 0-1.37-.7-1.37-1.55s.61-1.56 1.37-1.56 1.38.7 1.37 1.56c0 .85-.61 1.55-1.37 1.55Z"

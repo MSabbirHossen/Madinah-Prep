@@ -62,8 +62,10 @@ describe("AppRoutes & Foundation Shell", () => {
 
   it("renders strictly supplied developer info and clickable platform tiles at /developer", () => {
     const { container } = renderAtRoute("/developer");
+    expect(screen.getByAltText("Portrait of Md. Sabbir Hossen")).toBeInTheDocument();
     expect(screen.getByText("Md. Sabbir Hossen")).toBeInTheDocument();
-    expect(screen.getByText("Junior MERN Stack Developer")).toBeInTheDocument();
+    expect(screen.getByText("Full-Stack Web Developer")).toBeInTheDocument();
+    expect(screen.getByRole("heading", { name: "Connect with" })).toBeInTheDocument();
 
     const expectedTiles: Array<[string, string]> = [
       ["Telegram", "https://t.me/sabb1rhossen"],
@@ -81,6 +83,21 @@ describe("AppRoutes & Foundation Shell", () => {
       expect(screen.getByRole("link", { name })).toHaveAttribute("href", href);
     }
     expect(container.querySelectorAll("main a svg")).toHaveLength(17);
+  });
+
+  it("toggles extended developer overview via Read more and Show less", async () => {
+    const user = userEvent.setup();
+    renderAtRoute("/developer");
+
+    expect(screen.queryByRole("heading", { name: "Core Identity" })).not.toBeInTheDocument();
+    await user.click(screen.getByRole("button", { name: "Read more" }));
+
+    expect(screen.getByRole("heading", { name: "Core Identity" })).toBeInTheDocument();
+    expect(screen.queryByRole("heading", { name: "Current Focus" })).not.toBeInTheDocument();
+    expect(screen.getByRole("heading", { name: "Beyond Coding" })).toBeInTheDocument();
+
+    await user.click(screen.getByRole("button", { name: "Show less" }));
+    expect(screen.queryByRole("heading", { name: "Core Identity" })).not.toBeInTheDocument();
   });
 
   it("renders localized not-found page on unknown routes", () => {
