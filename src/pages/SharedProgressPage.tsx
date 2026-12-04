@@ -131,23 +131,25 @@ export function SharedProgressPage() {
             return (
               <div
                 key={catStat.id}
-                className="rounded-xl border border-slate-200 bg-white p-3.5 sm:p-4 dark:border-slate-800 dark:bg-slate-900"
+                className="flex h-full flex-col justify-between rounded-xl border border-slate-200 bg-white p-3.5 sm:p-4 dark:border-slate-800 dark:bg-slate-900"
               >
-                <div className="flex items-baseline justify-between gap-2">
-                  <h3 className="min-w-0 text-sm font-semibold text-slate-900 dark:text-slate-100">
-                    {title}
-                  </h3>
-                  <span className="shrink-0 text-sm font-semibold text-emerald-700 dark:text-emerald-400">
-                    {percentLabel}
-                  </span>
+                <div>
+                  <div className="flex items-baseline justify-between gap-2">
+                    <h3 className="min-w-0 text-sm font-semibold text-slate-900 dark:text-slate-100">
+                      {title}
+                    </h3>
+                    <span className="shrink-0 text-sm font-semibold text-emerald-700 dark:text-emerald-400">
+                      {percentLabel}
+                    </span>
+                  </div>
+                  <div className="mt-2 h-1.5 w-full overflow-hidden rounded-full bg-slate-200 dark:bg-slate-800">
+                    <div
+                      className="h-full rounded-full bg-emerald-600 dark:bg-emerald-500"
+                      style={{ width: `${catStat.percentage ?? 0}%` }}
+                    />
+                  </div>
                 </div>
-                <div className="mt-2 h-1.5 w-full overflow-hidden rounded-full bg-slate-200 dark:bg-slate-800">
-                  <div
-                    className="h-full rounded-full bg-emerald-600 dark:bg-emerald-500"
-                    style={{ width: `${catStat.percentage ?? 0}%` }}
-                  />
-                </div>
-                <div className="mt-2 flex flex-wrap items-center justify-between gap-2 text-xs text-slate-600 dark:text-slate-400">
+                <div className="mt-2 flex flex-wrap items-center justify-between gap-x-3 gap-y-0.5 text-xs text-slate-600 dark:text-slate-400">
                   <span>
                     {t("dashboard.completedCount", {
                       completed: catStat.completed,
