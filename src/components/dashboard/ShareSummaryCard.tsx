@@ -42,7 +42,7 @@ export function ShareSummaryCard() {
   };
 
   return (
-    <div className="no-print rounded-2xl border border-slate-200 bg-white p-6 shadow-xs dark:border-slate-800 dark:bg-slate-900">
+    <div className="no-print rounded-2xl border border-slate-200 bg-white p-4 shadow-xs sm:p-5 dark:border-slate-800 dark:bg-slate-900">
       <div className="flex flex-wrap items-start justify-between gap-4">
         <div className="min-w-0 flex-1">
           <h2 className="text-base font-semibold text-slate-900 dark:text-slate-100">
