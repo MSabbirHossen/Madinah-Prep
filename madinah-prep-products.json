@@ -6,18 +6,9 @@
     "fileName": "মদিনা-বাজার.pdf",
     "pageCount": 9,
     "checkmarksAreUserCompletion": false,
-    "unknownMarkers": [
-      "H",
-      "B",
-      "H/B",
-      "⬅️"
-    ]
+    "unknownMarkers": ["H", "B", "H/B", "⬅️"]
   },
-  "languages": [
-    "bn",
-    "en",
-    "ar"
-  ],
+  "languages": ["bn", "en", "ar"],
   "categories": [
     {
       "id": "essentials",
@@ -104,9 +95,7 @@
       "requirement": "conditional",
       "purchaseLocation": "undetermined",
       "source": {
-        "page": [
-          1
-        ],
+        "page": [1],
         "originalText": "ল্যাপটপ",
         "originalMarkers": [],
         "verificationStatus": "verified"
@@ -124,9 +113,7 @@
       "requirement": "conditional",
       "purchaseLocation": "undetermined",
       "source": {
-        "page": [
-          1
-        ],
+        "page": [1],
         "originalText": "সাইকেল",
         "originalMarkers": [],
         "verificationStatus": "verified"
@@ -144,15 +131,9 @@
       "requirement": "conditional",
       "purchaseLocation": "saudi-arabia",
       "source": {
-        "page": [
-          1,
-          5
-        ],
+        "page": [1, 5],
         "originalText": "আইরন",
-        "originalMarkers": [
-          "checkmark",
-          "SA"
-        ],
+        "originalMarkers": ["checkmark", "SA"],
         "verificationStatus": "verified"
       },
       "active": true
@@ -168,15 +149,9 @@
       "requirement": "required",
       "purchaseLocation": "saudi-arabia",
       "source": {
-        "page": [
-          1,
-          5
-        ],
+        "page": [1, 5],
         "originalText": "হিটার (অবশ্যই)",
-        "originalMarkers": [
-          "checkmark",
-          "SA"
-        ],
+        "originalMarkers": ["checkmark", "SA"],
         "verificationStatus": "verified"
       },
       "active": true
@@ -192,15 +167,9 @@
       "requirement": "conditional",
       "purchaseLocation": "saudi-arabia",
       "source": {
-        "page": [
-          1,
-          5
-        ],
+        "page": [1, 5],
         "originalText": "রাইস কুকার",
-        "originalMarkers": [
-          "checkmark",
-          "SA"
-        ],
+        "originalMarkers": ["checkmark", "SA"],
         "verificationStatus": "verified"
       },
       "active": true
@@ -216,15 +185,9 @@
       "requirement": "conditional",
       "purchaseLocation": "saudi-arabia",
       "source": {
-        "page": [
-          1,
-          5
-        ],
+        "page": [1, 5],
         "originalText": "ইলেকট্রিক চুলা",
-        "originalMarkers": [
-          "checkmark",
-          "SA"
-        ],
+        "originalMarkers": ["checkmark", "SA"],
         "verificationStatus": "verified"
       },
       "active": true
@@ -240,13 +203,9 @@
       "requirement": "conditional",
       "purchaseLocation": "undetermined",
       "source": {
-        "page": [
-          1
-        ],
+        "page": [1],
         "originalText": "নিকাহনামা অনুবাদ",
-        "originalMarkers": [
-          "checkmark"
-        ],
+        "originalMarkers": ["checkmark"],
         "verificationStatus": "verified"
       },
       "active": true
@@ -262,13 +221,9 @@
       "requirement": "conditional",
       "purchaseLocation": "undetermined",
       "source": {
-        "page": [
-          1
-        ],
+        "page": [1],
         "originalText": "নিকাহনামা এলেলেড",
-        "originalMarkers": [
-          "checkmark"
-        ],
+        "originalMarkers": ["checkmark"],
         "verificationStatus": "needs-review"
       },
       "active": true
@@ -289,13 +244,9 @@
       "requirement": "conditional",
       "purchaseLocation": "undetermined",
       "source": {
-        "page": [
-          1
-        ],
+        "page": [1],
         "originalText": "ছবি ৫০ কপি",
-        "originalMarkers": [
-          "checkmark"
-        ],
+        "originalMarkers": ["checkmark"],
         "verificationStatus": "verified"
       },
       "active": true
@@ -311,13 +262,9 @@
       "requirement": "conditional",
       "purchaseLocation": "undetermined",
       "source": {
-        "page": [
-          1
-        ],
+        "page": [1],
         "originalText": "কাগজপত্র ফটোকপি (পর্যাপ্ত পরিমাণ সাথে রাখা)",
-        "originalMarkers": [
-          "checkmark"
-        ],
+        "originalMarkers": ["checkmark"],
         "verificationStatus": "verified"
       },
       "active": true
@@ -333,13 +280,9 @@
       "requirement": "conditional",
       "purchaseLocation": "saudi-arabia",
       "source": {
-        "page": [
-          1
-        ],
+        "page": [1],
         "originalText": "যািেি",
-        "originalMarkers": [
-          "SA"
-        ],
+        "originalMarkers": ["SA"],
         "verificationStatus": "needs-review"
       },
       "active": false
@@ -355,13 +298,9 @@
       "requirement": "conditional",
       "purchaseLocation": "undetermined",
       "source": {
-        "page": [
-          1
-        ],
+        "page": [1],
         "originalText": "মাহি এক্সচেঞ্জ",
-        "originalMarkers": [
-          "arrow"
-        ],
+        "originalMarkers": ["arrow"],
         "verificationStatus": "needs-review"
       },
       "active": false
@@ -377,9 +316,7 @@
       "requirement": "conditional",
       "purchaseLocation": "undetermined",
       "source": {
-        "page": [
-          1
-        ],
+        "page": [1],
         "originalText": "মিসবাহ",
         "originalMarkers": [],
         "verificationStatus": "needs-review"
@@ -402,13 +339,9 @@
       "requirement": "conditional",
       "purchaseLocation": "undetermined",
       "source": {
-        "page": [
-          2
-        ],
+        "page": [2],
         "originalText": "লাগেজ ২",
-        "originalMarkers": [
-          "checkmark"
-        ],
+        "originalMarkers": ["checkmark"],
         "verificationStatus": "verified"
       },
       "active": true
@@ -424,13 +357,9 @@
       "requirement": "conditional",
       "purchaseLocation": "undetermined",
       "source": {
-        "page": [
-          2
-        ],
+        "page": [2],
         "originalText": "হাত ব্যাগ",
-        "originalMarkers": [
-          "arrow"
-        ],
+        "originalMarkers": ["arrow"],
         "verificationStatus": "verified"
       },
       "active": true
@@ -446,13 +375,9 @@
       "requirement": "conditional",
       "purchaseLocation": "undetermined",
       "source": {
-        "page": [
-          2
-        ],
+        "page": [2],
         "originalText": "স্কুল ব্যাগ",
-        "originalMarkers": [
-          "checkmark"
-        ],
+        "originalMarkers": ["checkmark"],
         "verificationStatus": "verified"
       },
       "active": true
@@ -468,13 +393,9 @@
       "requirement": "conditional",
       "purchaseLocation": "undetermined",
       "source": {
-        "page": [
-          2
-        ],
+        "page": [2],
         "originalText": "জুব্বা",
-        "originalMarkers": [
-          "checkmark"
-        ],
+        "originalMarkers": ["checkmark"],
         "verificationStatus": "verified"
       },
       "active": true
@@ -490,13 +411,9 @@
       "requirement": "conditional",
       "purchaseLocation": "undetermined",
       "source": {
-        "page": [
-          2
-        ],
+        "page": [2],
         "originalText": "পাঞ্জাবি",
-        "originalMarkers": [
-          "checkmark"
-        ],
+        "originalMarkers": ["checkmark"],
         "verificationStatus": "verified"
       },
       "active": true
@@ -512,13 +429,9 @@
       "requirement": "optional",
       "purchaseLocation": "undetermined",
       "source": {
-        "page": [
-          2
-        ],
+        "page": [2],
         "originalText": "লুঙ্গি (পছন্দ মতো)",
-        "originalMarkers": [
-          "checkmark"
-        ],
+        "originalMarkers": ["checkmark"],
         "verificationStatus": "verified"
       },
       "active": true
@@ -534,9 +447,7 @@
       "requirement": "conditional",
       "purchaseLocation": "undetermined",
       "source": {
-        "page": [
-          2
-        ],
+        "page": [2],
         "originalText": "শীতের পোশাক (জ্যাকেট, ফুলহাতা গেঞ্জি, মোটা ট্রাউজার ইত্যাদি)",
         "originalMarkers": [],
         "verificationStatus": "verified"
@@ -554,13 +465,9 @@
       "requirement": "conditional",
       "purchaseLocation": "undetermined",
       "source": {
-        "page": [
-          2
-        ],
+        "page": [2],
         "originalText": "লেজার",
-        "originalMarkers": [
-          "arrow"
-        ],
+        "originalMarkers": ["arrow"],
         "verificationStatus": "needs-review"
       },
       "active": false
@@ -576,13 +483,9 @@
       "requirement": "conditional",
       "purchaseLocation": "undetermined",
       "source": {
-        "page": [
-          2
-        ],
+        "page": [2],
         "originalText": "গেঞ্জি, টি শার্ট",
-        "originalMarkers": [
-          "checkmark"
-        ],
+        "originalMarkers": ["checkmark"],
         "verificationStatus": "verified"
       },
       "active": true
@@ -603,14 +506,9 @@
       "requirement": "conditional",
       "purchaseLocation": "undetermined",
       "source": {
-        "page": [
-          2
-        ],
+        "page": [2],
         "originalText": "গামছা ২ পিস H",
-        "originalMarkers": [
-          "checkmark",
-          "H"
-        ],
+        "originalMarkers": ["checkmark", "H"],
         "verificationStatus": "verified"
       },
       "active": true
@@ -631,15 +529,9 @@
       "requirement": "conditional",
       "purchaseLocation": "undetermined",
       "source": {
-        "page": [
-          2,
-          3
-        ],
+        "page": [2, 3],
         "originalText": "বিছানার চাদর ২ পিস B",
-        "originalMarkers": [
-          "checkmark",
-          "B"
-        ],
+        "originalMarkers": ["checkmark", "B"],
         "verificationStatus": "verified"
       },
       "active": true
@@ -655,14 +547,9 @@
       "requirement": "required",
       "purchaseLocation": "undetermined",
       "source": {
-        "page": [
-          3
-        ],
+        "page": [3],
         "originalText": "বালিশ (অবশ্যই) B",
-        "originalMarkers": [
-          "checkmark",
-          "B"
-        ],
+        "originalMarkers": ["checkmark", "B"],
         "verificationStatus": "verified"
       },
       "active": true
@@ -678,13 +565,9 @@
       "requirement": "conditional",
       "purchaseLocation": "undetermined",
       "source": {
-        "page": [
-          3
-        ],
+        "page": [3],
         "originalText": "জুতা",
-        "originalMarkers": [
-          "checkmark"
-        ],
+        "originalMarkers": ["checkmark"],
         "verificationStatus": "verified"
       },
       "active": true
@@ -700,13 +583,9 @@
       "requirement": "conditional",
       "purchaseLocation": "undetermined",
       "source": {
-        "page": [
-          3
-        ],
+        "page": [3],
         "originalText": "স্যান্ডেল",
-        "originalMarkers": [
-          "checkmark"
-        ],
+        "originalMarkers": ["checkmark"],
         "verificationStatus": "verified"
       },
       "active": true
@@ -722,13 +601,9 @@
       "requirement": "conditional",
       "purchaseLocation": "undetermined",
       "source": {
-        "page": [
-          3
-        ],
+        "page": [3],
         "originalText": "ছাতা",
-        "originalMarkers": [
-          "checkmark"
-        ],
+        "originalMarkers": ["checkmark"],
         "verificationStatus": "verified"
       },
       "active": true
@@ -744,13 +619,9 @@
       "requirement": "conditional",
       "purchaseLocation": "undetermined",
       "source": {
-        "page": [
-          3
-        ],
+        "page": [3],
         "originalText": "কালো চশমা / সানগ্লাস",
-        "originalMarkers": [
-          "checkmark"
-        ],
+        "originalMarkers": ["checkmark"],
         "verificationStatus": "verified"
       },
       "active": true
@@ -766,13 +637,9 @@
       "requirement": "conditional",
       "purchaseLocation": "undetermined",
       "source": {
-        "page": [
-          3
-        ],
+        "page": [3],
         "originalText": "চশমাওয়ালাদের জন্য ২-৩ পিস এক্সট্রা চশমা",
-        "originalMarkers": [
-          "checkmark"
-        ],
+        "originalMarkers": ["checkmark"],
         "verificationStatus": "verified"
       },
       "active": true
@@ -788,13 +655,9 @@
       "requirement": "conditional",
       "purchaseLocation": "undetermined",
       "source": {
-        "page": [
-          3
-        ],
+        "page": [3],
         "originalText": "মানিব্যাগ",
-        "originalMarkers": [
-          "checkmark"
-        ],
+        "originalMarkers": ["checkmark"],
         "verificationStatus": "verified"
       },
       "active": true
@@ -810,13 +673,9 @@
       "requirement": "conditional",
       "purchaseLocation": "undetermined",
       "source": {
-        "page": [
-          3
-        ],
+        "page": [3],
         "originalText": "সেন্ট, আতর",
-        "originalMarkers": [
-          "checkmark"
-        ],
+        "originalMarkers": ["checkmark"],
         "verificationStatus": "verified"
       },
       "active": true
@@ -832,13 +691,9 @@
       "requirement": "conditional",
       "purchaseLocation": "undetermined",
       "source": {
-        "page": [
-          3
-        ],
+        "page": [3],
         "originalText": "অনেকগুলো কলম: মার্কার, নীল কালি",
-        "originalMarkers": [
-          "checkmark"
-        ],
+        "originalMarkers": ["checkmark"],
         "verificationStatus": "verified"
       },
       "active": true
@@ -854,13 +709,9 @@
       "requirement": "conditional",
       "purchaseLocation": "undetermined",
       "source": {
-        "page": [
-          3
-        ],
+        "page": [3],
         "originalText": "পেপার A4 সাইজ ১ রিম",
-        "originalMarkers": [
-          "checkmark"
-        ],
+        "originalMarkers": ["checkmark"],
         "verificationStatus": "verified"
       },
       "active": true
@@ -876,13 +727,9 @@
       "requirement": "conditional",
       "purchaseLocation": "undetermined",
       "source": {
-        "page": [
-          3
-        ],
+        "page": [3],
         "originalText": "খাতা",
-        "originalMarkers": [
-          "checkmark"
-        ],
+        "originalMarkers": ["checkmark"],
         "verificationStatus": "verified"
       },
       "active": true
@@ -898,13 +745,9 @@
       "requirement": "conditional",
       "purchaseLocation": "undetermined",
       "source": {
-        "page": [
-          4
-        ],
+        "page": [4],
         "originalText": "ডাইরি",
-        "originalMarkers": [
-          "arrow"
-        ],
+        "originalMarkers": ["arrow"],
         "verificationStatus": "needs-review"
       },
       "active": false
@@ -920,13 +763,9 @@
       "requirement": "conditional",
       "purchaseLocation": "undetermined",
       "source": {
-        "page": [
-          4
-        ],
+        "page": [4],
         "originalText": "বুক ডাইরি (অনেক নোট করলে হয়)",
-        "originalMarkers": [
-          "checkmark"
-        ],
+        "originalMarkers": ["checkmark"],
         "verificationStatus": "verified"
       },
       "active": true
@@ -942,13 +781,9 @@
       "requirement": "conditional",
       "purchaseLocation": "undetermined",
       "source": {
-        "page": [
-          4
-        ],
+        "page": [4],
         "originalText": "কলমদানি",
-        "originalMarkers": [
-          "checkmark"
-        ],
+        "originalMarkers": ["checkmark"],
         "verificationStatus": "verified"
       },
       "active": true
@@ -964,13 +799,9 @@
       "requirement": "conditional",
       "purchaseLocation": "undetermined",
       "source": {
-        "page": [
-          4
-        ],
+        "page": [4],
         "originalText": "হার্ড বোর্ড",
-        "originalMarkers": [
-          "checkmark"
-        ],
+        "originalMarkers": ["checkmark"],
         "verificationStatus": "verified"
       },
       "active": true
@@ -986,13 +817,9 @@
       "requirement": "conditional",
       "purchaseLocation": "undetermined",
       "source": {
-        "page": [
-          4
-        ],
+        "page": [4],
         "originalText": "কার্বন পেপার",
-        "originalMarkers": [
-          "checkmark"
-        ],
+        "originalMarkers": ["checkmark"],
         "verificationStatus": "verified"
       },
       "active": true
@@ -1008,13 +835,9 @@
       "requirement": "conditional",
       "purchaseLocation": "undetermined",
       "source": {
-        "page": [
-          4
-        ],
+        "page": [4],
         "originalText": "হাইলাইটার পেন",
-        "originalMarkers": [
-          "checkmark"
-        ],
+        "originalMarkers": ["checkmark"],
         "verificationStatus": "verified"
       },
       "active": true
@@ -1030,13 +853,9 @@
       "requirement": "conditional",
       "purchaseLocation": "undetermined",
       "source": {
-        "page": [
-          4
-        ],
+        "page": [4],
         "originalText": "কাঠপেন্সিল, রাবার",
-        "originalMarkers": [
-          "checkmark"
-        ],
+        "originalMarkers": ["checkmark"],
         "verificationStatus": "verified"
       },
       "active": true
@@ -1052,13 +871,9 @@
       "requirement": "conditional",
       "purchaseLocation": "undetermined",
       "source": {
-        "page": [
-          4
-        ],
+        "page": [4],
         "originalText": "স্ট্যাপলার",
-        "originalMarkers": [
-          "checkmark"
-        ],
+        "originalMarkers": ["checkmark"],
         "verificationStatus": "verified"
       },
       "active": true
@@ -1074,13 +889,9 @@
       "requirement": "conditional",
       "purchaseLocation": "undetermined",
       "source": {
-        "page": [
-          4
-        ],
+        "page": [4],
         "originalText": "white pen",
-        "originalMarkers": [
-          "checkmark"
-        ],
+        "originalMarkers": ["checkmark"],
         "verificationStatus": "verified"
       },
       "active": true
@@ -1096,13 +907,9 @@
       "requirement": "conditional",
       "purchaseLocation": "undetermined",
       "source": {
-        "page": [
-          4
-        ],
+        "page": [4],
         "originalText": "ঘড়ি",
-        "originalMarkers": [
-          "checkmark"
-        ],
+        "originalMarkers": ["checkmark"],
         "verificationStatus": "verified"
       },
       "active": true
@@ -1118,13 +925,9 @@
       "requirement": "conditional",
       "purchaseLocation": "undetermined",
       "source": {
-        "page": [
-          4
-        ],
+        "page": [4],
         "originalText": "ইয়ারফোন",
-        "originalMarkers": [
-          "checkmark"
-        ],
+        "originalMarkers": ["checkmark"],
         "verificationStatus": "verified"
       },
       "active": true
@@ -1140,13 +943,9 @@
       "requirement": "conditional",
       "purchaseLocation": "undetermined",
       "source": {
-        "page": [
-          4
-        ],
+        "page": [4],
         "originalText": "কিবোর্ড",
-        "originalMarkers": [
-          "checkmark"
-        ],
+        "originalMarkers": ["checkmark"],
         "verificationStatus": "verified"
       },
       "active": true
@@ -1162,13 +961,9 @@
       "requirement": "conditional",
       "purchaseLocation": "undetermined",
       "source": {
-        "page": [
-          5
-        ],
+        "page": [5],
         "originalText": "মাউস",
-        "originalMarkers": [
-          "checkmark"
-        ],
+        "originalMarkers": ["checkmark"],
         "verificationStatus": "verified"
       },
       "active": true
@@ -1184,13 +979,9 @@
       "requirement": "conditional",
       "purchaseLocation": "undetermined",
       "source": {
-        "page": [
-          5
-        ],
+        "page": [5],
         "originalText": "থ্রী-পিন মাল্টিপ্লাগ (অনেক জরুরি)",
-        "originalMarkers": [
-          "checkmark"
-        ],
+        "originalMarkers": ["checkmark"],
         "verificationStatus": "verified"
       },
       "active": true
@@ -1206,13 +997,9 @@
       "requirement": "conditional",
       "purchaseLocation": "undetermined",
       "source": {
-        "page": [
-          5
-        ],
+        "page": [5],
         "originalText": "পানির ফ্লাস্ক (পানি গরম থাকে)",
-        "originalMarkers": [
-          "checkmark"
-        ],
+        "originalMarkers": ["checkmark"],
         "verificationStatus": "verified"
       },
       "active": true
@@ -1228,13 +1015,9 @@
       "requirement": "conditional",
       "purchaseLocation": "undetermined",
       "source": {
-        "page": [
-          5
-        ],
+        "page": [5],
         "originalText": "মধু : ১ কেজি",
-        "originalMarkers": [
-          "checkmark"
-        ],
+        "originalMarkers": ["checkmark"],
         "verificationStatus": "verified"
       },
       "active": true
@@ -1250,13 +1033,9 @@
       "requirement": "conditional",
       "purchaseLocation": "undetermined",
       "source": {
-        "page": [
-          5
-        ],
+        "page": [5],
         "originalText": "কিসমিস ১ কেজি",
-        "originalMarkers": [
-          "checkmark"
-        ],
+        "originalMarkers": ["checkmark"],
         "verificationStatus": "verified"
       },
       "active": true
@@ -1272,13 +1051,9 @@
       "requirement": "conditional",
       "purchaseLocation": "undetermined",
       "source": {
-        "page": [
-          5
-        ],
+        "page": [5],
         "originalText": "ইসবগুল : ১ পেয়ালা",
-        "originalMarkers": [
-          "checkmark"
-        ],
+        "originalMarkers": ["checkmark"],
         "verificationStatus": "needs-review"
       },
       "active": true
@@ -1294,13 +1069,9 @@
       "requirement": "conditional",
       "purchaseLocation": "undetermined",
       "source": {
-        "page": [
-          5
-        ],
+        "page": [5],
         "originalText": "ম্যাগি মসলা ৩ ডজন",
-        "originalMarkers": [
-          "checkmark"
-        ],
+        "originalMarkers": ["checkmark"],
         "verificationStatus": "needs-review"
       },
       "active": true
@@ -1316,14 +1087,9 @@
       "requirement": "conditional",
       "purchaseLocation": "undetermined",
       "source": {
-        "page": [
-          5,
-          6
-        ],
+        "page": [5, 6],
         "originalText": "চিনি : ১/২",
-        "originalMarkers": [
-          "arrow"
-        ],
+        "originalMarkers": ["arrow"],
         "verificationStatus": "needs-review"
       },
       "active": true
@@ -1339,13 +1105,9 @@
       "requirement": "conditional",
       "purchaseLocation": "undetermined",
       "source": {
-        "page": [
-          5
-        ],
+        "page": [5],
         "originalText": "লবণ ১",
-        "originalMarkers": [
-          "arrow"
-        ],
+        "originalMarkers": ["arrow"],
         "verificationStatus": "needs-review"
       },
       "active": true
@@ -1361,13 +1123,9 @@
       "requirement": "conditional",
       "purchaseLocation": "undetermined",
       "source": {
-        "page": [
-          5
-        ],
+        "page": [5],
         "originalText": "মেথি : ১০০g",
-        "originalMarkers": [
-          "checkmark"
-        ],
+        "originalMarkers": ["checkmark"],
         "verificationStatus": "verified"
       },
       "active": true
@@ -1383,9 +1141,7 @@
       "requirement": "conditional",
       "purchaseLocation": "undetermined",
       "source": {
-        "page": [
-          5
-        ],
+        "page": [5],
         "originalText": "চাউল",
         "originalMarkers": [],
         "verificationStatus": "verified"
@@ -1403,9 +1159,7 @@
       "requirement": "conditional",
       "purchaseLocation": "undetermined",
       "source": {
-        "page": [
-          5
-        ],
+        "page": [5],
         "originalText": "পোলাওর চাল",
         "originalMarkers": [],
         "verificationStatus": "verified"
@@ -1423,9 +1177,7 @@
       "requirement": "conditional",
       "purchaseLocation": "undetermined",
       "source": {
-        "page": [
-          6
-        ],
+        "page": [6],
         "originalText": "মশুর ডাল",
         "originalMarkers": [],
         "verificationStatus": "verified"
@@ -1443,9 +1195,7 @@
       "requirement": "conditional",
       "purchaseLocation": "undetermined",
       "source": {
-        "page": [
-          6
-        ],
+        "page": [6],
         "originalText": "গরম মসলা (এলাচি, দারুচিনি, তেজপাতা, লং, গোল মরিচ)",
         "originalMarkers": [],
         "verificationStatus": "verified"
@@ -1463,13 +1213,9 @@
       "requirement": "conditional",
       "purchaseLocation": "undetermined",
       "source": {
-        "page": [
-          6
-        ],
+        "page": [6],
         "originalText": "মরিচের গুঁড়া ১",
-        "originalMarkers": [
-          "checkmark"
-        ],
+        "originalMarkers": ["checkmark"],
         "verificationStatus": "verified"
       },
       "active": true
@@ -1485,13 +1231,9 @@
       "requirement": "conditional",
       "purchaseLocation": "undetermined",
       "source": {
-        "page": [
-          6
-        ],
+        "page": [6],
         "originalText": "হলুদের গুঁড়া",
-        "originalMarkers": [
-          "checkmark"
-        ],
+        "originalMarkers": ["checkmark"],
         "verificationStatus": "verified"
       },
       "active": true
@@ -1507,13 +1249,9 @@
       "requirement": "conditional",
       "purchaseLocation": "undetermined",
       "source": {
-        "page": [
-          6
-        ],
+        "page": [6],
         "originalText": "জিরার গুঁড়া",
-        "originalMarkers": [
-          "checkmark"
-        ],
+        "originalMarkers": ["checkmark"],
         "verificationStatus": "verified"
       },
       "active": true
@@ -1529,13 +1267,9 @@
       "requirement": "conditional",
       "purchaseLocation": "undetermined",
       "source": {
-        "page": [
-          6
-        ],
+        "page": [6],
         "originalText": "ধনিয়ার গুঁড়া",
-        "originalMarkers": [
-          "checkmark"
-        ],
+        "originalMarkers": ["checkmark"],
         "verificationStatus": "verified"
       },
       "active": true
@@ -1551,13 +1285,9 @@
       "requirement": "conditional",
       "purchaseLocation": "undetermined",
       "source": {
-        "page": [
-          6
-        ],
+        "page": [6],
         "originalText": "আদার গুঁড়া",
-        "originalMarkers": [
-          "checkmark"
-        ],
+        "originalMarkers": ["checkmark"],
         "verificationStatus": "verified"
       },
       "active": true
@@ -1573,13 +1303,9 @@
       "requirement": "conditional",
       "purchaseLocation": "undetermined",
       "source": {
-        "page": [
-          6
-        ],
+        "page": [6],
         "originalText": "রসুনের গুঁড়া",
-        "originalMarkers": [
-          "checkmark"
-        ],
+        "originalMarkers": ["checkmark"],
         "verificationStatus": "verified"
       },
       "active": true
@@ -1595,14 +1321,9 @@
       "requirement": "conditional",
       "purchaseLocation": "undetermined",
       "source": {
-        "page": [
-          6
-        ],
+        "page": [6],
         "originalText": "সরিষার তেল ২ কেজি H",
-        "originalMarkers": [
-          "checkmark",
-          "H"
-        ],
+        "originalMarkers": ["checkmark", "H"],
         "verificationStatus": "verified"
       },
       "active": true
@@ -1618,13 +1339,9 @@
       "requirement": "conditional",
       "purchaseLocation": "saudi-arabia",
       "source": {
-        "page": [
-          6
-        ],
+        "page": [6],
         "originalText": "পেঁয়াজ আলু (দাম কম) SA",
-        "originalMarkers": [
-          "SA"
-        ],
+        "originalMarkers": ["SA"],
         "verificationStatus": "verified"
       },
       "active": true
@@ -1640,13 +1357,9 @@
       "requirement": "conditional",
       "purchaseLocation": "saudi-arabia",
       "source": {
-        "page": [
-          7
-        ],
+        "page": [7],
         "originalText": "সয়াবিন তেল SA",
-        "originalMarkers": [
-          "SA"
-        ],
+        "originalMarkers": ["SA"],
         "verificationStatus": "verified"
       },
       "active": true
@@ -1662,13 +1375,9 @@
       "requirement": "conditional",
       "purchaseLocation": "undetermined",
       "source": {
-        "page": [
-          7
-        ],
+        "page": [7],
         "originalText": "ছোট ছুরি",
-        "originalMarkers": [
-          "checkmark"
-        ],
+        "originalMarkers": ["checkmark"],
         "verificationStatus": "verified"
       },
       "active": true
@@ -1684,13 +1393,9 @@
       "requirement": "conditional",
       "purchaseLocation": "undetermined",
       "source": {
-        "page": [
-          7
-        ],
+        "page": [7],
         "originalText": "ছোট কাঁচি",
-        "originalMarkers": [
-          "checkmark"
-        ],
+        "originalMarkers": ["checkmark"],
         "verificationStatus": "verified"
       },
       "active": true
@@ -1706,13 +1411,9 @@
       "requirement": "conditional",
       "purchaseLocation": "undetermined",
       "source": {
-        "page": [
-          7
-        ],
+        "page": [7],
         "originalText": "আয়না",
-        "originalMarkers": [
-          "checkmark"
-        ],
+        "originalMarkers": ["checkmark"],
         "verificationStatus": "verified"
       },
       "active": true
@@ -1728,13 +1429,9 @@
       "requirement": "required",
       "purchaseLocation": "undetermined",
       "source": {
-        "page": [
-          7
-        ],
+        "page": [7],
         "originalText": "পানির জগ (অবশ্যই)",
-        "originalMarkers": [
-          "checkmark"
-        ],
+        "originalMarkers": ["checkmark"],
         "verificationStatus": "verified"
       },
       "active": true
@@ -1750,13 +1447,9 @@
       "requirement": "conditional",
       "purchaseLocation": "undetermined",
       "source": {
-        "page": [
-          7
-        ],
+        "page": [7],
         "originalText": "মগ",
-        "originalMarkers": [
-          "checkmark"
-        ],
+        "originalMarkers": ["checkmark"],
         "verificationStatus": "verified"
       },
       "active": true
@@ -1772,13 +1465,9 @@
       "requirement": "conditional",
       "purchaseLocation": "undetermined",
       "source": {
-        "page": [
-          7
-        ],
+        "page": [7],
         "originalText": "চামচ",
-        "originalMarkers": [
-          "arrow"
-        ],
+        "originalMarkers": ["arrow"],
         "verificationStatus": "verified"
       },
       "active": true
@@ -1794,13 +1483,9 @@
       "requirement": "conditional",
       "purchaseLocation": "undetermined",
       "source": {
-        "page": [
-          7
-        ],
+        "page": [7],
         "originalText": "কয়েক সাইজের ডিব্বা, বোতাম",
-        "originalMarkers": [
-          "arrow"
-        ],
+        "originalMarkers": ["arrow"],
         "verificationStatus": "verified"
       },
       "active": true
@@ -1816,13 +1501,9 @@
       "requirement": "conditional",
       "purchaseLocation": "undetermined",
       "source": {
-        "page": [
-          7
-        ],
+        "page": [7],
         "originalText": "প্লেট",
-        "originalMarkers": [
-          "checkmark"
-        ],
+        "originalMarkers": ["checkmark"],
         "verificationStatus": "verified"
       },
       "active": true
@@ -1838,13 +1519,9 @@
       "requirement": "conditional",
       "purchaseLocation": "undetermined",
       "source": {
-        "page": [
-          7
-        ],
+        "page": [7],
         "originalText": "তরকারির কড়াই",
-        "originalMarkers": [
-          "arrow"
-        ],
+        "originalMarkers": ["arrow"],
         "verificationStatus": "verified"
       },
       "active": true
@@ -1860,13 +1537,9 @@
       "requirement": "conditional",
       "purchaseLocation": "undetermined",
       "source": {
-        "page": [
-          7
-        ],
+        "page": [7],
         "originalText": "রান্নার বড় পাতিল",
-        "originalMarkers": [
-          "arrow"
-        ],
+        "originalMarkers": ["arrow"],
         "verificationStatus": "verified"
       },
       "active": true
@@ -1882,13 +1555,9 @@
       "requirement": "conditional",
       "purchaseLocation": "undetermined",
       "source": {
-        "page": [
-          7
-        ],
+        "page": [7],
         "originalText": "ব্লেড",
-        "originalMarkers": [
-          "checkmark"
-        ],
+        "originalMarkers": ["checkmark"],
         "verificationStatus": "verified"
       },
       "active": true
@@ -1904,13 +1573,9 @@
       "requirement": "conditional",
       "purchaseLocation": "undetermined",
       "source": {
-        "page": [
-          7
-        ],
+        "page": [7],
         "originalText": "রেজার",
-        "originalMarkers": [
-          "checkmark"
-        ],
+        "originalMarkers": ["checkmark"],
         "verificationStatus": "verified"
       },
       "active": true
@@ -1926,13 +1591,9 @@
       "requirement": "conditional",
       "purchaseLocation": "undetermined",
       "source": {
-        "page": [
-          7
-        ],
+        "page": [7],
         "originalText": "ছোট চিরুনি",
-        "originalMarkers": [
-          "checkmark"
-        ],
+        "originalMarkers": ["checkmark"],
         "verificationStatus": "verified"
       },
       "active": true
@@ -1948,13 +1609,9 @@
       "requirement": "conditional",
       "purchaseLocation": "undetermined",
       "source": {
-        "page": [
-          8
-        ],
+        "page": [8],
         "originalText": "হ্যাঙ্গার",
-        "originalMarkers": [
-          "checkmark"
-        ],
+        "originalMarkers": ["checkmark"],
         "verificationStatus": "verified"
       },
       "active": true
@@ -1970,14 +1627,9 @@
       "requirement": "optional",
       "purchaseLocation": "undetermined",
       "source": {
-        "page": [
-          8
-        ],
+        "page": [8],
         "originalText": "ডিটারজেন্ট পাউডার (optional)",
-        "originalMarkers": [
-          "checkmark",
-          "optional"
-        ],
+        "originalMarkers": ["checkmark", "optional"],
         "verificationStatus": "verified"
       },
       "active": true
@@ -1993,13 +1645,9 @@
       "requirement": "conditional",
       "purchaseLocation": "undetermined",
       "source": {
-        "page": [
-          8
-        ],
+        "page": [8],
         "originalText": "ব্রাশ ৩/৪ পিস",
-        "originalMarkers": [
-          "checkmark"
-        ],
+        "originalMarkers": ["checkmark"],
         "verificationStatus": "verified"
       },
       "active": true
@@ -2015,13 +1663,9 @@
       "requirement": "conditional",
       "purchaseLocation": "undetermined",
       "source": {
-        "page": [
-          8
-        ],
+        "page": [8],
         "originalText": "সাবান (গোসল, কাপড় ধোয়া)",
-        "originalMarkers": [
-          "checkmark"
-        ],
+        "originalMarkers": ["checkmark"],
         "verificationStatus": "verified"
       },
       "active": true
@@ -2037,13 +1681,9 @@
       "requirement": "conditional",
       "purchaseLocation": "undetermined",
       "source": {
-        "page": [
-          8
-        ],
+        "page": [8],
         "originalText": "সাবান কেস",
-        "originalMarkers": [
-          "checkmark"
-        ],
+        "originalMarkers": ["checkmark"],
         "verificationStatus": "verified"
       },
       "active": true
@@ -2059,13 +1699,9 @@
       "requirement": "conditional",
       "purchaseLocation": "undetermined",
       "source": {
-        "page": [
-          8
-        ],
+        "page": [8],
         "originalText": "শ্যাম্পু, ফেস ওয়াশ",
-        "originalMarkers": [
-          "checkmark"
-        ],
+        "originalMarkers": ["checkmark"],
         "verificationStatus": "verified"
       },
       "active": true
@@ -2081,13 +1717,9 @@
       "requirement": "conditional",
       "purchaseLocation": "undetermined",
       "source": {
-        "page": [
-          8
-        ],
+        "page": [8],
         "originalText": "কন্ডিশনার",
-        "originalMarkers": [
-          "checkmark"
-        ],
+        "originalMarkers": ["checkmark"],
         "verificationStatus": "verified"
       },
       "active": true
@@ -2103,13 +1735,9 @@
       "requirement": "conditional",
       "purchaseLocation": "undetermined",
       "source": {
-        "page": [
-          8
-        ],
+        "page": [8],
         "originalText": "মেরিন",
-        "originalMarkers": [
-          "arrow"
-        ],
+        "originalMarkers": ["arrow"],
         "verificationStatus": "needs-review"
       },
       "active": false
@@ -2125,13 +1753,9 @@
       "requirement": "conditional",
       "purchaseLocation": "undetermined",
       "source": {
-        "page": [
-          8
-        ],
+        "page": [8],
         "originalText": "লোশন, ক্রিম",
-        "originalMarkers": [
-          "arrow"
-        ],
+        "originalMarkers": ["arrow"],
         "verificationStatus": "verified"
       },
       "active": true
@@ -2147,13 +1771,9 @@
       "requirement": "conditional",
       "purchaseLocation": "undetermined",
       "source": {
-        "page": [
-          8
-        ],
+        "page": [8],
         "originalText": "টিস্যু",
-        "originalMarkers": [
-          "checkmark"
-        ],
+        "originalMarkers": ["checkmark"],
         "verificationStatus": "verified"
       },
       "active": true
@@ -2169,9 +1789,7 @@
       "requirement": "conditional",
       "purchaseLocation": "undetermined",
       "source": {
-        "page": [
-          8
-        ],
+        "page": [8],
         "originalText": "চুল কাটার মেশিন",
         "originalMarkers": [],
         "verificationStatus": "verified"
@@ -2189,13 +1807,9 @@
       "requirement": "conditional",
       "purchaseLocation": "undetermined",
       "source": {
-        "page": [
-          8
-        ],
+        "page": [8],
         "originalText": "খাওয়ার স্যালাইন (ওর, স্যালাইন)",
-        "originalMarkers": [
-          "arrow"
-        ],
+        "originalMarkers": ["arrow"],
         "verificationStatus": "verified"
       },
       "active": true,
@@ -2216,13 +1830,9 @@
       "requirement": "conditional",
       "purchaseLocation": "undetermined",
       "source": {
-        "page": [
-          8
-        ],
+        "page": [8],
         "originalText": "প্যারাসিটামল (নাপা, এক্সট্রা)",
-        "originalMarkers": [
-          "arrow"
-        ],
+        "originalMarkers": ["arrow"],
         "verificationStatus": "verified"
       },
       "active": true,
@@ -2243,13 +1853,9 @@
       "requirement": "conditional",
       "purchaseLocation": "undetermined",
       "source": {
-        "page": [
-          8
-        ],
+        "page": [8],
         "originalText": "ফ্ল্যাজিল",
-        "originalMarkers": [
-          "arrow"
-        ],
+        "originalMarkers": ["arrow"],
         "verificationStatus": "verified"
       },
       "active": true,
@@ -2270,13 +1876,9 @@
       "requirement": "conditional",
       "purchaseLocation": "undetermined",
       "source": {
-        "page": [
-          9
-        ],
+        "page": [9],
         "originalText": "গ্যাসের ট্যাবলেট",
-        "originalMarkers": [
-          "arrow"
-        ],
+        "originalMarkers": ["arrow"],
         "verificationStatus": "verified"
       },
       "active": true,
@@ -2297,13 +1899,9 @@
       "requirement": "conditional",
       "purchaseLocation": "undetermined",
       "source": {
-        "page": [
-          9
-        ],
+        "page": [9],
         "originalText": "হোমিও ঔষধ",
-        "originalMarkers": [
-          "arrow"
-        ],
+        "originalMarkers": ["arrow"],
         "verificationStatus": "verified"
       },
       "active": true,
@@ -2324,9 +1922,7 @@
       "requirement": "conditional",
       "purchaseLocation": "undetermined",
       "source": {
-        "page": [
-          9
-        ],
+        "page": [9],
         "originalText": "স্যাভলন",
         "originalMarkers": [],
         "verificationStatus": "verified"
@@ -2349,9 +1945,7 @@
       "requirement": "conditional",
       "purchaseLocation": "undetermined",
       "source": {
-        "page": [
-          9
-        ],
+        "page": [9],
         "originalText": "অ্যান্টিসেপটিক ব্যান্ডেজ",
         "originalMarkers": [],
         "verificationStatus": "verified"
@@ -2374,9 +1968,7 @@
       "requirement": "conditional",
       "purchaseLocation": "undetermined",
       "source": {
-        "page": [
-          9
-        ],
+        "page": [9],
         "originalText": "Moov মলম",
         "originalMarkers": [],
         "verificationStatus": "verified"

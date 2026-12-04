@@ -33,9 +33,7 @@
     "purchaseLocation": "saudi-arabia",
     "source": {
       "originalText": "–সাইকেল | –সাইকেল (কেনা লাগতে পারে) SA",
-      "originalMarkers": [
-        "SA"
-      ],
+      "originalMarkers": ["SA"],
       "verificationStatus": "verified"
     },
     "active": true
@@ -486,9 +484,7 @@
     "purchaseLocation": "before-travel",
     "source": {
       "originalText": "–গামছা ২ পিস H",
-      "originalMarkers": [
-        "H"
-      ],
+      "originalMarkers": ["H"],
       "verificationStatus": "verified"
     },
     "active": true
@@ -1033,9 +1029,7 @@
     "purchaseLocation": "saudi-arabia",
     "source": {
       "originalText": "–ল্যাপটপ | –ল্যাপটপ (গিয়ে কিনতে হবে) SA",
-      "originalMarkers": [
-        "SA"
-      ],
+      "originalMarkers": ["SA"],
       "verificationStatus": "verified"
     },
     "active": true
@@ -1057,9 +1051,7 @@
     "purchaseLocation": "saudi-arabia",
     "source": {
       "originalText": "–হিটার | –হিটার (অবশ্যই) (গিয়ে কিনতে হবে) SA",
-      "originalMarkers": [
-        "SA"
-      ],
+      "originalMarkers": ["SA"],
       "verificationStatus": "verified"
     },
     "active": true
@@ -1081,9 +1073,7 @@
     "purchaseLocation": "saudi-arabia",
     "source": {
       "originalText": "–আইরন | –আইরন (গিয়ে কিনতে হবে) SA",
-      "originalMarkers": [
-        "SA"
-      ],
+      "originalMarkers": ["SA"],
       "verificationStatus": "verified"
     },
     "active": true
@@ -1105,9 +1095,7 @@
     "purchaseLocation": "saudi-arabia",
     "source": {
       "originalText": "–রাইস কুকার | –রাইস কুকার (গিয়ে কিনতে হবে) SA",
-      "originalMarkers": [
-        "SA"
-      ],
+      "originalMarkers": ["SA"],
       "verificationStatus": "verified"
     },
     "active": true
@@ -1129,9 +1117,7 @@
     "purchaseLocation": "saudi-arabia",
     "source": {
       "originalText": "–ইলেকট্রিক চুলা | –ইলেকট্রিক চুলা (গিয়ে কিনতে হবে) SA",
-      "originalMarkers": [
-        "SA"
-      ],
+      "originalMarkers": ["SA"],
       "verificationStatus": "verified"
     },
     "active": true
@@ -1689,9 +1675,7 @@
     "purchaseLocation": "before-travel",
     "source": {
       "originalText": "–সরিষার তেল ২কেজি H",
-      "originalMarkers": [
-        "H"
-      ],
+      "originalMarkers": ["H"],
       "verificationStatus": "verified"
     },
     "active": true
@@ -1708,9 +1692,7 @@
     "purchaseLocation": "before-travel",
     "source": {
       "originalText": "–শুকনো মরিচ H",
-      "originalMarkers": [
-        "H"
-      ],
+      "originalMarkers": ["H"],
       "verificationStatus": "verified"
     },
     "active": true
@@ -1732,9 +1714,7 @@
     "purchaseLocation": "saudi-arabia",
     "source": {
       "originalText": "–পেঁয়াজ আলু (দাম কম) SA",
-      "originalMarkers": [
-        "SA"
-      ],
+      "originalMarkers": ["SA"],
       "verificationStatus": "verified"
     },
     "active": true
@@ -1773,9 +1753,7 @@
     "purchaseLocation": "before-travel",
     "source": {
       "originalText": "–সয়াবিন তেল SA",
-      "originalMarkers": [
-        "SA"
-      ],
+      "originalMarkers": ["SA"],
       "verificationStatus": "verified"
     },
     "active": true
@@ -1792,9 +1770,7 @@
     "purchaseLocation": "before-travel",
     "source": {
       "originalText": "–গায়ে দেওয়ার কাঁথা (পাতলা) H/B",
-      "originalMarkers": [
-        "H/B"
-      ],
+      "originalMarkers": ["H/B"],
       "verificationStatus": "verified"
     },
     "active": true
@@ -1816,9 +1792,7 @@
     "purchaseLocation": "before-travel",
     "source": {
       "originalText": "–বিছানার চাদর ২ পিস B",
-      "originalMarkers": [
-        "B"
-      ],
+      "originalMarkers": ["B"],
       "verificationStatus": "verified"
     },
     "active": true
@@ -1840,9 +1814,7 @@
     "purchaseLocation": "before-travel",
     "source": {
       "originalText": "–বালিশের কাভার ২ পিস B",
-      "originalMarkers": [
-        "B"
-      ],
+      "originalMarkers": ["B"],
       "verificationStatus": "verified"
     },
     "active": true
@@ -1864,9 +1836,7 @@
     "purchaseLocation": "saudi-arabia",
     "source": {
       "originalText": "–বালিশ (অবশ্যই) B",
-      "originalMarkers": [
-        "B"
-      ],
+      "originalMarkers": ["B"],
       "verificationStatus": "verified"
     },
     "active": true
