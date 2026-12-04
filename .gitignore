@@ -12,3 +12,11 @@ coverage
 .env.*
 .vite
 *.local
+
+# Local scratch data, test exports, and OS artifacts
+gemini-code-*.json
+madinah-prep-dashboard-*.png
+madinah-prep-backup-*.json
+.DS_Store
+Thumbs.db
+*.log
