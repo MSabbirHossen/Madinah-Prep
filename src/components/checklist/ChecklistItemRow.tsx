@@ -30,7 +30,7 @@ type ChecklistItemRowProps = CatalogRowProps | CustomRowProps;
 const REQUIREMENTS: Requirement[] = ["required", "conditional", "optional"];
 
 const INTERACTIVE_CARD_CLASS =
-  "print-avoid-break group flex h-full cursor-pointer flex-wrap items-start justify-between gap-3 rounded-xl border border-slate-200 bg-white p-4 transition-colors hover:border-blue-300 hover:bg-slate-50/60 dark:border-slate-800 dark:bg-slate-900 dark:hover:border-blue-700 dark:hover:bg-slate-800/40 print:gap-2 print:rounded-lg print:px-3 print:py-2";
+  "print-avoid-break group flex h-full cursor-pointer flex-wrap items-start justify-between gap-2.5 rounded-xl border border-slate-200 bg-white p-3.5 transition-colors hover:border-blue-300 hover:bg-slate-50/60 sm:gap-3 sm:p-4 dark:border-slate-800 dark:bg-slate-900 dark:hover:border-blue-700 dark:hover:bg-slate-800/40 print:gap-2 print:rounded-lg print:px-3 print:py-2";
 
 function checkboxButtonClass(checked: boolean): string {
   return [
@@ -93,20 +93,20 @@ export function ChecklistItemRow(props: ChecklistItemRowProps) {
 
     if (isEditing) {
       return (
-        <li className="print-avoid-break rounded-xl border border-blue-300 bg-white p-4 dark:border-blue-800 dark:bg-slate-900">
-          <form onSubmit={handleSave} className="grid gap-3 sm:grid-cols-12">
+        <li className="print-avoid-break h-full rounded-xl border border-blue-300 bg-white p-3.5 sm:p-4 dark:border-blue-800 dark:bg-slate-900">
+          <form onSubmit={handleSave} className="grid grid-cols-1 gap-2.5 sm:grid-cols-2">
             <input
               type="text"
               value={editName}
               onChange={(event) => setEditName(event.target.value)}
               aria-label={t("checklist.customForm.nameLabel")}
-              className="rounded-lg border border-slate-300 bg-white px-3 py-1.5 text-sm sm:col-span-5 dark:border-slate-700 dark:bg-slate-800"
+              className="w-full rounded-lg border border-slate-300 bg-white px-3 py-1.5 text-sm sm:col-span-2 dark:border-slate-700 dark:bg-slate-800"
             />
             <select
               value={editCategoryId}
               onChange={(event) => setEditCategoryId(event.target.value)}
               aria-label={t("checklist.customForm.categoryLabel")}
-              className="rounded-lg border border-slate-300 bg-white px-2.5 py-1.5 text-sm sm:col-span-3 dark:border-slate-700 dark:bg-slate-800"
+              className="w-full rounded-lg border border-slate-300 bg-white px-2.5 py-1.5 text-sm dark:border-slate-700 dark:bg-slate-800"
             >
               {catalogCategories.map((category) => (
                 <option key={category.id} value={category.id}>
@@ -118,7 +118,7 @@ export function ChecklistItemRow(props: ChecklistItemRowProps) {
               value={editRequirement}
               onChange={(event) => setEditRequirement(event.target.value as Requirement)}
               aria-label={t("checklist.customForm.requirementLabel")}
-              className="rounded-lg border border-slate-300 bg-white px-2.5 py-1.5 text-sm sm:col-span-2 dark:border-slate-700 dark:bg-slate-800"
+              className="w-full rounded-lg border border-slate-300 bg-white px-2.5 py-1.5 text-sm dark:border-slate-700 dark:bg-slate-800"
             >
               {REQUIREMENTS.map((req) => (
                 <option key={req} value={req}>
@@ -126,7 +126,7 @@ export function ChecklistItemRow(props: ChecklistItemRowProps) {
                 </option>
               ))}
             </select>
-            <div className="flex items-center gap-2 sm:col-span-2 sm:justify-end">
+            <div className="flex flex-wrap items-center justify-end gap-2 sm:col-span-2">
               <button
                 type="submit"
                 className="rounded-lg bg-blue-600 px-3 py-1.5 text-xs font-medium text-white hover:bg-blue-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600"

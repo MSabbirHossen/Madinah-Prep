@@ -40,14 +40,14 @@ export function CustomItemForm({ defaultCategoryId, onAdd }: CustomItemFormProps
   return (
     <form
       onSubmit={handleSubmit}
-      className="no-print rounded-2xl border border-slate-200 bg-white p-5 shadow-xs dark:border-slate-800 dark:bg-slate-900"
+      className="no-print rounded-2xl border border-slate-200 bg-white p-4 shadow-xs sm:p-5 dark:border-slate-800 dark:bg-slate-900"
     >
       <h2 className="text-base font-semibold text-slate-900 dark:text-slate-100">
         {t("checklist.customForm.heading")}
       </h2>
 
-      <div className="mt-4 grid gap-3 sm:grid-cols-12">
-        <div className="sm:col-span-5">
+      <div className="mt-3 grid grid-cols-1 gap-3 sm:mt-4 sm:grid-cols-12">
+        <div className="sm:col-span-12 md:col-span-5">
           <label
             htmlFor="custom-item-name"
             className="block text-xs font-medium text-slate-700 dark:text-slate-300"
@@ -69,7 +69,7 @@ export function CustomItemForm({ defaultCategoryId, onAdd }: CustomItemFormProps
           />
         </div>
 
-        <div className="sm:col-span-3">
+        <div className="sm:col-span-6 md:col-span-3">
           <label
             htmlFor="custom-item-category"
             className="block text-xs font-medium text-slate-700 dark:text-slate-300"
@@ -90,7 +90,7 @@ export function CustomItemForm({ defaultCategoryId, onAdd }: CustomItemFormProps
           </select>
         </div>
 
-        <div className="sm:col-span-2">
+        <div className="sm:col-span-6 md:col-span-2">
           <label
             htmlFor="custom-item-requirement"
             className="block text-xs font-medium text-slate-700 dark:text-slate-300"
@@ -111,12 +111,12 @@ export function CustomItemForm({ defaultCategoryId, onAdd }: CustomItemFormProps
           </select>
         </div>
 
-        <div className="flex items-end sm:col-span-2">
+        <div className="flex items-end sm:col-span-12 md:col-span-2">
           <button
             type="submit"
             className="inline-flex w-full items-center justify-center gap-1.5 rounded-lg bg-blue-600 px-3 py-2 text-sm font-medium text-white transition-colors hover:bg-blue-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600"
           >
-            <Plus className="h-4 w-4" aria-hidden="true" />
+            <Plus className="h-4 w-4 shrink-0" aria-hidden="true" />
             <span>{t("checklist.customForm.submit")}</span>
           </button>
         </div>

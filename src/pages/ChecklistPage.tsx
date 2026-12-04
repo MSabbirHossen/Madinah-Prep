@@ -161,8 +161,8 @@ export function ChecklistPage() {
     selectedCategory === "all" || selectedCategory === "food" || selectedCategory === "household";
 
   return (
-    <div className="grid grid-cols-1 gap-6 lg:grid-cols-[20rem_minmax(0,1fr)] lg:items-start print:block">
-      <aside className="sidebar-scroll rounded-2xl border border-slate-200 bg-white p-5 shadow-xs lg:sticky lg:top-20 lg:max-h-[calc(100vh-6.5rem)] lg:overflow-y-auto lg:overscroll-contain dark:border-slate-800 dark:bg-slate-900 print:mb-4 print:max-h-none print:overflow-visible print:border-0 print:p-0 print:shadow-none">
+    <div className="grid grid-cols-1 gap-4 lg:grid-cols-[19rem_minmax(0,1fr)] lg:items-start lg:gap-6 print:block">
+      <aside className="sidebar-scroll rounded-2xl border border-slate-200 bg-white p-4 shadow-xs sm:p-5 lg:sticky lg:top-20 lg:max-h-[calc(100vh-6.5rem)] lg:overflow-y-auto lg:overscroll-contain dark:border-slate-800 dark:bg-slate-900 print:mb-4 print:max-h-none print:overflow-visible print:border-0 print:p-0 print:shadow-none">
         <div className="flex items-start justify-between gap-3">
           <div className="min-w-0">
             <h1 className="text-xl font-semibold tracking-tight text-slate-900 dark:text-slate-100">
@@ -287,7 +287,7 @@ export function ChecklistPage() {
               {t("checklist.categoryFilterLabel")}
             </p>
             <div
-              className="flex flex-wrap gap-1.5 lg:flex-col"
+              className="grid grid-cols-2 gap-1.5 sm:grid-cols-3 lg:flex lg:flex-col"
               role="group"
               aria-label={t("checklist.categoryFilterLabel")}
             >
@@ -295,14 +295,14 @@ export function ChecklistPage() {
                 type="button"
                 onClick={() => handleCategoryChange("all")}
                 className={[
-                  "flex items-center justify-between gap-2 rounded-lg px-3 py-1.5 text-start text-xs font-medium transition-colors",
+                  "flex w-full items-center justify-between gap-2 rounded-lg px-2.5 py-1.5 text-start text-xs font-medium transition-colors sm:px-3",
                   "focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600",
                   selectedCategory === "all"
                     ? "bg-blue-600 text-white"
                     : "bg-slate-100 text-slate-700 hover:bg-slate-200 dark:bg-slate-800/80 dark:text-slate-200 dark:hover:bg-slate-800",
                 ].join(" ")}
               >
-                <span>{t("checklist.allCategories")}</span>
+                <span className="truncate">{t("checklist.allCategories")}</span>
               </button>
               {catalogCategories.map((category) => {
                 const stats = categoryStats.get(category.id);
@@ -317,14 +317,14 @@ export function ChecklistPage() {
                     type="button"
                     onClick={() => handleCategoryChange(category.id)}
                     className={[
-                      "flex items-center justify-between gap-2 rounded-lg px-3 py-1.5 text-start text-xs font-medium transition-colors",
+                      "flex w-full items-center justify-between gap-1.5 rounded-lg px-2.5 py-1.5 text-start text-xs font-medium transition-colors sm:gap-2 sm:px-3",
                       "focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600",
                       selectedCategory === category.id
                         ? "bg-blue-600 text-white"
                         : "bg-slate-100 text-slate-700 hover:bg-slate-200 dark:bg-slate-800/80 dark:text-slate-200 dark:hover:bg-slate-800",
                     ].join(" ")}
                   >
-                    <span className="truncate">{category.name[language]}</span>
+                    <span className="min-w-0 truncate">{category.name[language]}</span>
                     <span
                       className={
                         selectedCategory === category.id
@@ -342,7 +342,7 @@ export function ChecklistPage() {
         </div>
       </aside>
 
-      <div className="min-w-0 space-y-6">
+      <div className="min-w-0 space-y-4 sm:space-y-6">
         <CustomItemForm defaultCategoryId={selectedCategory} onAdd={addCustomItem} />
 
         <ChecklistDisclaimers
@@ -390,10 +390,10 @@ export function ChecklistPage() {
               return (
                 <section key={category.id} className="space-y-3 print:space-y-2">
                   <div className="flex flex-wrap items-baseline justify-between gap-2 print:border-b print:border-slate-300 print:pb-1">
-                    <h2 className="text-lg font-semibold text-slate-900 dark:text-slate-100">
+                    <h2 className="min-w-0 text-base font-semibold text-slate-900 sm:text-lg dark:text-slate-100">
                       {category.name[language]}
                     </h2>
-                    <p className="text-xs font-medium text-slate-600 dark:text-slate-400">
+                    <p className="shrink-0 text-xs font-medium text-slate-600 dark:text-slate-400">
                       {t("dashboard.completedCount", {
                         completed: stats?.completed ?? 0,
                         total: stats?.total ?? 0,
