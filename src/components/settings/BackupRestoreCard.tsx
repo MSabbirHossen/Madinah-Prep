@@ -58,11 +58,11 @@ export function BackupRestoreCard() {
         </p>
       </div>
 
-      <div className="mt-3.5 grid grid-cols-1 gap-2.5 sm:grid-cols-2">
+      <div className="mt-3.5 grid grid-cols-1 gap-2.5 sm:grid-cols-2 lg:grid-cols-1 xl:grid-cols-2">
         <button
           type="button"
           onClick={() => downloadBackupJson(userData)}
-          className="inline-flex w-full items-center justify-center gap-2 rounded-lg border border-blue-200 bg-blue-50 px-3.5 py-2 text-xs font-medium text-blue-700 transition-colors hover:bg-blue-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600 dark:border-blue-900 dark:bg-blue-950/60 dark:text-blue-300 dark:hover:bg-blue-900/60"
+          className="inline-flex w-full items-center justify-center gap-2 rounded-lg border border-blue-200 bg-blue-50 px-3.5 py-2 text-xs font-medium whitespace-nowrap text-blue-700 transition-colors hover:bg-blue-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600 dark:border-blue-900 dark:bg-blue-950/60 dark:text-blue-300 dark:hover:bg-blue-900/60"
         >
           <Download className="h-4 w-4 shrink-0" aria-hidden="true" />
           <span>{t("exportBackup.exportJson")}</span>
@@ -79,7 +79,7 @@ export function BackupRestoreCard() {
         <button
           type="button"
           onClick={() => fileInputRef.current?.click()}
-          className="inline-flex w-full items-center justify-center gap-2 rounded-lg border border-slate-300 bg-white px-3.5 py-2 text-xs font-medium text-slate-800 transition-colors hover:bg-slate-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-100 dark:hover:bg-slate-700"
+          className="inline-flex w-full items-center justify-center gap-2 rounded-lg border border-slate-300 bg-white px-3.5 py-2 text-xs font-medium whitespace-nowrap text-slate-800 transition-colors hover:bg-slate-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-100 dark:hover:bg-slate-700"
         >
           <Upload className="h-4 w-4 shrink-0" aria-hidden="true" />
           <span>{t("exportBackup.restoreJson")}</span>
@@ -105,18 +105,18 @@ export function BackupRestoreCard() {
         <div
           role="dialog"
           aria-label={t("exportBackup.confirmTitle")}
-          className="mt-4 rounded-xl border border-amber-200 bg-amber-50/80 p-4 dark:border-amber-900/70 dark:bg-amber-950/40"
+          className="mt-4 rounded-xl border border-amber-200 bg-amber-50 p-4 dark:border-amber-700/60 dark:bg-amber-950/35"
         >
           <div className="flex items-start gap-2.5">
             <FileJson
-              className="mt-0.5 h-4 w-4 shrink-0 text-amber-800 dark:text-amber-300"
+              className="mt-0.5 h-4 w-4 shrink-0 text-amber-700 dark:text-amber-400"
               aria-hidden="true"
             />
             <div className="min-w-0 flex-1">
               <h3 className="text-sm font-semibold text-amber-950 dark:text-amber-200">
                 {t("exportBackup.confirmTitle")}
               </h3>
-              <p className="mt-1 text-xs text-amber-900/90 dark:text-amber-200/90">
+              <p className="mt-1 text-xs text-amber-900 dark:text-slate-200">
                 {t("exportBackup.confirmDescription")}
               </p>
               <p className="mt-1.5 text-xs font-medium text-amber-950 dark:text-amber-100">
