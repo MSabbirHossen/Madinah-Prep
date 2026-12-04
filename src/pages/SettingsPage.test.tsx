@@ -76,4 +76,59 @@ describe("SettingsPage & BackupRestoreCard", () => {
     expect(loadUserData().displayName).toBe("Restored Student");
     expect(screen.getByRole("status")).toHaveTextContent("ব্যাকআপ সফলভাবে রিস্টোর হয়েছে।");
   });
+
+  it("requires confirmation before unchecking all completed items on Reset Progress", async () => {
+    saveUserData({
+      schemaVersion: 1,
+      displayName: "Keep Name",
+      preferences: { language: "en", theme: "light" },
+      checklistState: [
+        { itemId: "doc-photos", completed: true },
+        { itemId: "ess-bicycle", completed: true, requirementOverride: "required" },
+      ],
+      customItems: [
+        {
+          id: "custom-1",
+          categoryId: "essentials",
+          name: "Custom belt",
+          completed: true,
+          requirement: "required",
+          createdAt: "2026-11-30T00:00:00.000Z",
+          updatedAt: "2026-11-30T00:00:00.000Z",
+        },
+      ],
+      updatedAt: "2026-11-30T00:00:00.000Z",
+    });
+
+    const user = userEvent.setup();
+    renderSettings();
+
+    const resetButton = screen.getByRole("button", { name: "Reset Progress" });
+    expect(resetButton).toBeEnabled();
+
+    await user.click(resetButton);
+    expect(screen.getByRole("dialog", { name: "Confirm Progress Reset" })).toBeInTheDocument();
+    expect(screen.getByText("Completed items to uncheck: 3")).toBeInTheDocument();
+
+    await user.click(screen.getByRole("button", { name: "Cancel" }));
+    expect(
+      screen.queryByRole("dialog", { name: "Confirm Progress Reset" }),
+    ).not.toBeInTheDocument();
+    expect(loadUserData().checklistState).toHaveLength(2);
+
+    await user.click(resetButton);
+    await user.click(screen.getByRole("button", { name: "Uncheck All Items" }));
+
+    const updated = loadUserData();
+    expect(updated.displayName).toBe("Keep Name");
+    expect(updated.checklistState).toEqual([
+      { itemId: "ess-bicycle", completed: false, requirementOverride: "required" },
+    ]);
+    expect(updated.customItems).toHaveLength(1);
+    expect(updated.customItems[0].completed).toBe(false);
+    expect(screen.getByRole("status")).toHaveTextContent(
+      "All checklist items have been unchecked.",
+    );
+    expect(screen.getByRole("button", { name: "Reset Progress" })).toBeDisabled();
+  });
 });

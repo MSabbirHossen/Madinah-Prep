@@ -215,6 +215,23 @@ export function UserDataProvider({ children }: { children: ReactNode }) {
     saveUserData(normalized);
   };
 
+  const resetProgress = () => {
+    const now = new Date().toISOString();
+    updateAndPersist((prev) => ({
+      ...prev,
+      checklistState: prev.checklistState
+        .filter((entry) => entry.requirementOverride !== undefined)
+        .map((entry) => ({
+          itemId: entry.itemId,
+          completed: false,
+          requirementOverride: entry.requirementOverride,
+        })),
+      customItems: prev.customItems.map((item) =>
+        item.completed ? { ...item, completed: false, updatedAt: now } : item,
+      ),
+    }));
+  };
+
   return (
     <UserDataContext.Provider
       value={{
@@ -229,6 +246,7 @@ export function UserDataProvider({ children }: { children: ReactNode }) {
         toggleCustomItem,
         deleteCustomItem,
         replaceUserData,
+        resetProgress,
       }}
     >
       <AppPreferencesContext.Provider

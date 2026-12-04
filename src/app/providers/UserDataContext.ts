@@ -19,6 +19,7 @@ export interface UserDataContextValue {
   toggleCustomItem: (id: string) => void;
   deleteCustomItem: (id: string) => void;
   replaceUserData: (nextData: UserData) => void;
+  resetProgress: () => void;
 }
 
 export const UserDataContext = createContext<UserDataContextValue | null>(null);

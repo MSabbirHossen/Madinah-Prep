@@ -1,4 +1,4 @@
-import { Download, FileJson, Upload } from "lucide-react";
+import { Download, FileJson, RotateCcw, Upload } from "lucide-react";
 import { useRef, useState, type ChangeEvent } from "react";
 import { useTranslation } from "react-i18next";
 import { useUserData } from "../../hooks/useUserData";
@@ -11,12 +11,18 @@ import type { UserData } from "../../types";
 
 export function BackupRestoreCard() {
   const { t } = useTranslation();
-  const { userData, replaceUserData } = useUserData();
+  const { userData, replaceUserData, resetProgress } = useUserData();
   const fileInputRef = useRef<HTMLInputElement>(null);
 
   const [pendingRestore, setPendingRestore] = useState<UserData | null>(null);
   const [restoreError, setRestoreError] = useState<BackupParseError | null>(null);
   const [restoreSuccess, setRestoreSuccess] = useState(false);
+  const [isResetConfirmOpen, setIsResetConfirmOpen] = useState(false);
+  const [resetSuccess, setResetSuccess] = useState(false);
+
+  const completedCatalogCount = userData.checklistState.filter((item) => item.completed).length;
+  const completedCustomCount = userData.customItems.filter((item) => item.completed).length;
+  const totalCompletedCount = completedCatalogCount + completedCustomCount;
 
   const handleFileChange = async (event: ChangeEvent<HTMLInputElement>) => {
     const file = event.target.files?.[0];
@@ -27,6 +33,8 @@ export function BackupRestoreCard() {
 
     setRestoreError(null);
     setRestoreSuccess(false);
+    setResetSuccess(false);
+    setIsResetConfirmOpen(false);
     const result = await parseBackupFile(file);
     if (!result.ok) {
       setPendingRestore(null);
@@ -45,6 +53,21 @@ export function BackupRestoreCard() {
     setPendingRestore(null);
     setRestoreError(null);
     setRestoreSuccess(true);
+    setResetSuccess(false);
+  };
+
+  const handleOpenResetConfirm = () => {
+    setPendingRestore(null);
+    setRestoreError(null);
+    setRestoreSuccess(false);
+    setResetSuccess(false);
+    setIsResetConfirmOpen(true);
+  };
+
+  const handleConfirmReset = () => {
+    resetProgress();
+    setIsResetConfirmOpen(false);
+    setResetSuccess(true);
   };
 
   return (
@@ -84,6 +107,16 @@ export function BackupRestoreCard() {
           <Upload className="h-4 w-4 shrink-0" aria-hidden="true" />
           <span>{t("exportBackup.restoreJson")}</span>
         </button>
+
+        <button
+          type="button"
+          disabled={totalCompletedCount === 0}
+          onClick={handleOpenResetConfirm}
+          className="inline-flex w-full items-center justify-center gap-2 rounded-lg border border-rose-200 bg-rose-50 px-3.5 py-2 text-xs font-medium whitespace-nowrap text-rose-700 transition-colors hover:bg-rose-100 disabled:cursor-not-allowed disabled:opacity-50 sm:col-span-2 lg:col-span-1 xl:col-span-2 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-rose-600 dark:border-rose-800/70 dark:bg-rose-950/35 dark:text-rose-300 dark:hover:bg-rose-950/60"
+        >
+          <RotateCcw className="h-4 w-4 shrink-0" aria-hidden="true" />
+          <span>{t("exportBackup.resetProgress")}</span>
+        </button>
       </div>
 
       {restoreError && (
@@ -92,13 +125,55 @@ export function BackupRestoreCard() {
         </p>
       )}
 
-      {restoreSuccess && (
+      {(restoreSuccess || resetSuccess) && (
         <p
           role="status"
           className="mt-3 text-xs font-medium text-emerald-700 dark:text-emerald-400"
         >
-          {t("exportBackup.restoreSuccess")}
+          {resetSuccess ? t("exportBackup.resetSuccess") : t("exportBackup.restoreSuccess")}
         </p>
+      )}
+
+      {isResetConfirmOpen && (
+        <div
+          role="dialog"
+          aria-label={t("exportBackup.resetConfirmTitle")}
+          className="mt-4 rounded-xl border border-rose-200 bg-rose-50 p-4 dark:border-rose-800/70 dark:bg-rose-950/35"
+        >
+          <div className="flex items-start gap-2.5">
+            <RotateCcw
+              className="mt-0.5 h-4 w-4 shrink-0 text-rose-700 dark:text-rose-400"
+              aria-hidden="true"
+            />
+            <div className="min-w-0 flex-1">
+              <h3 className="text-sm font-semibold text-rose-950 dark:text-rose-200">
+                {t("exportBackup.resetConfirmTitle")}
+              </h3>
+              <p className="mt-1 text-xs leading-relaxed text-rose-900 dark:text-slate-200">
+                {t("exportBackup.resetConfirmDescription")}
+              </p>
+              <p className="mt-1.5 text-xs font-medium tabular-nums text-rose-950 dark:text-rose-100">
+                {t("exportBackup.resetConfirmDetails", { count: totalCompletedCount })}
+              </p>
+              <div className="mt-3 flex flex-wrap gap-2">
+                <button
+                  type="button"
+                  onClick={handleConfirmReset}
+                  className="rounded-lg bg-rose-600 px-3 py-1.5 text-xs font-medium text-white hover:bg-rose-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-rose-600"
+                >
+                  {t("exportBackup.resetConfirmButton")}
+                </button>
+                <button
+                  type="button"
+                  onClick={() => setIsResetConfirmOpen(false)}
+                  className="rounded-lg border border-slate-300 bg-white px-3 py-1.5 text-xs font-medium text-slate-700 hover:bg-slate-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200"
+                >
+                  {t("exportBackup.cancelButton")}
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
       )}
 
       {pendingRestore && (

@@ -146,6 +146,12 @@
     "confirmButton": "Replace & Restore",
     "cancelButton": "Cancel",
     "restoreSuccess": "Backup restored successfully.",
+    "resetProgress": "Reset Progress",
+    "resetConfirmTitle": "Confirm Progress Reset",
+    "resetConfirmDescription": "This will uncheck all completed catalog and personal checklist items. Your display name, custom items, and preferences will stay intact.",
+    "resetConfirmDetails": "Completed items to uncheck: {{count}}",
+    "resetConfirmButton": "Uncheck All Items",
+    "resetSuccess": "All checklist items have been unchecked.",
     "errors": {
       "file-too-large": "Backup file exceeds the 2 MB size limit.",
       "invalid-json": "Selected file is not valid JSON.",
