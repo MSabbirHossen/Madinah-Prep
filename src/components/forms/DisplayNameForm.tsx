@@ -54,7 +54,7 @@ export function DisplayNameForm({ mode = "dashboard" }: DisplayNameFormProps) {
   if (mode === "dashboard" && !isEditing && hasSavedName) {
     return (
       <div>
-        <h1 className="text-2xl font-semibold tracking-tight text-slate-900 dark:text-slate-100">
+        <h1 className="text-xl font-semibold tracking-tight text-slate-900 sm:text-2xl dark:text-slate-100">
           {t("onboarding.greeting", { name: userData.displayName })}
         </h1>
         <p className="mt-1 text-sm text-slate-600 dark:text-slate-300">{t("dashboard.subtitle")}</p>
@@ -71,7 +71,7 @@ export function DisplayNameForm({ mode = "dashboard" }: DisplayNameFormProps) {
           </h2>
         ) : (
           <>
-            <h1 className="text-2xl font-semibold tracking-tight text-slate-900 dark:text-slate-100">
+            <h1 className="text-xl font-semibold tracking-tight text-slate-900 sm:text-2xl dark:text-slate-100">
               {t("onboarding.welcomeTitle")}
             </h1>
             <p className="mt-1 max-w-2xl text-sm text-slate-600 dark:text-slate-300">
@@ -81,8 +81,11 @@ export function DisplayNameForm({ mode = "dashboard" }: DisplayNameFormProps) {
         )}
       </div>
 
-      <form onSubmit={handleSubmit} className="flex flex-wrap items-end gap-3">
-        <div className="min-w-0 flex-1 sm:max-w-sm">
+      <form
+        onSubmit={handleSubmit}
+        className="flex flex-col gap-2.5 sm:flex-row sm:items-end sm:gap-3"
+      >
+        <div className="w-full sm:min-w-0 sm:flex-1 sm:max-w-sm">
           <label
             htmlFor="display-name-input"
             className="block text-sm font-medium text-slate-700 dark:text-slate-300"
@@ -99,10 +102,10 @@ export function DisplayNameForm({ mode = "dashboard" }: DisplayNameFormProps) {
           />
         </div>
 
-        <div className="flex items-center gap-2">
+        <div className="flex flex-wrap items-center gap-2">
           <button
             type="submit"
-            className="rounded-lg bg-blue-600 px-4 py-2 text-sm font-medium text-white transition-colors hover:bg-blue-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600"
+            className="w-full rounded-lg bg-blue-600 px-4 py-2 text-sm font-medium text-white transition-colors hover:bg-blue-700 sm:w-auto focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600"
           >
             {t("onboarding.saveName")}
           </button>
@@ -110,7 +113,7 @@ export function DisplayNameForm({ mode = "dashboard" }: DisplayNameFormProps) {
             <button
               type="button"
               onClick={() => setIsEditing(false)}
-              className="rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm font-medium text-slate-700 transition-colors hover:bg-slate-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200 dark:hover:bg-slate-700"
+              className="w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm font-medium text-slate-700 transition-colors hover:bg-slate-100 sm:w-auto focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200 dark:hover:bg-slate-700"
             >
               {t("onboarding.cancel")}
             </button>

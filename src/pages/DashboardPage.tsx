@@ -49,7 +49,7 @@ export function DashboardPage() {
       ref={dashboardCaptureRef}
       className="grid grid-cols-1 gap-4 lg:grid-cols-2 lg:items-start"
     >
-      <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-xs lg:col-start-1 lg:row-start-1 dark:border-slate-800 dark:bg-slate-900">
+      <div className="rounded-2xl border border-slate-200 bg-white p-4 shadow-xs sm:p-5 lg:col-start-1 lg:row-start-1 dark:border-slate-800 dark:bg-slate-900">
         <DisplayNameForm />
 
         <div className="mt-4 rounded-xl border border-slate-200 bg-slate-50 p-3.5 dark:border-slate-800 dark:bg-slate-950/60">
@@ -129,7 +129,7 @@ export function DashboardPage() {
         <h2 className="text-base font-semibold text-slate-900 dark:text-slate-100">
           {t("dashboard.categorySummaryTitle")}
         </h2>
-        <div className="grid gap-2.5 sm:grid-cols-2 print:grid-cols-3 print:gap-2">
+        <div className="grid grid-cols-1 gap-2.5 min-[480px]:grid-cols-2 print:grid-cols-3 print:gap-2">
           {byCategory.map((stats) => {
             const category = catalogCategories.find((c) => c.id === stats.categoryId);
             if (!category) {
@@ -142,13 +142,13 @@ export function DashboardPage() {
               <Link
                 key={category.id}
                 to={`/checklist?category=${category.id}`}
-                className="print-avoid-break rounded-xl border border-slate-200 bg-white p-3 transition-colors hover:border-blue-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600 dark:border-slate-800 dark:bg-slate-900 dark:hover:border-blue-700"
+                className="print-avoid-break rounded-xl border border-slate-200 bg-white p-3.5 transition-colors hover:border-blue-300 hover:bg-slate-50/70 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600 dark:border-slate-800 dark:bg-slate-900 dark:hover:border-blue-700 dark:hover:bg-slate-800/40"
               >
                 <div className="flex items-baseline justify-between gap-2">
-                  <h3 className="text-sm font-semibold text-slate-900 dark:text-slate-100">
+                  <h3 className="min-w-0 text-sm font-semibold text-slate-900 dark:text-slate-100">
                     {category.name[language]}
                   </h3>
-                  <span className="text-sm font-semibold text-emerald-700 dark:text-emerald-400">
+                  <span className="shrink-0 text-sm font-semibold text-emerald-700 dark:text-emerald-400">
                     {percentLabel}
                   </span>
                 </div>
