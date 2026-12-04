@@ -1750,7 +1750,7 @@
       "ar": "زيت طبخ (صويا)"
     },
     "requirement": "required",
-    "purchaseLocation": "before-travel",
+    "purchaseLocation": "saudi-arabia",
     "source": {
       "originalText": "–সয়াবিন তেল SA",
       "originalMarkers": ["SA"],
