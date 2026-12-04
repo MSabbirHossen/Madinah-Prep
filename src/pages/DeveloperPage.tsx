@@ -261,7 +261,7 @@ export function DeveloperPage() {
         <h2 className="mb-3 text-base font-semibold text-slate-900 sm:mb-4 sm:text-lg dark:text-slate-100">
           {t("developer.connectTitle")}
         </h2>
-        <div className="grid grid-cols-1 gap-2.5 min-[460px]:grid-cols-2 sm:gap-3 lg:grid-cols-3">
+        <div className="grid grid-cols-1 gap-2.5 min-[460px]:grid-cols-2 sm:gap-3 md:grid-cols-3">
           {DEVELOPER_LINKS.map(({ key, href, external }) => (
             <a
               key={key}
