@@ -15,7 +15,6 @@ const SAMPLE_CATALOG: CatalogItem[] = [
     requirement: "required",
     purchaseLocation: "before-travel",
     source: {
-      page: [1],
       originalText: "req-1",
       originalMarkers: [],
       verificationStatus: "verified",
@@ -29,7 +28,6 @@ const SAMPLE_CATALOG: CatalogItem[] = [
     requirement: "optional",
     purchaseLocation: "before-travel",
     source: {
-      page: [1],
       originalText: "opt-1",
       originalMarkers: [],
       verificationStatus: "verified",
@@ -43,7 +41,6 @@ const SAMPLE_CATALOG: CatalogItem[] = [
     requirement: "conditional",
     purchaseLocation: "saudi-arabia",
     source: {
-      page: [1],
       originalText: "cond-1",
       originalMarkers: ["SA"],
       verificationStatus: "verified",
@@ -57,7 +54,6 @@ const SAMPLE_CATALOG: CatalogItem[] = [
     requirement: "optional",
     purchaseLocation: "undetermined",
     source: {
-      page: [1],
       originalText: "book-opt",
       originalMarkers: [],
       verificationStatus: "verified",

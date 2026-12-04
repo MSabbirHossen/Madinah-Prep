@@ -21,7 +21,6 @@ export interface CatalogItem {
   requirement: Requirement;
   purchaseLocation: PurchaseLocation;
   source: {
-    page: number[];
     originalText: string;
     originalMarkers: string[];
     verificationStatus: "verified" | "needs-review";

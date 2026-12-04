@@ -10,9 +10,8 @@
     "requirement": "required",
     "purchaseLocation": "before-travel",
     "source": {
-      "page": [1],
-      "originalText": "–মানি এক্সচেঞ্জ ⬅",
-      "originalMarkers": ["⬅️"],
+      "originalText": "–মানি এক্সচেঞ্জ",
+      "originalMarkers": [],
       "verificationStatus": "needs-review"
     },
     "active": true
@@ -33,9 +32,10 @@
     "requirement": "conditional",
     "purchaseLocation": "saudi-arabia",
     "source": {
-      "page": [1],
       "originalText": "–সাইকেল | –সাইকেল (কেনা লাগতে পারে) SA",
-      "originalMarkers": ["SA"],
+      "originalMarkers": [
+        "SA"
+      ],
       "verificationStatus": "verified"
     },
     "active": true
@@ -56,9 +56,8 @@
     "requirement": "required",
     "purchaseLocation": "before-travel",
     "source": {
-      "page": [2],
-      "originalText": "–লাগেজ ২✅",
-      "originalMarkers": ["✅"],
+      "originalText": "–লাগেজ ২",
+      "originalMarkers": [],
       "verificationStatus": "verified"
     },
     "active": true
@@ -68,15 +67,14 @@
     "categoryId": "essentials",
     "name": {
       "bn": "হাত ব্যাগ",
-      "en": "Hand bag / carry-on bag",
+      "en": "Cabin Ladge/ carry-on bag",
       "ar": "حقيبة يد"
     },
     "requirement": "required",
     "purchaseLocation": "before-travel",
     "source": {
-      "page": [2],
-      "originalText": "–হাত ব্যাগ⬅",
-      "originalMarkers": ["⬅️"],
+      "originalText": "–হাত ব্যাগ",
+      "originalMarkers": [],
       "verificationStatus": "verified"
     },
     "active": true
@@ -97,9 +95,8 @@
     "requirement": "required",
     "purchaseLocation": "before-travel",
     "source": {
-      "page": [2],
-      "originalText": "–স্কুল ব্যাগ (মাস্ট)✅",
-      "originalMarkers": ["✅"],
+      "originalText": "–স্কুল ব্যাগ (মাস্ট)",
+      "originalMarkers": [],
       "verificationStatus": "verified"
     },
     "active": true
@@ -115,9 +112,8 @@
     "requirement": "required",
     "purchaseLocation": "undetermined",
     "source": {
-      "page": [4],
-      "originalText": "–তালা✅",
-      "originalMarkers": ["✅"],
+      "originalText": "–তালা",
+      "originalMarkers": [],
       "verificationStatus": "verified"
     },
     "active": true
@@ -133,9 +129,52 @@
     "requirement": "required",
     "purchaseLocation": "undetermined",
     "source": {
-      "page": [4],
-      "originalText": "–ঘড়ি✅",
-      "originalMarkers": ["✅"],
+      "originalText": "–ঘড়ি",
+      "originalMarkers": [],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "ess-dual-currency-card",
+    "categoryId": "essentials",
+    "name": {
+      "bn": "ডুয়াল কারেন্সি কার্ড",
+      "en": "Dual-currency bank card",
+      "ar": "بطاقة بنكية مزدوجة العملة"
+    },
+    "note": {
+      "bn": "তাৎক্ষণিক খরচের জন্য সৌদি রিয়াল ক্যাশের পাশাপাশি সাথে রাখুন",
+      "en": "Useful alongside Saudi Riyal cash for immediate travel expenses",
+      "ar": "مفيدة بجانب النقد بالريال السعودي للمصروفات الفورية"
+    },
+    "requirement": "conditional",
+    "purchaseLocation": "before-travel",
+    "source": {
+      "originalText": "মানি এক্সচেঞ্জ (সৌদি রিয়াল ক্যাশ ও ডুয়াল কারেন্সি কার্ড)",
+      "originalMarkers": [],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "doc-passport-visa-admission",
+    "categoryId": "documents",
+    "name": {
+      "bn": "পাসপোর্ট, ভিসা ও অ্যাডমিশন/স্কলারশিপ ডকুমেন্টের মূল কপি",
+      "en": "Passport, visa & admission/scholarship documents (originals)",
+      "ar": "جواز السفر والتأشيرة ووثائق القبول/المنحة (الأصول)"
+    },
+    "note": {
+      "bn": "ডিজিটাল ব্যাকআপ ও মূল কপি হ্যান্ড ব্যাগে রাখুন",
+      "en": "Keep originals and digital backups in carry-on luggage",
+      "ar": "احتفظ بالأصول والنسخ الرقمية في حقيبة اليد"
+    },
+    "requirement": "required",
+    "purchaseLocation": "before-travel",
+    "source": {
+      "originalText": "পাসপোর্ট, ভিসা ও অ্যাডমিশন/স্কলারশিপ ডকুমেন্টের মূল কপি ও ফটোকপি [gemini-code supplemental]",
+      "originalMarkers": [],
       "verificationStatus": "verified"
     },
     "active": true
@@ -151,9 +190,8 @@
     "requirement": "required",
     "purchaseLocation": "before-travel",
     "source": {
-      "page": [1],
-      "originalText": "–নিকাহনামা অনুবাদ ✅",
-      "originalMarkers": ["✅"],
+      "originalText": "–নিকাহনামা অনুবাদ",
+      "originalMarkers": [],
       "verificationStatus": "needs-review"
     },
     "active": true
@@ -169,9 +207,8 @@
     "requirement": "required",
     "purchaseLocation": "before-travel",
     "source": {
-      "page": [1],
-      "originalText": "–নিকাহনামা এটেস্টেড✅",
-      "originalMarkers": ["✅"],
+      "originalText": "–নিকাহনামা এটেস্টেড",
+      "originalMarkers": [],
       "verificationStatus": "needs-review"
     },
     "active": true
@@ -185,16 +222,15 @@
       "ar": "صور شخصية"
     },
     "quantity": {
-      "bn": "৫০ কপি",
-      "en": "50 copies",
-      "ar": "50 نسخة"
+      "bn": "১৫ কপি",
+      "en": "15 copies",
+      "ar": "15 نسخة"
     },
     "requirement": "required",
     "purchaseLocation": "before-travel",
     "source": {
-      "page": [1],
-      "originalText": "–ছবি ৫০ কপি ✅",
-      "originalMarkers": ["✅"],
+      "originalText": "–ছবি ৫০ কপি",
+      "originalMarkers": [],
       "verificationStatus": "verified"
     },
     "active": true
@@ -215,9 +251,8 @@
     "requirement": "required",
     "purchaseLocation": "before-travel",
     "source": {
-      "page": [1],
-      "originalText": "–কাগজপত্র ফটোকপি ✅ (পর্যাপ্ত পরিমাণ সাথে রাখা )",
-      "originalMarkers": ["✅"],
+      "originalText": "–কাগজপত্র ফটোকপি (পর্যাপ্ত পরিমাণ সাথে রাখা )",
+      "originalMarkers": [],
       "verificationStatus": "verified"
     },
     "active": true
@@ -233,7 +268,6 @@
     "requirement": "required",
     "purchaseLocation": "undetermined",
     "source": {
-      "page": [1],
       "originalText": "–মিসবাহ",
       "originalMarkers": [],
       "verificationStatus": "needs-review"
@@ -249,11 +283,10 @@
       "ar": "ثوب (جبة)"
     },
     "requirement": "required",
-    "purchaseLocation": "before-travel",
+    "purchaseLocation": "saudi-arabia",
     "source": {
-      "page": [2],
-      "originalText": "–জুব্বা✅",
-      "originalMarkers": ["✅"],
+      "originalText": "–জুব্বা",
+      "originalMarkers": [],
       "verificationStatus": "verified"
     },
     "active": true
@@ -269,9 +302,8 @@
     "requirement": "required",
     "purchaseLocation": "before-travel",
     "source": {
-      "page": [2],
-      "originalText": "–ছোট পায়জামা (জুব্বার জন্য)✅",
-      "originalMarkers": ["✅"],
+      "originalText": "–ছোট পায়জামা (জুব্বার জন্য)",
+      "originalMarkers": [],
       "verificationStatus": "verified"
     },
     "active": true
@@ -287,9 +319,8 @@
     "requirement": "required",
     "purchaseLocation": "before-travel",
     "source": {
-      "page": [2],
-      "originalText": "–পাঞ্জাবি✅",
-      "originalMarkers": ["✅"],
+      "originalText": "–পাঞ্জাবি",
+      "originalMarkers": [],
       "verificationStatus": "verified"
     },
     "active": true
@@ -305,9 +336,8 @@
     "requirement": "required",
     "purchaseLocation": "before-travel",
     "source": {
-      "page": [2],
-      "originalText": "–পায়জামা✅",
-      "originalMarkers": ["✅"],
+      "originalText": "–পায়জামা",
+      "originalMarkers": [],
       "verificationStatus": "verified"
     },
     "active": true
@@ -328,9 +358,8 @@
     "requirement": "required",
     "purchaseLocation": "before-travel",
     "source": {
-      "page": [2],
-      "originalText": "–টুপি (পছন্দ মতো)✅",
-      "originalMarkers": ["✅"],
+      "originalText": "–টুপি (পছন্দ মতো)",
+      "originalMarkers": [],
       "verificationStatus": "verified"
     },
     "active": true
@@ -351,7 +380,6 @@
     "requirement": "required",
     "purchaseLocation": "before-travel",
     "source": {
-      "page": [2],
       "originalText": "–শীতের পোষাক (জ্যাকেট, ফুলহাতা গেঞ্জি, মোটা ট্রাউজার ইত্যাদি)",
       "originalMarkers": [],
       "verificationStatus": "verified"
@@ -369,9 +397,8 @@
     "requirement": "required",
     "purchaseLocation": "before-travel",
     "source": {
-      "page": [2],
-      "originalText": "–ব্লেজার⬅",
-      "originalMarkers": ["⬅️"],
+      "originalText": "–ব্লেজার",
+      "originalMarkers": [],
       "verificationStatus": "verified"
     },
     "active": true
@@ -392,9 +419,8 @@
     "requirement": "required",
     "purchaseLocation": "before-travel",
     "source": {
-      "page": [2],
-      "originalText": "–গেঞ্জি, টি শার্ট (সাদা ও অন্যান্য কালার)✅",
-      "originalMarkers": ["✅"],
+      "originalText": "–গেঞ্জি, টি শার্ট (সাদা ও অন্যান্য কালার)",
+      "originalMarkers": [],
       "verificationStatus": "verified"
     },
     "active": true
@@ -415,9 +441,30 @@
     "requirement": "required",
     "purchaseLocation": "before-travel",
     "source": {
-      "page": [2],
-      "originalText": "–লুঙ্গি ২ পিস✅",
-      "originalMarkers": ["✅"],
+      "originalText": "–লুঙ্গি ২ পিস",
+      "originalMarkers": [],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "clo-short-pants",
+    "categoryId": "clothing",
+    "name": {
+      "bn": "শর্ট প্যান্ট",
+      "en": "Short pants",
+      "ar": "سراويل قصيرة"
+    },
+    "note": {
+      "bn": "প্রয়োজন মতো",
+      "en": "As needed",
+      "ar": "حسب الحاجة"
+    },
+    "requirement": "optional",
+    "purchaseLocation": "before-travel",
+    "source": {
+      "originalText": "লুঙ্গি ও শর্ট প্যান্ট [gemini-code supplemental]",
+      "originalMarkers": [],
       "verificationStatus": "verified"
     },
     "active": true
@@ -438,9 +485,10 @@
     "requirement": "required",
     "purchaseLocation": "before-travel",
     "source": {
-      "page": [2],
-      "originalText": "–গামছা ২ পিস H✅",
-      "originalMarkers": ["H", "✅"],
+      "originalText": "–গামছা ২ পিস H",
+      "originalMarkers": [
+        "H"
+      ],
       "verificationStatus": "verified"
     },
     "active": true
@@ -461,9 +509,8 @@
     "requirement": "conditional",
     "purchaseLocation": "before-travel",
     "source": {
-      "page": [2],
-      "originalText": "–শার্ট প্যান্ট (প্রয়োজন মতো)✅",
-      "originalMarkers": ["✅"],
+      "originalText": "–শার্ট প্যান্ট (প্রয়োজন মতো)",
+      "originalMarkers": [],
       "verificationStatus": "verified"
     },
     "active": true
@@ -479,9 +526,8 @@
     "requirement": "required",
     "purchaseLocation": "before-travel",
     "source": {
-      "page": [3],
-      "originalText": "–সু-জুতা ✅",
-      "originalMarkers": ["✅"],
+      "originalText": "–সু-জুতা",
+      "originalMarkers": [],
       "verificationStatus": "verified"
     },
     "active": true
@@ -497,9 +543,8 @@
     "requirement": "required",
     "purchaseLocation": "before-travel",
     "source": {
-      "page": [3],
-      "originalText": "–স্যান্ডেল✅",
-      "originalMarkers": ["✅"],
+      "originalText": "–স্যান্ডেল",
+      "originalMarkers": [],
       "verificationStatus": "verified"
     },
     "active": true
@@ -520,9 +565,8 @@
     "requirement": "required",
     "purchaseLocation": "before-travel",
     "source": {
-      "page": [3],
-      "originalText": "–পায়ের মোজা (কয়েক পিস)✅",
-      "originalMarkers": ["✅"],
+      "originalText": "–পায়ের মোজা (কয়েক পিস)",
+      "originalMarkers": [],
       "verificationStatus": "verified"
     },
     "active": true
@@ -538,9 +582,8 @@
     "requirement": "required",
     "purchaseLocation": "before-travel",
     "source": {
-      "page": [3],
-      "originalText": "–ছাতা✅",
-      "originalMarkers": ["✅"],
+      "originalText": "–ছাতা",
+      "originalMarkers": [],
       "verificationStatus": "verified"
     },
     "active": true
@@ -556,9 +599,8 @@
     "requirement": "required",
     "purchaseLocation": "before-travel",
     "source": {
-      "page": [3],
-      "originalText": "–মাস্ক✅",
-      "originalMarkers": ["✅"],
+      "originalText": "–মাস্ক",
+      "originalMarkers": [],
       "verificationStatus": "verified"
     },
     "active": true
@@ -579,9 +621,8 @@
     "requirement": "conditional",
     "purchaseLocation": "before-travel",
     "source": {
-      "page": [3],
-      "originalText": "–রোমাল (প্রয়োজন হলে)✅",
-      "originalMarkers": ["✅"],
+      "originalText": "–রোমাল (প্রয়োজন হলে)",
+      "originalMarkers": [],
       "verificationStatus": "verified"
     },
     "active": true
@@ -597,9 +638,8 @@
     "requirement": "required",
     "purchaseLocation": "before-travel",
     "source": {
-      "page": [3],
-      "originalText": "–মাথার ক্যাপ✅",
-      "originalMarkers": ["✅"],
+      "originalText": "–মাথার ক্যাপ",
+      "originalMarkers": [],
       "verificationStatus": "verified"
     },
     "active": true
@@ -615,9 +655,8 @@
     "requirement": "required",
     "purchaseLocation": "before-travel",
     "source": {
-      "page": [3],
-      "originalText": "–কালো চশমা / ফটোসান গ্লাস✅",
-      "originalMarkers": ["✅"],
+      "originalText": "–কালো চশমা / ফটোসান গ্লাস",
+      "originalMarkers": [],
       "verificationStatus": "verified"
     },
     "active": true
@@ -638,9 +677,8 @@
     "requirement": "conditional",
     "purchaseLocation": "before-travel",
     "source": {
-      "page": [3],
-      "originalText": "–চশমাওয়ালাদের জন্য ২-৩ পিস এক্সট্রা চশমা✅",
-      "originalMarkers": ["✅"],
+      "originalText": "–চশমাওয়ালাদের জন্য ২-৩ পিস এক্সট্রা চশমা",
+      "originalMarkers": [],
       "verificationStatus": "verified"
     },
     "active": true
@@ -656,9 +694,8 @@
     "requirement": "required",
     "purchaseLocation": "before-travel",
     "source": {
-      "page": [3],
-      "originalText": "–মানিব্যাগ✅",
-      "originalMarkers": ["✅"],
+      "originalText": "–মানিব্যাগ",
+      "originalMarkers": [],
       "verificationStatus": "verified"
     },
     "active": true
@@ -674,9 +711,8 @@
     "requirement": "required",
     "purchaseLocation": "before-travel",
     "source": {
-      "page": [3],
-      "originalText": "–সেন্ট, আতর ✅",
-      "originalMarkers": ["✅"],
+      "originalText": "–সেন্ট, আতর",
+      "originalMarkers": [],
       "verificationStatus": "verified"
     },
     "active": true
@@ -692,9 +728,8 @@
     "requirement": "required",
     "purchaseLocation": "before-travel",
     "source": {
-      "page": [3],
-      "originalText": "–অনেকগুলো কলম: ম্যাটাডোর, নীল কালি✅",
-      "originalMarkers": ["✅"],
+      "originalText": "–অনেকগুলো কলম: ম্যাটাডোর, নীল কালি",
+      "originalMarkers": [],
       "verificationStatus": "verified"
     },
     "active": true
@@ -715,9 +750,8 @@
     "requirement": "required",
     "purchaseLocation": "before-travel",
     "source": {
-      "page": [3],
-      "originalText": "–পেপার A4 সাইজ ১ রিম✅",
-      "originalMarkers": ["✅"],
+      "originalText": "–পেপার A4 সাইজ ১ রিম",
+      "originalMarkers": [],
       "verificationStatus": "verified"
     },
     "active": true
@@ -733,9 +767,8 @@
     "requirement": "required",
     "purchaseLocation": "before-travel",
     "source": {
-      "page": [3],
-      "originalText": "–খাতা✅",
-      "originalMarkers": ["✅"],
+      "originalText": "–খাতা",
+      "originalMarkers": [],
       "verificationStatus": "needs-review"
     },
     "active": true
@@ -751,9 +784,8 @@
     "requirement": "required",
     "purchaseLocation": "undetermined",
     "source": {
-      "page": [3],
-      "originalText": "–নোটবুক/খাতা⬅",
-      "originalMarkers": ["⬅️"],
+      "originalText": "–নোটবুক/খাতা",
+      "originalMarkers": [],
       "verificationStatus": "needs-review"
     },
     "active": true
@@ -769,9 +801,8 @@
     "requirement": "required",
     "purchaseLocation": "undetermined",
     "source": {
-      "page": [4],
-      "originalText": "–ডাইরি⬅",
-      "originalMarkers": ["⬅️"],
+      "originalText": "–ডাইরি",
+      "originalMarkers": [],
       "verificationStatus": "needs-review"
     },
     "active": true
@@ -792,9 +823,8 @@
     "requirement": "required",
     "purchaseLocation": "before-travel",
     "source": {
-      "page": [4],
-      "originalText": "–বুক ডাইরি (অনেক নোট করতে হয়)✅",
-      "originalMarkers": ["✅"],
+      "originalText": "–বুক ডাইরি (অনেক নোট করতে হয়)",
+      "originalMarkers": [],
       "verificationStatus": "needs-review"
     },
     "active": true
@@ -810,9 +840,8 @@
     "requirement": "required",
     "purchaseLocation": "before-travel",
     "source": {
-      "page": [4],
-      "originalText": "–কলমদানি✅",
-      "originalMarkers": ["✅"],
+      "originalText": "–কলমদানি",
+      "originalMarkers": [],
       "verificationStatus": "verified"
     },
     "active": true
@@ -828,9 +857,8 @@
     "requirement": "required",
     "purchaseLocation": "before-travel",
     "source": {
-      "page": [4],
-      "originalText": "–হার্ড বোর্ড✅",
-      "originalMarkers": ["✅"],
+      "originalText": "–হার্ড বোর্ড",
+      "originalMarkers": [],
       "verificationStatus": "verified"
     },
     "active": true
@@ -846,9 +874,8 @@
     "requirement": "required",
     "purchaseLocation": "before-travel",
     "source": {
-      "page": [4],
-      "originalText": "–কার্বন পেপার✅",
-      "originalMarkers": ["✅"],
+      "originalText": "–কার্বন পেপার",
+      "originalMarkers": [],
       "verificationStatus": "verified"
     },
     "active": true
@@ -864,9 +891,8 @@
     "requirement": "required",
     "purchaseLocation": "before-travel",
     "source": {
-      "page": [4],
-      "originalText": "–হাইলাইট কলম✅",
-      "originalMarkers": ["✅"],
+      "originalText": "–হাইলাইট কলম",
+      "originalMarkers": [],
       "verificationStatus": "verified"
     },
     "active": true
@@ -882,9 +908,8 @@
     "requirement": "required",
     "purchaseLocation": "before-travel",
     "source": {
-      "page": [4],
-      "originalText": "–স্টেপলার✅",
-      "originalMarkers": ["✅"],
+      "originalText": "–স্টেপলার",
+      "originalMarkers": [],
       "verificationStatus": "verified"
     },
     "active": true
@@ -900,9 +925,8 @@
     "requirement": "required",
     "purchaseLocation": "before-travel",
     "source": {
-      "page": [4],
-      "originalText": "–পিন ✅",
-      "originalMarkers": ["✅"],
+      "originalText": "–পিন",
+      "originalMarkers": [],
       "verificationStatus": "verified"
     },
     "active": true
@@ -918,9 +942,8 @@
     "requirement": "required",
     "purchaseLocation": "before-travel",
     "source": {
-      "page": [4],
-      "originalText": "–কাঠপেন্সিল✅",
-      "originalMarkers": ["✅"],
+      "originalText": "–কাঠপেন্সিল",
+      "originalMarkers": [],
       "verificationStatus": "verified"
     },
     "active": true
@@ -936,9 +959,8 @@
     "requirement": "required",
     "purchaseLocation": "before-travel",
     "source": {
-      "page": [4],
-      "originalText": "–রাবার✅",
-      "originalMarkers": ["✅"],
+      "originalText": "–রাবার",
+      "originalMarkers": [],
       "verificationStatus": "verified"
     },
     "active": true
@@ -954,9 +976,8 @@
     "requirement": "required",
     "purchaseLocation": "before-travel",
     "source": {
-      "page": [4],
-      "originalText": "–সাপনার✅",
-      "originalMarkers": ["✅"],
+      "originalText": "–সাপনার",
+      "originalMarkers": [],
       "verificationStatus": "verified"
     },
     "active": true
@@ -972,9 +993,8 @@
     "requirement": "required",
     "purchaseLocation": "before-travel",
     "source": {
-      "page": [4],
-      "originalText": "–স্কস্টেপ✅",
-      "originalMarkers": ["✅"],
+      "originalText": "–স্কস্টেপ",
+      "originalMarkers": [],
       "verificationStatus": "verified"
     },
     "active": true
@@ -990,9 +1010,8 @@
     "requirement": "required",
     "purchaseLocation": "before-travel",
     "source": {
-      "page": [4],
-      "originalText": "–white pen✅",
-      "originalMarkers": ["✅"],
+      "originalText": "–white pen",
+      "originalMarkers": [],
       "verificationStatus": "verified"
     },
     "active": true
@@ -1013,9 +1032,10 @@
     "requirement": "required",
     "purchaseLocation": "saudi-arabia",
     "source": {
-      "page": [1],
       "originalText": "–ল্যাপটপ | –ল্যাপটপ (গিয়ে কিনতে হবে) SA",
-      "originalMarkers": ["SA"],
+      "originalMarkers": [
+        "SA"
+      ],
       "verificationStatus": "verified"
     },
     "active": true
@@ -1036,9 +1056,10 @@
     "requirement": "required",
     "purchaseLocation": "saudi-arabia",
     "source": {
-      "page": [1, 5],
       "originalText": "–হিটার | –হিটার (অবশ্যই) (গিয়ে কিনতে হবে) SA",
-      "originalMarkers": ["SA"],
+      "originalMarkers": [
+        "SA"
+      ],
       "verificationStatus": "verified"
     },
     "active": true
@@ -1059,9 +1080,10 @@
     "requirement": "required",
     "purchaseLocation": "saudi-arabia",
     "source": {
-      "page": [1, 5],
-      "originalText": "–আইরন✅ | –আইরন (গিয়ে কিনতে হবে) SA",
-      "originalMarkers": ["✅", "SA"],
+      "originalText": "–আইরন | –আইরন (গিয়ে কিনতে হবে) SA",
+      "originalMarkers": [
+        "SA"
+      ],
       "verificationStatus": "verified"
     },
     "active": true
@@ -1082,9 +1104,10 @@
     "requirement": "required",
     "purchaseLocation": "saudi-arabia",
     "source": {
-      "page": [1, 5],
-      "originalText": "–রাইস কুকার✅ | –রাইস কুকার (গিয়ে কিনতে হবে) SA",
-      "originalMarkers": ["✅", "SA"],
+      "originalText": "–রাইস কুকার | –রাইস কুকার (গিয়ে কিনতে হবে) SA",
+      "originalMarkers": [
+        "SA"
+      ],
       "verificationStatus": "verified"
     },
     "active": true
@@ -1105,9 +1128,10 @@
     "requirement": "required",
     "purchaseLocation": "saudi-arabia",
     "source": {
-      "page": [1, 5],
-      "originalText": "–ইলেকট্রিক চুলা✅ | –ইলেকট্রিক চুলা (গিয়ে কিনতে হবে) SA",
-      "originalMarkers": ["✅", "SA"],
+      "originalText": "–ইলেকট্রিক চুলা | –ইলেকট্রিক চুলা (গিয়ে কিনতে হবে) SA",
+      "originalMarkers": [
+        "SA"
+      ],
       "verificationStatus": "verified"
     },
     "active": true
@@ -1121,11 +1145,10 @@
       "ar": "سماعات أذن"
     },
     "requirement": "required",
-    "purchaseLocation": "before-travel",
+    "purchaseLocation": "saudi-arabia",
     "source": {
-      "page": [4],
-      "originalText": "–ইয়ারফোন✅",
-      "originalMarkers": ["✅"],
+      "originalText": "–ইয়ারফোন",
+      "originalMarkers": [],
       "verificationStatus": "verified"
     },
     "active": true
@@ -1139,11 +1162,10 @@
       "ar": "لوحة مفاتيح"
     },
     "requirement": "required",
-    "purchaseLocation": "before-travel",
+    "purchaseLocation": "saudi-arabia",
     "source": {
-      "page": [4],
-      "originalText": "–কিবোর্ড ✅",
-      "originalMarkers": ["✅"],
+      "originalText": "–কিবোর্ড",
+      "originalMarkers": [],
       "verificationStatus": "verified"
     },
     "active": true
@@ -1157,11 +1179,10 @@
       "ar": "فأرة حاسوب"
     },
     "requirement": "required",
-    "purchaseLocation": "before-travel",
+    "purchaseLocation": "saudi-arabia",
     "source": {
-      "page": [5],
-      "originalText": "–মাউস ✅",
-      "originalMarkers": ["✅"],
+      "originalText": "–মাউস",
+      "originalMarkers": [],
       "verificationStatus": "verified"
     },
     "active": true
@@ -1180,11 +1201,10 @@
       "ar": "ضروري جدًا"
     },
     "requirement": "required",
-    "purchaseLocation": "before-travel",
+    "purchaseLocation": "saudi-arabia",
     "source": {
-      "page": [5],
-      "originalText": "–থ্রী-পিন মাল্টিপ্লাগ (অনেক জরুরি)✅",
-      "originalMarkers": ["✅"],
+      "originalText": "–থ্রী-পিন মাল্টিপ্লাগ (অনেক জরুরি)",
+      "originalMarkers": [],
       "verificationStatus": "verified"
     },
     "active": true
@@ -1210,9 +1230,8 @@
     "requirement": "required",
     "purchaseLocation": "before-travel",
     "source": {
-      "page": [5],
-      "originalText": "– মধু : ১ কেজি✅",
-      "originalMarkers": ["✅"],
+      "originalText": "– মধু : ১ কেজি",
+      "originalMarkers": [],
       "verificationStatus": "verified"
     },
     "active": true
@@ -1233,9 +1252,8 @@
     "requirement": "required",
     "purchaseLocation": "before-travel",
     "source": {
-      "page": [5],
-      "originalText": "– কিসমিস ১ কেজি✅",
-      "originalMarkers": ["✅"],
+      "originalText": "– কিসমিস ১ কেজি",
+      "originalMarkers": [],
       "verificationStatus": "verified"
     },
     "active": true
@@ -1256,9 +1274,8 @@
     "requirement": "required",
     "purchaseLocation": "before-travel",
     "source": {
-      "page": [5],
-      "originalText": "– ইসপ গুল : ১ পোয়া✅",
-      "originalMarkers": ["✅"],
+      "originalText": "– ইসপ গুল : ১ পোয়া",
+      "originalMarkers": [],
       "verificationStatus": "needs-review"
     },
     "active": true
@@ -1279,9 +1296,8 @@
     "requirement": "required",
     "purchaseLocation": "before-travel",
     "source": {
-      "page": [5],
-      "originalText": "– তুকমা : ১ পোয়া✅",
-      "originalMarkers": ["✅"],
+      "originalText": "– তুকমা : ১ পোয়া",
+      "originalMarkers": [],
       "verificationStatus": "needs-review"
     },
     "active": true
@@ -1302,9 +1318,8 @@
     "requirement": "required",
     "purchaseLocation": "before-travel",
     "source": {
-      "page": [5],
-      "originalText": "– ম্যাগি মসলা ৩ ডজন✅",
-      "originalMarkers": ["✅"],
+      "originalText": "– ম্যাগি মসলা ৩ ডজন",
+      "originalMarkers": [],
       "verificationStatus": "needs-review"
     },
     "active": true
@@ -1325,9 +1340,8 @@
     "requirement": "required",
     "purchaseLocation": "undetermined",
     "source": {
-      "page": [5],
-      "originalText": "– চিনি : ১/২⬅",
-      "originalMarkers": ["⬅️"],
+      "originalText": "– চিনি : ১/২",
+      "originalMarkers": [],
       "verificationStatus": "needs-review"
     },
     "active": true
@@ -1348,9 +1362,8 @@
     "requirement": "required",
     "purchaseLocation": "undetermined",
     "source": {
-      "page": [5],
-      "originalText": "– লবণ ১⬅",
-      "originalMarkers": ["⬅️"],
+      "originalText": "– লবণ ১",
+      "originalMarkers": [],
       "verificationStatus": "needs-review"
     },
     "active": true
@@ -1371,9 +1384,8 @@
     "requirement": "required",
     "purchaseLocation": "before-travel",
     "source": {
-      "page": [5],
-      "originalText": "– মেথি : ১০০g✅",
-      "originalMarkers": ["✅"],
+      "originalText": "– মেথি : ১০০g",
+      "originalMarkers": [],
       "verificationStatus": "verified"
     },
     "active": true
@@ -1389,7 +1401,6 @@
     "requirement": "required",
     "purchaseLocation": "undetermined",
     "source": {
-      "page": [5],
       "originalText": "–চাউল",
       "originalMarkers": [],
       "verificationStatus": "verified"
@@ -1407,7 +1418,6 @@
     "requirement": "required",
     "purchaseLocation": "before-travel",
     "source": {
-      "page": [5],
       "originalText": "–পোলাওর চাল",
       "originalMarkers": [],
       "verificationStatus": "verified"
@@ -1425,7 +1435,6 @@
     "requirement": "required",
     "purchaseLocation": "before-travel",
     "source": {
-      "page": [6],
       "originalText": "–মশুর ডাল",
       "originalMarkers": [],
       "verificationStatus": "verified"
@@ -1443,7 +1452,6 @@
     "requirement": "required",
     "purchaseLocation": "before-travel",
     "source": {
-      "page": [6],
       "originalText": "–রান্না গরুর গোশত (প্যাকেটজাত করে)",
       "originalMarkers": [],
       "verificationStatus": "verified"
@@ -1461,7 +1469,6 @@
     "requirement": "required",
     "purchaseLocation": "before-travel",
     "source": {
-      "page": [6],
       "originalText": "–গরম মশলা (এলাচি, দারুচিনি, তেজপাতা, লং, গোল মরিচ)",
       "originalMarkers": [],
       "verificationStatus": "verified"
@@ -1484,9 +1491,8 @@
     "requirement": "required",
     "purchaseLocation": "before-travel",
     "source": {
-      "page": [6],
-      "originalText": "–মরিচের গুঁড়া ১ ✅",
-      "originalMarkers": ["✅"],
+      "originalText": "–মরিচের গুঁড়া ১",
+      "originalMarkers": [],
       "verificationStatus": "needs-review"
     },
     "active": true
@@ -1502,9 +1508,8 @@
     "requirement": "required",
     "purchaseLocation": "before-travel",
     "source": {
-      "page": [6],
-      "originalText": "–হলুদের গুঁড়া ✅",
-      "originalMarkers": ["✅"],
+      "originalText": "–হলুদের গুঁড়া",
+      "originalMarkers": [],
       "verificationStatus": "needs-review"
     },
     "active": true
@@ -1520,9 +1525,8 @@
     "requirement": "required",
     "purchaseLocation": "before-travel",
     "source": {
-      "page": [6],
-      "originalText": "–জিরার গুঁড়া✅",
-      "originalMarkers": ["✅"],
+      "originalText": "–জিরার গুঁড়া",
+      "originalMarkers": [],
       "verificationStatus": "verified"
     },
     "active": true
@@ -1538,9 +1542,8 @@
     "requirement": "required",
     "purchaseLocation": "before-travel",
     "source": {
-      "page": [6],
-      "originalText": "–মিক্স মসলা ✅",
-      "originalMarkers": ["✅"],
+      "originalText": "–মিক্স মসলা",
+      "originalMarkers": [],
       "verificationStatus": "verified"
     },
     "active": true
@@ -1556,9 +1559,8 @@
     "requirement": "required",
     "purchaseLocation": "before-travel",
     "source": {
-      "page": [6],
-      "originalText": "–ধনিয়ার গুঁড়া✅",
-      "originalMarkers": ["✅"],
+      "originalText": "–ধনিয়ার গুঁড়া",
+      "originalMarkers": [],
       "verificationStatus": "verified"
     },
     "active": true
@@ -1574,9 +1576,8 @@
     "requirement": "required",
     "purchaseLocation": "before-travel",
     "source": {
-      "page": [6],
-      "originalText": "–আদা গুঁড়া✅",
-      "originalMarkers": ["✅"],
+      "originalText": "–আদা গুঁড়া",
+      "originalMarkers": [],
       "verificationStatus": "verified"
     },
     "active": true
@@ -1592,9 +1593,8 @@
     "requirement": "required",
     "purchaseLocation": "before-travel",
     "source": {
-      "page": [6],
-      "originalText": "–রসুন গুঁড়া✅",
-      "originalMarkers": ["✅"],
+      "originalText": "–রসুন গুঁড়া",
+      "originalMarkers": [],
       "verificationStatus": "verified"
     },
     "active": true
@@ -1610,7 +1610,6 @@
     "requirement": "required",
     "purchaseLocation": "undetermined",
     "source": {
-      "page": [6],
       "originalText": "–রসুন",
       "originalMarkers": [],
       "verificationStatus": "verified"
@@ -1628,7 +1627,6 @@
     "requirement": "optional",
     "purchaseLocation": "before-travel",
     "source": {
-      "page": [6],
       "originalText": "–রুচিমতো খাবার",
       "originalMarkers": [],
       "verificationStatus": "verified"
@@ -1646,7 +1644,6 @@
     "requirement": "required",
     "purchaseLocation": "before-travel",
     "source": {
-      "page": [6],
       "originalText": "–আচার",
       "originalMarkers": [],
       "verificationStatus": "verified"
@@ -1664,7 +1661,6 @@
     "requirement": "required",
     "purchaseLocation": "before-travel",
     "source": {
-      "page": [6],
       "originalText": "–পিঠা",
       "originalMarkers": [],
       "verificationStatus": "verified"
@@ -1692,9 +1688,10 @@
     "requirement": "required",
     "purchaseLocation": "before-travel",
     "source": {
-      "page": [6],
-      "originalText": "–সরিষার তেল ২কেজি H✅",
-      "originalMarkers": ["H", "✅"],
+      "originalText": "–সরিষার তেল ২কেজি H",
+      "originalMarkers": [
+        "H"
+      ],
       "verificationStatus": "verified"
     },
     "active": true
@@ -1710,9 +1707,10 @@
     "requirement": "required",
     "purchaseLocation": "before-travel",
     "source": {
-      "page": [6],
       "originalText": "–শুকনো মরিচ H",
-      "originalMarkers": ["H"],
+      "originalMarkers": [
+        "H"
+      ],
       "verificationStatus": "verified"
     },
     "active": true
@@ -1733,9 +1731,10 @@
     "requirement": "required",
     "purchaseLocation": "saudi-arabia",
     "source": {
-      "page": [6],
       "originalText": "–পেঁয়াজ আলু (দাম কম) SA",
-      "originalMarkers": ["SA"],
+      "originalMarkers": [
+        "SA"
+      ],
       "verificationStatus": "verified"
     },
     "active": true
@@ -1756,9 +1755,8 @@
     "requirement": "required",
     "purchaseLocation": "undetermined",
     "source": {
-      "page": [6],
-      "originalText": "–কফি, চিনি, দুধ (দাম কম) ⬅",
-      "originalMarkers": ["⬅️"],
+      "originalText": "–কফি, চিনি, দুধ (দাম কম)",
+      "originalMarkers": [],
       "verificationStatus": "verified"
     },
     "active": true
@@ -1772,11 +1770,12 @@
       "ar": "زيت طبخ (صويا)"
     },
     "requirement": "required",
-    "purchaseLocation": "saudi-arabia",
+    "purchaseLocation": "before-travel",
     "source": {
-      "page": [7],
       "originalText": "–সয়াবিন তেল SA",
-      "originalMarkers": ["SA"],
+      "originalMarkers": [
+        "SA"
+      ],
       "verificationStatus": "verified"
     },
     "active": true
@@ -1792,9 +1791,10 @@
     "requirement": "required",
     "purchaseLocation": "before-travel",
     "source": {
-      "page": [2],
-      "originalText": "–গায়ে দেওয়ার কাঁথা (পাতলা) H/B✅",
-      "originalMarkers": ["H/B", "✅"],
+      "originalText": "–গায়ে দেওয়ার কাঁথা (পাতলা) H/B",
+      "originalMarkers": [
+        "H/B"
+      ],
       "verificationStatus": "verified"
     },
     "active": true
@@ -1815,9 +1815,10 @@
     "requirement": "required",
     "purchaseLocation": "before-travel",
     "source": {
-      "page": [2],
-      "originalText": "–বিছানার চাদর ২ পিস B✅",
-      "originalMarkers": ["B", "✅"],
+      "originalText": "–বিছানার চাদর ২ পিস B",
+      "originalMarkers": [
+        "B"
+      ],
       "verificationStatus": "verified"
     },
     "active": true
@@ -1838,9 +1839,10 @@
     "requirement": "required",
     "purchaseLocation": "before-travel",
     "source": {
-      "page": [3],
-      "originalText": "–বালিশের কাভার ২ পিস B✅",
-      "originalMarkers": ["B", "✅"],
+      "originalText": "–বালিশের কাভার ২ পিস B",
+      "originalMarkers": [
+        "B"
+      ],
       "verificationStatus": "verified"
     },
     "active": true
@@ -1859,11 +1861,12 @@
       "ar": "محدد كضروري في القائمة الأصلية"
     },
     "requirement": "required",
-    "purchaseLocation": "before-travel",
+    "purchaseLocation": "saudi-arabia",
     "source": {
-      "page": [3],
-      "originalText": "–বালিশ (অবশ্যই) B✅",
-      "originalMarkers": ["B", "✅"],
+      "originalText": "–বালিশ (অবশ্যই) B",
+      "originalMarkers": [
+        "B"
+      ],
       "verificationStatus": "verified"
     },
     "active": true
@@ -1882,11 +1885,10 @@
       "ar": "يحفظ الماء ساخنًا"
     },
     "requirement": "required",
-    "purchaseLocation": "before-travel",
+    "purchaseLocation": "saudi-arabia",
     "source": {
-      "page": [5],
-      "originalText": "–পানির ফ্লাস্ক (পানি গরম থাকে)✅",
-      "originalMarkers": ["✅"],
+      "originalText": "–পানির ফ্লাস্ক (পানি গরম থাকে)",
+      "originalMarkers": [],
       "verificationStatus": "verified"
     },
     "active": true
@@ -1905,11 +1907,10 @@
       "ar": "تشير الملاحظة الأصلية إلى وضع الأدوات الحادة في الأمتعة المسجلة (تحقق من قواعد الطيران)"
     },
     "requirement": "required",
-    "purchaseLocation": "before-travel",
+    "purchaseLocation": "saudi-arabia",
     "source": {
-      "page": [7],
-      "originalText": "–ছোট ছুরি✅",
-      "originalMarkers": ["✅"],
+      "originalText": "–ছোট ছুরি",
+      "originalMarkers": [],
       "verificationStatus": "verified"
     },
     "active": true
@@ -1928,11 +1929,10 @@
       "ar": "تحقق من قواعد الطيران لوضع المقص في الأمتعة المسجلة"
     },
     "requirement": "required",
-    "purchaseLocation": "before-travel",
+    "purchaseLocation": "saudi-arabia",
     "source": {
-      "page": [7],
-      "originalText": "–ছোট কেচি✅",
-      "originalMarkers": ["✅"],
+      "originalText": "–ছোট কেচি",
+      "originalMarkers": [],
       "verificationStatus": "verified"
     },
     "active": true
@@ -1946,11 +1946,10 @@
       "ar": "مرآة"
     },
     "requirement": "required",
-    "purchaseLocation": "before-travel",
+    "purchaseLocation": "saudi-arabia",
     "source": {
-      "page": [7],
-      "originalText": "–আয়না✅",
-      "originalMarkers": ["✅"],
+      "originalText": "–আয়না",
+      "originalMarkers": [],
       "verificationStatus": "verified"
     },
     "active": true
@@ -1969,11 +1968,10 @@
       "ar": "محدد كضروري في القائمة الأصلية"
     },
     "requirement": "required",
-    "purchaseLocation": "before-travel",
+    "purchaseLocation": "saudi-arabia",
     "source": {
-      "page": [7],
-      "originalText": "–পানির জগ (অবশ্যই)✅",
-      "originalMarkers": ["✅"],
+      "originalText": "–পানির জগ (অবশ্যই)",
+      "originalMarkers": [],
       "verificationStatus": "verified"
     },
     "active": true
@@ -1987,11 +1985,10 @@
       "ar": "كوب"
     },
     "requirement": "required",
-    "purchaseLocation": "before-travel",
+    "purchaseLocation": "saudi-arabia",
     "source": {
-      "page": [7],
-      "originalText": "–মগ✅",
-      "originalMarkers": ["✅"],
+      "originalText": "–মগ",
+      "originalMarkers": [],
       "verificationStatus": "verified"
     },
     "active": true
@@ -2005,11 +2002,10 @@
       "ar": "مغرفة / كوب للحمام"
     },
     "requirement": "required",
-    "purchaseLocation": "before-travel",
+    "purchaseLocation": "saudi-arabia",
     "source": {
-      "page": [7],
-      "originalText": "–বালতির মগ✅",
-      "originalMarkers": ["✅"],
+      "originalText": "–বালতির মগ",
+      "originalMarkers": [],
       "verificationStatus": "verified"
     },
     "active": true
@@ -2023,11 +2019,10 @@
       "ar": "ملاعق"
     },
     "requirement": "required",
-    "purchaseLocation": "undetermined",
+    "purchaseLocation": "saudi-arabia",
     "source": {
-      "page": [7],
-      "originalText": "–চামচ⬅",
-      "originalMarkers": ["⬅️"],
+      "originalText": "–চামচ",
+      "originalMarkers": [],
       "verificationStatus": "verified"
     },
     "active": true
@@ -2046,9 +2041,8 @@
       "ar": "عند الحاجة"
     },
     "requirement": "conditional",
-    "purchaseLocation": "undetermined",
+    "purchaseLocation": "saudi-arabia",
     "source": {
-      "page": [7],
       "originalText": "–ছোট বাটি (প্রয়োজনে)",
       "originalMarkers": [],
       "verificationStatus": "verified"
@@ -2064,11 +2058,10 @@
       "ar": "علب وبرطمانات تخزين بمقاسات متعددة"
     },
     "requirement": "required",
-    "purchaseLocation": "undetermined",
+    "purchaseLocation": "saudi-arabia",
     "source": {
-      "page": [7],
-      "originalText": "–কয়েক সাইজের ডিব্বা, বোয়াম⬅",
-      "originalMarkers": ["⬅️"],
+      "originalText": "–কয়েক সাইজের ডিব্বা, বোয়াম",
+      "originalMarkers": [],
       "verificationStatus": "verified"
     },
     "active": true
@@ -2082,11 +2075,10 @@
       "ar": "أطباق"
     },
     "requirement": "required",
-    "purchaseLocation": "before-travel",
+    "purchaseLocation": "saudi-arabia",
     "source": {
-      "page": [7],
-      "originalText": "–প্লেট✅",
-      "originalMarkers": ["✅"],
+      "originalText": "–প্লেট",
+      "originalMarkers": [],
       "verificationStatus": "verified"
     },
     "active": true
@@ -2100,11 +2092,10 @@
       "ar": "وعاء كبير / سلطانية"
     },
     "requirement": "required",
-    "purchaseLocation": "undetermined",
+    "purchaseLocation": "saudi-arabia",
     "source": {
-      "page": [7],
-      "originalText": "–বোল টাইপের বড় কিছু⬅",
-      "originalMarkers": ["⬅️"],
+      "originalText": "–বোল টাইপের বড় কিছু",
+      "originalMarkers": [],
       "verificationStatus": "verified"
     },
     "active": true
@@ -2118,11 +2109,10 @@
       "ar": "مقلاة عميقة للطبخ"
     },
     "requirement": "required",
-    "purchaseLocation": "undetermined",
+    "purchaseLocation": "saudi-arabia",
     "source": {
-      "page": [7],
-      "originalText": "–তরকারির কড়াই⬅",
-      "originalMarkers": ["⬅️"],
+      "originalText": "–তরকারির কড়াই",
+      "originalMarkers": [],
       "verificationStatus": "verified"
     },
     "active": true
@@ -2136,11 +2126,10 @@
       "ar": "قدر طبخ كبير"
     },
     "requirement": "required",
-    "purchaseLocation": "undetermined",
+    "purchaseLocation": "saudi-arabia",
     "source": {
-      "page": [7],
-      "originalText": "–রান্নার বড় পাতিল⬅",
-      "originalMarkers": ["⬅️"],
+      "originalText": "–রান্নার বড় পাতিল",
+      "originalMarkers": [],
       "verificationStatus": "verified"
     },
     "active": true
@@ -2159,11 +2148,10 @@
       "ar": "تشير الملاحظة الأصلية إلى وضع الشفرات في الأمتعة المسجلة (تحقق من قواعد الطيران)"
     },
     "requirement": "required",
-    "purchaseLocation": "before-travel",
+    "purchaseLocation": "saudi-arabia",
     "source": {
-      "page": [7],
-      "originalText": "–ব্লেড✅",
-      "originalMarkers": ["✅"],
+      "originalText": "–ব্লেড",
+      "originalMarkers": [],
       "verificationStatus": "verified"
     },
     "active": true
@@ -2177,11 +2165,10 @@
       "ar": "ماكينة حلاقة يدوية"
     },
     "requirement": "required",
-    "purchaseLocation": "before-travel",
+    "purchaseLocation": "saudi-arabia",
     "source": {
-      "page": [7],
-      "originalText": "–রেজার✅",
-      "originalMarkers": ["✅"],
+      "originalText": "–রেজার",
+      "originalMarkers": [],
       "verificationStatus": "verified"
     },
     "active": true
@@ -2197,9 +2184,8 @@
     "requirement": "required",
     "purchaseLocation": "before-travel",
     "source": {
-      "page": [7],
-      "originalText": "–ছোট চিরুনি✅",
-      "originalMarkers": ["✅"],
+      "originalText": "–ছোট চিরুনি",
+      "originalMarkers": [],
       "verificationStatus": "verified"
     },
     "active": true
@@ -2215,9 +2201,8 @@
     "requirement": "required",
     "purchaseLocation": "before-travel",
     "source": {
-      "page": [8],
-      "originalText": "–হ্যাঙ্গার✅",
-      "originalMarkers": ["✅"],
+      "originalText": "–হ্যাঙ্গার",
+      "originalMarkers": [],
       "verificationStatus": "verified"
     },
     "active": true
@@ -2231,11 +2216,10 @@
       "ar": "مشابك غسيل"
     },
     "requirement": "required",
-    "purchaseLocation": "before-travel",
+    "purchaseLocation": "saudi-arabia",
     "source": {
-      "page": [8],
-      "originalText": "–ক্লিপ✅",
-      "originalMarkers": ["✅"],
+      "originalText": "–ক্লিপ",
+      "originalMarkers": [],
       "verificationStatus": "verified"
     },
     "active": true
@@ -2249,11 +2233,10 @@
       "ar": "مسحوق غسيل"
     },
     "requirement": "optional",
-    "purchaseLocation": "before-travel",
+    "purchaseLocation": "saudi-arabia",
     "source": {
-      "page": [8],
-      "originalText": "–ডিটারজেন্ট পাউডার (optional)✅",
-      "originalMarkers": ["✅"],
+      "originalText": "–ডিটারজেন্ট পাউডার (optional)",
+      "originalMarkers": [],
       "verificationStatus": "verified"
     },
     "active": true
@@ -2272,11 +2255,10 @@
       "ar": "3–4 قطع"
     },
     "requirement": "required",
-    "purchaseLocation": "before-travel",
+    "purchaseLocation": "saudi-arabia",
     "source": {
-      "page": [8],
-      "originalText": "–ব্রাশ ৩/৪ পিস ✅",
-      "originalMarkers": ["✅"],
+      "originalText": "–ব্রাশ ৩/৪ পিস",
+      "originalMarkers": [],
       "verificationStatus": "verified"
     },
     "active": true
@@ -2297,9 +2279,8 @@
     "requirement": "required",
     "purchaseLocation": "before-travel",
     "source": {
-      "page": [8],
-      "originalText": "–পেস্ট (পরিমাণ মতো)✅",
-      "originalMarkers": ["✅"],
+      "originalText": "–পেস্ট (পরিমাণ মতো)",
+      "originalMarkers": [],
       "verificationStatus": "verified"
     },
     "active": true
@@ -2315,9 +2296,8 @@
     "requirement": "required",
     "purchaseLocation": "before-travel",
     "source": {
-      "page": [8],
-      "originalText": "–সাবান (গোসল, কাপড় ধোয়া)✅",
-      "originalMarkers": ["✅"],
+      "originalText": "–সাবান (গোসল, কাপড় ধোয়া)",
+      "originalMarkers": [],
       "verificationStatus": "verified"
     },
     "active": true
@@ -2333,9 +2313,8 @@
     "requirement": "required",
     "purchaseLocation": "before-travel",
     "source": {
-      "page": [8],
-      "originalText": "–সাবান কেইস✅",
-      "originalMarkers": ["✅"],
+      "originalText": "–সাবান কেইস",
+      "originalMarkers": [],
       "verificationStatus": "verified"
     },
     "active": true
@@ -2349,11 +2328,10 @@
       "ar": "তরকারি কাটার পাত [قيد المراجعة]"
     },
     "requirement": "required",
-    "purchaseLocation": "before-travel",
+    "purchaseLocation": "saudi-arabia",
     "source": {
-      "page": [8],
-      "originalText": "–তরকারি কাটার পাত✅",
-      "originalMarkers": ["✅"],
+      "originalText": "–তরকারি কাটার পাত",
+      "originalMarkers": [],
       "verificationStatus": "needs-review"
     },
     "active": true
@@ -2369,9 +2347,8 @@
     "requirement": "required",
     "purchaseLocation": "before-travel",
     "source": {
-      "page": [8],
-      "originalText": "–শ্যাম্পু, ফেইস ওয়াস✅",
-      "originalMarkers": ["✅"],
+      "originalText": "–শ্যাম্পু, ফেইস ওয়াস",
+      "originalMarkers": [],
       "verificationStatus": "verified"
     },
     "active": true
@@ -2387,9 +2364,8 @@
     "requirement": "required",
     "purchaseLocation": "before-travel",
     "source": {
-      "page": [8],
-      "originalText": "–কন্ডিশনার✅",
-      "originalMarkers": ["✅"],
+      "originalText": "–কন্ডিশনার",
+      "originalMarkers": [],
       "verificationStatus": "verified"
     },
     "active": true
@@ -2403,11 +2379,10 @@
       "ar": "মেরিল [قيد المراجعة]"
     },
     "requirement": "required",
-    "purchaseLocation": "undetermined",
+    "purchaseLocation": "before-travel",
     "source": {
-      "page": [8],
-      "originalText": "–মেরিল⬅",
-      "originalMarkers": ["⬅️"],
+      "originalText": "–মেরিল",
+      "originalMarkers": [],
       "verificationStatus": "needs-review"
     },
     "active": true
@@ -2421,11 +2396,10 @@
       "ar": "لوشن وكريم"
     },
     "requirement": "required",
-    "purchaseLocation": "undetermined",
+    "purchaseLocation": "before-travel",
     "source": {
-      "page": [8],
-      "originalText": "–লোশন, ক্রিম⬅",
-      "originalMarkers": ["⬅️"],
+      "originalText": "–লোশন, ক্রিম",
+      "originalMarkers": [],
       "verificationStatus": "verified"
     },
     "active": true
@@ -2439,11 +2413,10 @@
       "ar": "مناديل ورقية"
     },
     "requirement": "required",
-    "purchaseLocation": "before-travel",
+    "purchaseLocation": "saudi-arabia",
     "source": {
-      "page": [8],
-      "originalText": "–টিস্যু✅",
-      "originalMarkers": ["✅"],
+      "originalText": "–টিস্যু",
+      "originalMarkers": [],
       "verificationStatus": "verified"
     },
     "active": true
@@ -2457,9 +2430,8 @@
       "ar": "ماكينة قص شعر كهربائية"
     },
     "requirement": "required",
-    "purchaseLocation": "undetermined",
+    "purchaseLocation": "saudi-arabia",
     "source": {
-      "page": [8],
       "originalText": "_চুল কাঁটা মেশিন",
       "originalMarkers": [],
       "verificationStatus": "verified"
@@ -2482,9 +2454,8 @@
     "requirement": "required",
     "purchaseLocation": "before-travel",
     "source": {
-      "page": [8],
-      "originalText": "–খাওয়ার স্যালাইন (ওর, টেস্টি)⬅",
-      "originalMarkers": ["⬅️"],
+      "originalText": "–খাওয়ার স্যালাইন (ওর, টেস্টি)",
+      "originalMarkers": [],
       "verificationStatus": "verified"
     },
     "active": true
@@ -2505,9 +2476,8 @@
     "requirement": "required",
     "purchaseLocation": "before-travel",
     "source": {
-      "page": [8],
-      "originalText": "–প্যারাসিটামল (নাপা, এক্সট্রা)⬅",
-      "originalMarkers": ["⬅️"],
+      "originalText": "–প্যারাসিটামল (নাপা, এক্সট্রা)",
+      "originalMarkers": [],
       "verificationStatus": "verified"
     },
     "active": true
@@ -2528,9 +2498,8 @@
     "requirement": "required",
     "purchaseLocation": "before-travel",
     "source": {
-      "page": [8],
-      "originalText": "–ফ্ল্যাজিল⬅",
-      "originalMarkers": ["⬅️"],
+      "originalText": "–ফ্ল্যাজিল",
+      "originalMarkers": [],
       "verificationStatus": "verified"
     },
     "active": true
@@ -2551,9 +2520,8 @@
     "requirement": "required",
     "purchaseLocation": "before-travel",
     "source": {
-      "page": [9],
-      "originalText": "–গ্যাসের ট্যাবলেট⬅",
-      "originalMarkers": ["⬅️"],
+      "originalText": "–গ্যাসের ট্যাবলেট",
+      "originalMarkers": [],
       "verificationStatus": "verified"
     },
     "active": true
@@ -2574,9 +2542,8 @@
     "requirement": "required",
     "purchaseLocation": "before-travel",
     "source": {
-      "page": [9],
-      "originalText": "–হোমিও ঔষধ⬅",
-      "originalMarkers": ["⬅️"],
+      "originalText": "–হোমিও ঔষধ",
+      "originalMarkers": [],
       "verificationStatus": "verified"
     },
     "active": true
@@ -2597,7 +2564,6 @@
     "requirement": "required",
     "purchaseLocation": "before-travel",
     "source": {
-      "page": [9],
       "originalText": "–স্যাভলন",
       "originalMarkers": [],
       "verificationStatus": "verified"
@@ -2620,7 +2586,6 @@
     "requirement": "required",
     "purchaseLocation": "before-travel",
     "source": {
-      "page": [9],
       "originalText": "–অনটাইম ব্যান্ডেজ",
       "originalMarkers": [],
       "verificationStatus": "verified"
@@ -2643,8 +2608,29 @@
     "requirement": "required",
     "purchaseLocation": "before-travel",
     "source": {
-      "page": [9],
       "originalText": "–Moov মলম",
+      "originalMarkers": [],
+      "verificationStatus": "verified"
+    },
+    "active": true
+  },
+  {
+    "id": "med-personal-prescription",
+    "categoryId": "medicine",
+    "name": {
+      "bn": "ব্যক্তিগত নিয়মিত ওষুধ ও ডাক্তারের প্রেসক্রিপশন",
+      "en": "Personal regular medicines & doctor's prescription",
+      "ar": "الأدوية الشخصية المنتظمة والوصفة الطبية"
+    },
+    "note": {
+      "bn": "নিয়মিত ওষুধ সেবন করলে ডাক্তারের প্রেসক্রিপশনসহ সাথে রাখুন — তথ্যমূলক তালিকা, চিকিৎসকের পরামর্শ অনুসরণ করুন",
+      "en": "Carry with a valid doctor's prescription if taking regular medication — informational record only",
+      "ar": "احملها مع وصفة طبية سارية إذا كنت تتناول أدوية بانتظام — سجل معلوماتي فقط"
+    },
+    "requirement": "conditional",
+    "purchaseLocation": "before-travel",
+    "source": {
+      "originalText": "ব্যক্তিগত নিয়মিত ওষুধ ও ডাক্তারের প্রেসক্রিপশন [gemini-code supplemental]",
       "originalMarkers": [],
       "verificationStatus": "verified"
     },

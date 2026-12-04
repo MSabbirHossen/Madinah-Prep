@@ -3,7 +3,7 @@
 **Source Document:** `মদিনা-বাজার.pdf` (9 pages, visually inspected from page screenshots + OCR)  
 **Reference PRD:** [PRD.md](./PRD.md)  
 **Catalog Artifacts:** [categories.json](../src/data/catalog/categories.json), [items.json](../src/data/catalog/items.json), [catalog-meta.json](../src/data/catalog/catalog-meta.json)  
-**Catalog Status:** Extracted (132 catalog items from 138 source lines); **17 items remain `needs-review`**  
+**Catalog Status:** Extracted & updated to `1.1.0` (`136` catalog items: `132` from the 138 source lines of `মদিনা-বাজার.pdf` plus `4` supplemental items from `gemini-code-1796368856140.json`); **17 items remain `needs-review`**  
 
 > [!IMPORTANT]
 > The source PDF (`মদিনা-বাজার.pdf`) is an unverified starting checklist, not an authoritative claim that every listed item is mandatory or accurate for every incoming student. Unresolved entries remain marked `needs-review` and must never be presented as verified.
@@ -17,7 +17,7 @@
 3. **Do Not Guess or Invent (`FR-019`, Section 5.2)**: Entries with unclear meaning (`মিসবাহ`, `মেরিল`, `তরকারি কাটার পাত`) or ambiguous units/quantities keep `verificationStatus: "needs-review"` and non-fabricated labels.
 4. **Traceable Duplicate Merging (`FR-020`, `FR-021`)**: Only unambiguous duplicates across Page 1 and Page 5 were merged, retaining all page references and combined `originalText`.
 5. **Requirement Classification (`FR-022`)**: Explicit qualifiers (`অবশ্যই`, `মাস্ট`, `অনেক জরুরি` -> `required`; `optional` -> `optional`; `প্রয়োজন হলে`, `প্রয়োজন মতো`, `প্রয়োজনে`, `কেনা লাগতে পারে`, `চশমাওয়ালাদের জন্য` -> `conditional`) are honored. Unqualified checklist items default to `required` pending further user review.
-6. **Catalog Versioning (`FR-023`)**: Tracked in [catalog-meta.json](../src/data/catalog/catalog-meta.json) (`catalogVersion: "1.0.0"`).
+6. **Catalog Versioning (`FR-023`)**: Tracked in [catalog-meta.json](../src/data/catalog/catalog-meta.json) (`catalogVersion: "1.1.0"`).
 
 ---
 
@@ -38,15 +38,15 @@
 
 | Category ID | English | Bengali | Arabic | Item Count |
 | :--- | :--- | :--- | :--- | :---: |
-| `essentials` | Essentials | প্রয়োজনীয় জিনিস | الأساسيات | 7 |
-| `documents` | Documents | কাগজপত্র | الوثائق | 4 |
+| `essentials` | Essentials | প্রয়োজনীয় জিনিস | الأساسيات | 8 |
+| `documents` | Documents | কাগজপত্র | الوثائق | 5 |
 | `books` | Books | বইপত্র | الكتب | 1 |
-| `clothing` | Clothing | পোশাক-পরিচ্ছদ | الملابس | 22 |
+| `clothing` | Clothing | পোশাক-পরিচ্ছদ | الملابس | 23 |
 | `stationery` | Stationery | পড়াশোনার সামগ্রী | الأدوات الدراسية | 17 |
 | `electronics` | Electronics | ইলেকট্রনিকস | الإلكترونيات | 9 |
 | `food` | Food & Spices | খাবার ও মসলাপাতি | الطعام والتوابل | 29 |
 | `household` | Household & Personal Care | ঘরোয়া সামগ্রী ও ব্যক্তিগত পরিচর্যা | الأدوات المنزلية والعناية الشخصية | 35 |
-| `medicine` | Medical Supplies | ঔষধপত্র ও প্রাথমিক চিকিৎসা | المستلزمات الطبية | 8 |
+| `medicine` | Medical Supplies | ঔষধপত্র ও প্রাথমিক চিকিৎসা | المستلزمات الطبية | 9 |
 
 > **Mapping Note:** Four bedding items on PDF pages 2–3 (`গায়ে দেওয়ার কাঁথা`, `বিছানার চাদর`, `বালিশের কাভার`, `বালিশ`) and the insulated flask on PDF page 5 (`পানির ফ্লাস্ক`) were placed under `household` for clarity, while retaining their exact source page numbers.
 

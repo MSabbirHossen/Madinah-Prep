@@ -1,7 +1,7 @@
 {
-  "catalogVersion": "1.0.0",
+  "catalogVersion": "1.1.0",
   "schemaVersion": 1,
-  "lastReviewed": "2026-11-30",
+  "lastReviewed": "2026-12-04",
   "sourceDocument": {
     "filename": "মদিনা-বাজার.pdf",
     "titleBn": "বাজারের তালিকা",
@@ -12,8 +12,7 @@
     "SA": "Clarified: item can or should be purchased in Saudi Arabia.",
     "H/B": "Unresolved: unknown source marker preserved verbatim.",
     "H": "Unresolved: unknown source marker preserved verbatim.",
-    "B": "Unresolved: unknown source marker preserved verbatim.",
-    "⬅️": "Unresolved: unknown source marker preserved verbatim."
+    "B": "Unresolved: unknown source marker preserved verbatim."
   },
   "sourceNotes": {
     "baggage": {

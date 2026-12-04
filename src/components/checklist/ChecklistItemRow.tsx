@@ -203,7 +203,7 @@ export function ChecklistItemRow(props: ChecklistItemRowProps) {
   const localizedQuantity = item.quantity?.[language] ?? item.quantity?.en;
   const localizedNote = item.note?.[language] ?? item.note?.en;
   const unresolvedMarkers = item.source.originalMarkers.filter(
-    (marker) => marker !== "✅" && marker !== "SA",
+    (marker) => marker !== "✅" && marker !== "⬅️" && marker !== "⬅" && marker !== "SA",
   );
 
   return (
@@ -272,10 +272,6 @@ export function ChecklistItemRow(props: ChecklistItemRowProps) {
                 <span>{t("checklist.badges.needsReview")}</span>
               </span>
             )}
-
-            <span className="rounded-md bg-slate-100 px-2 py-0.5 text-slate-600 dark:bg-slate-800 dark:text-slate-400">
-              {t("checklist.badges.pageRef", { pages: item.source.page.join(", ") })}
-            </span>
 
             {unresolvedMarkers.length > 0 && (
               <span className="rounded-md bg-slate-100 px-2 py-0.5 text-slate-600 dark:bg-slate-800 dark:text-slate-400">

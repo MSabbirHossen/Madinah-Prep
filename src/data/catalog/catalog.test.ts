@@ -24,7 +24,7 @@ describe("Catalog schema & traceability", () => {
   });
 
   it("gives every catalog item a unique ID, valid category, and complete localization", () => {
-    expect(catalogItems.length).toBe(132);
+    expect(catalogItems.length).toBe(136);
     const categoryIds = new Set(catalogCategories.map((category) => category.id));
     const itemIds = new Set<string>();
 
@@ -44,18 +44,18 @@ describe("Catalog schema & traceability", () => {
     }
   });
 
-  it("preserves source page references, original text, SA locations, and unresolved markers", () => {
+  it("preserves original text, SA locations, and unresolved markers", () => {
     for (const item of catalogItems) {
-      expect(item.source.page.length).toBeGreaterThan(0);
-      for (const page of item.source.page) {
-        expect(page).toBeGreaterThanOrEqual(1);
-        expect(page).toBeLessThanOrEqual(catalogMeta.sourceDocument.pageCount);
-      }
       expect(item.source.originalText.trim().length).toBeGreaterThan(0);
 
       if (item.source.originalMarkers.includes("SA")) {
         expect(item.purchaseLocation).toBe("saudi-arabia");
       }
+
+      expect(item.source.originalMarkers).not.toContain("✅");
+      expect(item.source.originalMarkers).not.toContain("⬅️");
+      expect(item.source.originalMarkers).not.toContain("⬅");
+      expect(item.source.originalText).not.toMatch(/[✅⬅]/);
     }
 
     const kantha = catalogItems.find((item) => item.id === "hh-kantha");
@@ -69,7 +69,7 @@ describe("Catalog schema & traceability", () => {
   });
 
   it("includes catalog version and source attribution metadata", () => {
-    expect(catalogMeta.catalogVersion).toBe("1.0.0");
+    expect(catalogMeta.catalogVersion).toBe("1.1.0");
     expect(catalogMeta.sourceDocument.filename).toBe("মদিনা-বাজার.pdf");
     expect(catalogMeta.sourceDocument.pageCount).toBe(9);
     expect(catalogMeta.sourceNotes.baggage.page).toBe(9);
