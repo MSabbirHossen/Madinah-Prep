@@ -76,7 +76,7 @@ export function DashboardPage() {
             />
           </div>
 
-          <div className="mt-1.5 flex flex-wrap items-center justify-between gap-2 text-xs text-slate-600 dark:text-slate-400">
+          <div className="mt-1.5 flex flex-wrap items-center justify-between gap-2 text-xs tabular-nums text-slate-600 dark:text-slate-400">
             <span>
               {t("dashboard.completedCount", {
                 completed: overall.completed,
@@ -87,10 +87,10 @@ export function DashboardPage() {
           </div>
         </div>
 
-        <div className="no-print mt-4 grid grid-cols-1 gap-2.5 sm:grid-cols-3">
+        <div className="no-print mt-4 grid grid-cols-1 gap-2.5 sm:grid-cols-3 lg:grid-cols-2 xl:grid-cols-3">
           <Link
             to="/checklist"
-            className="inline-flex w-full items-center justify-center gap-2 rounded-lg bg-blue-600 px-3 py-2 text-center text-sm font-medium text-white transition-colors hover:bg-blue-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600"
+            className="inline-flex w-full items-center justify-center gap-2 rounded-lg bg-blue-600 px-3 py-2 text-center text-sm font-medium whitespace-nowrap text-white transition-colors hover:bg-blue-700 lg:col-span-2 xl:col-span-1 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600"
           >
             <span>{t("dashboard.openChecklist")}</span>
             <ArrowRight className="h-4 w-4 shrink-0 rtl:rotate-180" aria-hidden="true" />
@@ -100,7 +100,7 @@ export function DashboardPage() {
             type="button"
             disabled={isExportingPng}
             onClick={() => void handleExportPng()}
-            className="inline-flex w-full items-center justify-center gap-2 rounded-lg border border-slate-300 bg-white px-3 py-2 text-center text-sm font-medium text-slate-800 transition-colors hover:bg-slate-100 disabled:opacity-60 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-100 dark:hover:bg-slate-700"
+            className="inline-flex w-full items-center justify-center gap-2 rounded-lg border border-slate-300 bg-white px-3 py-2 text-center text-sm font-medium whitespace-nowrap text-slate-800 transition-colors hover:bg-slate-100 disabled:opacity-60 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-100 dark:hover:bg-slate-700"
           >
             <ImageDown className="h-4 w-4 shrink-0" aria-hidden="true" />
             <span>
@@ -111,7 +111,7 @@ export function DashboardPage() {
           <button
             type="button"
             onClick={triggerPrint}
-            className="inline-flex w-full items-center justify-center gap-2 rounded-lg border border-slate-300 bg-white px-3 py-2 text-center text-sm font-medium text-slate-800 transition-colors hover:bg-slate-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-100 dark:hover:bg-slate-700"
+            className="inline-flex w-full items-center justify-center gap-2 rounded-lg border border-slate-300 bg-white px-3 py-2 text-center text-sm font-medium whitespace-nowrap text-slate-800 transition-colors hover:bg-slate-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-100 dark:hover:bg-slate-700"
           >
             <Printer className="h-4 w-4 shrink-0" aria-hidden="true" />
             <span>{t("exportBackup.printDashboard")}</span>
@@ -142,23 +142,25 @@ export function DashboardPage() {
               <Link
                 key={category.id}
                 to={`/checklist?category=${category.id}`}
-                className="print-avoid-break rounded-xl border border-slate-200 bg-white p-3.5 transition-colors hover:border-blue-300 hover:bg-slate-50/70 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600 dark:border-slate-800 dark:bg-slate-900 dark:hover:border-blue-700 dark:hover:bg-slate-800/40"
+                className="print-avoid-break flex h-full flex-col justify-between rounded-xl border border-slate-200 bg-white p-3.5 transition-colors hover:border-blue-300 hover:bg-slate-50/70 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600 dark:border-slate-800 dark:bg-slate-900 dark:hover:border-blue-700 dark:hover:bg-slate-800/40"
               >
-                <div className="flex items-baseline justify-between gap-2">
-                  <h3 className="min-w-0 text-sm font-semibold text-slate-900 dark:text-slate-100">
-                    {category.name[language]}
-                  </h3>
-                  <span className="shrink-0 text-sm font-semibold text-emerald-700 dark:text-emerald-400">
-                    {percentLabel}
-                  </span>
+                <div>
+                  <div className="flex items-baseline justify-between gap-2">
+                    <h3 className="min-w-0 text-sm font-semibold text-slate-900 dark:text-slate-100">
+                      {category.name[language]}
+                    </h3>
+                    <span className="shrink-0 text-sm font-semibold tabular-nums text-emerald-700 dark:text-emerald-400">
+                      {percentLabel}
+                    </span>
+                  </div>
+                  <div className="mt-2 h-1.5 w-full overflow-hidden rounded-full bg-slate-200 dark:bg-slate-800">
+                    <div
+                      className="h-full rounded-full bg-emerald-600 dark:bg-emerald-500"
+                      style={{ width: `${stats.percentage ?? 0}%` }}
+                    />
+                  </div>
                 </div>
-                <div className="mt-1.5 h-1.5 w-full overflow-hidden rounded-full bg-slate-200 dark:bg-slate-800">
-                  <div
-                    className="h-full rounded-full bg-emerald-600 dark:bg-emerald-500"
-                    style={{ width: `${stats.percentage ?? 0}%` }}
-                  />
-                </div>
-                <div className="mt-1.5 flex flex-wrap items-center justify-between gap-2 text-xs text-slate-600 dark:text-slate-400">
+                <div className="mt-2 flex flex-wrap items-center justify-between gap-x-3 gap-y-0.5 text-xs tabular-nums text-slate-600 dark:text-slate-400">
                   <span>
                     {t("dashboard.completedCount", {
                       completed: stats.completed,

@@ -43,7 +43,7 @@ export function ShareSummaryCard() {
 
   return (
     <div className="no-print rounded-2xl border border-slate-200 bg-white p-4 shadow-xs sm:p-5 dark:border-slate-800 dark:bg-slate-900">
-      <div className="flex flex-col gap-3 sm:flex-row sm:items-start sm:justify-between sm:gap-4">
+      <div className="flex flex-col gap-3 sm:flex-row sm:items-start sm:justify-between sm:gap-4 lg:flex-col xl:flex-row xl:items-start">
         <div className="min-w-0 flex-1">
           <h2 className="text-base font-semibold text-slate-900 dark:text-slate-100">
             {t("share.cardTitle")}
@@ -56,7 +56,7 @@ export function ShareSummaryCard() {
         <button
           type="button"
           onClick={handleGenerate}
-          className="inline-flex w-full shrink-0 items-center justify-center gap-2 rounded-lg border border-blue-200 bg-blue-50 px-3.5 py-2 text-sm font-medium text-blue-700 transition-colors hover:bg-blue-100 sm:w-auto focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600 dark:border-blue-900 dark:bg-blue-950/60 dark:text-blue-300 dark:hover:bg-blue-900/60"
+          className="inline-flex w-full shrink-0 items-center justify-center gap-2 rounded-lg border border-blue-200 bg-blue-50 px-3.5 py-2 text-sm font-medium whitespace-nowrap text-blue-700 transition-colors hover:bg-blue-100 sm:w-auto lg:w-full xl:w-auto focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600 dark:border-blue-900 dark:bg-blue-950/60 dark:text-blue-300 dark:hover:bg-blue-900/60"
         >
           <Share2 className="h-4 w-4 shrink-0" aria-hidden="true" />
           <span>{sharePath ? t("share.regenerateButton") : t("share.generateButton")}</span>
