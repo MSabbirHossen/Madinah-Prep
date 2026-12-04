@@ -1,27 +1,32 @@
 @import "tailwindcss";
 
-@custom-variant dark (&:where(.dark, .dark *));
+@custom-variant dark (&:is(.dark, .dark *));
 
 @theme {
-  --font-sans: "Playfair Display", "Tiro Bangla", "Noto Naskh Arabic", serif;
+  --font-sans: "Plus Jakarta Sans", "Tiro Bangla", "Noto Naskh Arabic", system-ui, sans-serif;
   --font-serif: "Playfair Display", "Tiro Bangla", "Noto Naskh Arabic", serif;
 }
 
 @layer base {
   html {
     scroll-behavior: smooth;
-    font-family: "Playfair Display", "Tiro Bangla", "Noto Naskh Arabic", serif;
-    font-optical-sizing: auto;
-    font-size: clamp(16px, 15.5px + 0.25vw, 19.5px);
+    font-family: var(--font-sans);
+    font-size: clamp(15px, 14.5px + 0.18vw, 17px);
   }
 
-  html[lang="bn"] {
-    font-family: "Tiro Bangla", "Playfair Display", "Noto Naskh Arabic", serif;
+  h1 {
+    font-family: var(--font-serif);
+  }
+
+  html[lang="bn"],
+  html[lang="bn"] h1 {
+    font-family: "Tiro Bangla", "Plus Jakarta Sans", "Noto Naskh Arabic", sans-serif;
     line-height: 1.65;
   }
 
-  html[lang="ar"] {
-    font-family: "Noto Naskh Arabic", "Playfair Display", "Tiro Bangla", serif;
+  html[lang="ar"],
+  html[lang="ar"] h1 {
+    font-family: "Noto Naskh Arabic", "Plus Jakarta Sans", "Tiro Bangla", sans-serif;
     font-optical-sizing: auto;
     line-height: 1.65;
   }
@@ -200,10 +205,28 @@
 @media (min-width: 1024px) {
   .sidebar-scroll {
     scrollbar-width: thin;
-    scrollbar-color: rgb(148 163 184 / 0.45) transparent;
+    scrollbar-color: rgb(148 163 184 / 0.35) transparent;
   }
 
   .dark .sidebar-scroll {
-    scrollbar-color: rgb(71 85 105 / 0.65) transparent;
+    scrollbar-color: rgb(71 85 105 / 0.5) transparent;
+  }
+
+  .sidebar-scroll::-webkit-scrollbar {
+    width: 6px;
+  }
+
+  .sidebar-scroll::-webkit-scrollbar-track {
+    background: transparent;
+    margin-block: 10px;
+  }
+
+  .sidebar-scroll::-webkit-scrollbar-thumb {
+    border-radius: 9999px;
+    background-color: rgb(148 163 184 / 0.35);
+  }
+
+  .dark .sidebar-scroll::-webkit-scrollbar-thumb {
+    background-color: rgb(71 85 105 / 0.55);
   }
 }
