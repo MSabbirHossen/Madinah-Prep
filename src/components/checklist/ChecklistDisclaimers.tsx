@@ -13,12 +13,17 @@ export function ChecklistDisclaimers({ showMedical, showBaggage }: ChecklistDisc
     return null;
   }
 
+  const gridClass =
+    showMedical && showBaggage
+      ? "grid grid-cols-1 gap-3 md:grid-cols-2 print:grid-cols-2 print:gap-2"
+      : "space-y-3 print:space-y-2";
+
   return (
-    <div className="space-y-3">
+    <div className={gridClass}>
       {showMedical && (
         <div
           role="note"
-          className="flex items-start gap-3 rounded-xl border border-amber-200 bg-amber-50/80 p-4 text-sm text-amber-950 dark:border-amber-900/70 dark:bg-amber-950/40 dark:text-amber-200"
+          className="flex h-full items-start gap-3 rounded-xl border border-amber-200 bg-amber-50/80 p-4 text-sm text-amber-950 dark:border-amber-900/70 dark:bg-amber-950/40 dark:text-amber-200 print:p-3"
         >
           <ShieldAlert className="mt-0.5 h-5 w-5 shrink-0" aria-hidden="true" />
           <div>
@@ -33,7 +38,7 @@ export function ChecklistDisclaimers({ showMedical, showBaggage }: ChecklistDisc
       {showBaggage && (
         <div
           role="note"
-          className="flex items-start gap-3 rounded-xl border border-slate-200 bg-slate-100/80 p-4 text-sm text-slate-800 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-200"
+          className="flex h-full items-start gap-3 rounded-xl border border-slate-200 bg-slate-100/80 p-4 text-sm text-slate-800 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-200 print:p-3"
         >
           <Info
             className="mt-0.5 h-5 w-5 shrink-0 text-blue-600 dark:text-blue-400"

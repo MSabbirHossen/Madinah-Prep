@@ -379,7 +379,7 @@ export function ChecklistPage() {
             )}
           </div>
         ) : (
-          <div className="space-y-6">
+          <div className="space-y-6 print:space-y-4">
             {groupedSections.map(({ category, customMatches, catalogMatches }) => {
               const stats = categoryStats.get(category.id);
               const badge =
@@ -388,8 +388,8 @@ export function ChecklistPage() {
                   : `${stats.percentage}%`;
 
               return (
-                <section key={category.id} className="space-y-3">
-                  <div className="flex flex-wrap items-baseline justify-between gap-2">
+                <section key={category.id} className="space-y-3 print:space-y-2">
+                  <div className="flex flex-wrap items-baseline justify-between gap-2 print:border-b print:border-slate-300 print:pb-1">
                     <h2 className="text-lg font-semibold text-slate-900 dark:text-slate-100">
                       {category.name[language]}
                     </h2>
@@ -402,7 +402,7 @@ export function ChecklistPage() {
                     </p>
                   </div>
 
-                  <ul className="space-y-2.5">
+                  <ul className="grid grid-cols-1 gap-2.5 md:grid-cols-2 print:grid-cols-2 print:gap-2">
                     {customMatches.map((item) => (
                       <ChecklistItemRow
                         key={item.id}

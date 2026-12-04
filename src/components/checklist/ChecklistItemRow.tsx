@@ -123,7 +123,7 @@ export function ChecklistItemRow(props: ChecklistItemRowProps) {
     }
 
     return (
-      <li className="print-avoid-break flex flex-wrap items-start justify-between gap-3 rounded-xl border border-slate-200 bg-white p-4 dark:border-slate-800 dark:bg-slate-900">
+      <li className="print-avoid-break flex h-full flex-wrap items-start justify-between gap-3 rounded-xl border border-slate-200 bg-white p-4 dark:border-slate-800 dark:bg-slate-900 print:gap-2 print:rounded-lg print:px-3 print:py-2">
         <div className="flex min-w-0 flex-1 items-start gap-3">
           <button
             type="button"
@@ -207,8 +207,8 @@ export function ChecklistItemRow(props: ChecklistItemRowProps) {
   );
 
   return (
-    <li className="print-avoid-break flex flex-wrap items-start justify-between gap-3 rounded-xl border border-slate-200 bg-white p-4 dark:border-slate-800 dark:bg-slate-900">
-      <div className="flex min-w-0 flex-1 items-start gap-3">
+    <li className="print-avoid-break flex h-full flex-wrap items-start justify-between gap-3 rounded-xl border border-slate-200 bg-white p-4 dark:border-slate-800 dark:bg-slate-900 print:gap-2 print:rounded-lg print:px-3 print:py-2">
+      <div className="flex min-w-0 flex-1 items-start gap-2.5">
         <button
           type="button"
           role="checkbox"
@@ -250,10 +250,12 @@ export function ChecklistItemRow(props: ChecklistItemRowProps) {
           </div>
 
           {localizedNote && (
-            <p className="mt-1 text-xs text-slate-600 dark:text-slate-400">{localizedNote}</p>
+            <p className="mt-1 text-xs leading-snug text-slate-600 dark:text-slate-400 print:mt-0.5">
+              {localizedNote}
+            </p>
           )}
 
-          <div className="mt-2 flex flex-wrap items-center gap-1.5 text-xs">
+          <div className="mt-2 flex flex-wrap items-center gap-1.5 text-xs print:mt-1 print:gap-1">
             <span
               className={`rounded-md px-2 py-0.5 font-medium ${requirementBadgeClass(effectiveRequirement)}`}
             >
