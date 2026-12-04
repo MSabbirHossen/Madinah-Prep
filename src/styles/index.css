@@ -2,13 +2,27 @@
 
 @custom-variant dark (&:where(.dark, .dark *));
 
+@theme {
+  --font-sans: "Playfair Display", "Tiro Bangla", "Noto Naskh Arabic", serif;
+  --font-serif: "Playfair Display", "Tiro Bangla", "Noto Naskh Arabic", serif;
+}
+
 @layer base {
   html {
     scroll-behavior: smooth;
+    font-family: "Playfair Display", "Tiro Bangla", "Noto Naskh Arabic", serif;
+    font-optical-sizing: auto;
+    font-size: clamp(16px, 15.5px + 0.25vw, 19.5px);
   }
 
-  html[lang="bn"],
+  html[lang="bn"] {
+    font-family: "Tiro Bangla", "Playfair Display", "Noto Naskh Arabic", serif;
+    line-height: 1.65;
+  }
+
   html[lang="ar"] {
+    font-family: "Noto Naskh Arabic", "Playfair Display", "Tiro Bangla", serif;
+    font-optical-sizing: auto;
     line-height: 1.65;
   }
 
@@ -37,6 +51,7 @@
   body {
     background: #ffffff !important;
     color: #0f172a !important;
+    font-size: 14px;
   }
 
   .no-print {
@@ -45,5 +60,38 @@
 
   .print-avoid-break {
     break-inside: avoid;
+  }
+}
+
+.tiro-bangla-regular {
+  font-family: "Tiro Bangla", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.tiro-bangla-regular-italic {
+  font-family: "Tiro Bangla", serif;
+  font-weight: 400;
+  font-style: italic;
+}
+
+.playfair-display {
+  font-family: "Playfair Display", serif;
+  font-optical-sizing: auto;
+}
+
+.noto-naskh-arabic {
+  font-family: "Noto Naskh Arabic", serif;
+  font-optical-sizing: auto;
+}
+
+@media (min-width: 1024px) {
+  .sidebar-scroll {
+    scrollbar-width: thin;
+    scrollbar-color: rgb(148 163 184 / 0.45) transparent;
+  }
+
+  .dark .sidebar-scroll {
+    scrollbar-color: rgb(71 85 105 / 0.65) transparent;
   }
 }

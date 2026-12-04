@@ -28,8 +28,8 @@ export function AppLayout() {
       >
         {t("nav.skipToContent")}
       </a>
-      <header className="no-print border-b border-slate-200 bg-white/90 backdrop-blur dark:border-slate-800 dark:bg-slate-900/90">
-        <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-3 px-4 py-3 sm:px-6">
+      <header className="no-print sticky top-0 z-40 border-b border-slate-200 bg-white/90 backdrop-blur dark:border-slate-800 dark:bg-slate-900/90">
+        <div className="mx-auto flex w-11/12 flex-wrap items-center justify-between gap-3 px-4 py-3 sm:px-6">
           <Link
             to="/"
             className="flex min-w-0 items-center gap-3 rounded-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600"
@@ -112,12 +112,12 @@ export function AppLayout() {
         <p className="text-xs text-slate-600">{t("app.tagline")}</p>
       </div>
 
-      <main id="main-content" className="mx-auto w-full max-w-6xl flex-1 px-4 py-6 sm:px-6">
+      <main id="main-content" className="mx-auto w-11/12 flex-1 px-4 py-6 sm:px-6">
         <Outlet />
       </main>
 
       <footer className="no-print border-t border-slate-200 bg-white px-4 py-4 text-xs text-slate-600 sm:px-6 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-400">
-        <div className="mx-auto max-w-6xl">
+        <div className="mx-auto w-11/12">
           <p>{t("app.localPrivacyNote")}</p>
         </div>
       </footer>
