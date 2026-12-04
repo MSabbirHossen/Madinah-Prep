@@ -153,9 +153,9 @@ export function DeveloperPage() {
   const roleLines = ROLE_LINE_KEYS.map((key) => t(`developer.roleLines.${key}`));
 
   return (
-    <section className="rounded-2xl border border-slate-200 bg-white p-6 shadow-xs dark:border-slate-800 dark:bg-slate-900">
-      <div className="grid grid-cols-1 gap-6 md:grid-cols-[auto_minmax(0,1fr)] md:items-stretch">
-        <div className="mx-auto w-52 shrink-0 sm:w-60 md:sticky md:top-20 md:mx-0 md:w-64 md:self-start">
+    <section className="rounded-2xl border border-slate-200 bg-white p-4 shadow-xs sm:p-6 dark:border-slate-800 dark:bg-slate-900">
+      <div className="grid grid-cols-1 gap-5 md:grid-cols-[auto_minmax(0,1fr)] md:items-stretch md:gap-6">
+        <div className="mx-auto w-44 shrink-0 sm:w-56 md:sticky md:top-20 md:mx-0 md:w-64 md:self-start">
           <img
             src={developerAvatar}
             alt={t("developer.avatarAlt")}
@@ -166,12 +166,12 @@ export function DeveloperPage() {
         </div>
 
         <div className="flex min-w-0 flex-col">
-          <div className="flex flex-col gap-2 sm:flex-row sm:items-start sm:justify-between">
-            <h1 className="text-2xl font-semibold tracking-tight text-slate-900 dark:text-slate-100">
+          <div className="flex flex-col gap-1.5 text-center md:flex-row md:items-start md:justify-between md:gap-2 md:text-start">
+            <h1 className="text-xl font-semibold tracking-tight text-slate-900 sm:text-2xl dark:text-slate-100">
               {t("developer.title")}
             </h1>
 
-            <div className="sm:text-end">
+            <div className="md:text-end">
               <p className="text-base font-semibold text-slate-900 dark:text-slate-100">
                 {t("developer.nameValue")}
               </p>
@@ -181,21 +181,21 @@ export function DeveloperPage() {
             </div>
           </div>
 
-          <div className="mt-4 flex flex-1 flex-col justify-between rounded-xl border border-slate-200/80 bg-slate-50/70 p-4 dark:border-slate-800 dark:bg-slate-950/60">
+          <div className="mt-4 flex flex-1 flex-col justify-between rounded-xl border border-slate-200/80 bg-slate-50/70 p-3.5 sm:p-4 dark:border-slate-800 dark:bg-slate-950/60">
             <div>
               <div className="flex flex-col gap-1 sm:flex-row sm:items-center sm:justify-between">
                 <h2 className="text-sm font-semibold text-slate-900 dark:text-slate-100">
                   {t("developer.overviewTitle")}
                 </h2>
-                <p className="flex items-center gap-1.5 text-xs font-medium text-slate-600 sm:text-end dark:text-slate-400">
+                <p className="flex items-start gap-1.5 text-xs font-medium text-slate-600 sm:items-center sm:text-end dark:text-slate-400">
                   <MapPin
-                    className="h-3.5 w-3.5 shrink-0 text-blue-600 dark:text-blue-400"
+                    className="mt-0.5 h-3.5 w-3.5 shrink-0 text-blue-600 sm:mt-0 dark:text-blue-400"
                     aria-hidden="true"
                   />
                   <span>{t("developer.location")}</span>
                 </p>
               </div>
-              <div className="mt-2.5 space-y-2.5 text-justify text-sm leading-relaxed text-slate-600 dark:text-slate-300">
+              <div className="mt-2.5 space-y-2.5 text-start text-sm leading-relaxed text-slate-600 sm:text-justify dark:text-slate-300">
                 <p>{t("developer.overviewBody")}</p>
                 <p>{t("developer.overviewMoreParagraph1")}</p>
                 <p>{t("developer.overviewMoreParagraph2")}</p>
@@ -216,7 +216,7 @@ export function DeveloperPage() {
                     <h3 className="text-sm font-semibold text-slate-900 dark:text-slate-100">
                       {t("developer.coreIdentityTitle")}
                     </h3>
-                    <ul className="mt-1.5 list-disc space-y-1 ps-5 text-justify">
+                    <ul className="mt-1.5 list-disc space-y-1 ps-5 text-start sm:text-justify">
                       {CORE_IDENTITY_ENTRIES.map(({ labelKey, textKey }) => (
                         <li key={labelKey}>
                           <strong className="font-semibold text-slate-800 dark:text-slate-200">
@@ -232,7 +232,9 @@ export function DeveloperPage() {
                     <h3 className="text-sm font-semibold text-slate-900 dark:text-slate-100">
                       {t("developer.beyondCodingTitle")}
                     </h3>
-                    <p className="mt-1.5 text-justify">{t("developer.beyondCodingBody")}</p>
+                    <p className="mt-1.5 text-start sm:text-justify">
+                      {t("developer.beyondCodingBody")}
+                    </p>
                   </div>
                 </div>
               )}
@@ -255,21 +257,21 @@ export function DeveloperPage() {
         </div>
       </div>
 
-      <div className="mt-6 border-t border-slate-200 pt-6 dark:border-slate-800">
-        <h2 className="mb-4 text-lg font-semibold text-slate-900 dark:text-slate-100">
+      <div className="mt-5 border-t border-slate-200 pt-5 sm:mt-6 sm:pt-6 dark:border-slate-800">
+        <h2 className="mb-3 text-base font-semibold text-slate-900 sm:mb-4 sm:text-lg dark:text-slate-100">
           {t("developer.connectTitle")}
         </h2>
-        <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="grid grid-cols-1 gap-2.5 min-[460px]:grid-cols-2 sm:gap-3 lg:grid-cols-3">
           {DEVELOPER_LINKS.map(({ key, href, external }) => (
             <a
               key={key}
               href={href}
               target={external ? "_blank" : undefined}
               rel={external ? "noopener noreferrer" : undefined}
-              className="group flex items-center justify-between gap-3 rounded-xl border border-slate-200 bg-slate-50/70 px-4 py-3.5 text-base font-medium text-slate-800 transition-all duration-150 hover:-translate-y-0.5 hover:border-blue-400 hover:bg-white hover:text-blue-600 hover:shadow-sm focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600 dark:border-slate-800 dark:bg-slate-950/60 dark:text-slate-100 dark:hover:border-blue-700 dark:hover:bg-slate-800/80 dark:hover:text-blue-400"
+              className="group flex items-center justify-between gap-3 rounded-xl border border-slate-200 bg-slate-50/70 px-3.5 py-2.5 text-sm font-medium text-slate-800 transition-all duration-150 hover:-translate-y-0.5 hover:border-blue-400 hover:bg-white hover:text-blue-600 hover:shadow-sm sm:px-4 sm:py-3.5 sm:text-base focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600 dark:border-slate-800 dark:bg-slate-950/60 dark:text-slate-100 dark:hover:border-blue-700 dark:hover:bg-slate-800/80 dark:hover:text-blue-400"
             >
-              <span className="flex min-w-0 items-center gap-3.5">
-                <span className="inline-flex h-11 w-11 shrink-0 items-center justify-center transition-transform duration-150 group-hover:scale-105">
+              <span className="flex min-w-0 items-center gap-3 sm:gap-3.5">
+                <span className="inline-flex h-9 w-9 shrink-0 items-center justify-center transition-transform duration-150 group-hover:scale-105 sm:h-11 sm:w-11">
                   <PlatformBrandIcon platform={key} />
                 </span>
                 <span className="truncate">{t(`developer.${key}`)}</span>
