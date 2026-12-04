@@ -99,4 +99,42 @@ describe("ChecklistPage Core Tracker", () => {
     expect(screen.queryByRole("heading", { name: "No matching items" })).not.toBeInTheDocument();
     expect(screen.getByText("Passport-size photos")).toBeInTheDocument();
   });
+
+  it("toggles catalog and custom items when clicking anywhere on the card without triggering on action buttons", async () => {
+    const user = userEvent.setup();
+    renderChecklist();
+
+    await user.click(screen.getByText("Passport-size photos"));
+    expect(screen.getByLabelText("Mark Passport-size photos incomplete")).toHaveAttribute(
+      "aria-checked",
+      "true",
+    );
+
+    await user.click(screen.getByText("Passport-size photos"));
+    expect(screen.getByLabelText("Mark Passport-size photos complete")).toHaveAttribute(
+      "aria-checked",
+      "false",
+    );
+
+    await user.type(screen.getByLabelText("Item name"), "Card click belt");
+    await user.click(screen.getByRole("button", { name: "Add item" }));
+
+    await user.click(screen.getByText("Card click belt"));
+    expect(screen.getByLabelText("Mark Card click belt incomplete")).toHaveAttribute(
+      "aria-checked",
+      "true",
+    );
+
+    await user.click(screen.getByLabelText("Edit Card click belt"));
+    expect(screen.getByRole("button", { name: "Save" })).toBeInTheDocument();
+
+    const searchInput = screen.getByLabelText("Search items");
+    await user.type(searchInput, "Bicycle");
+    const bicycleCard = screen.getByText("Bicycle").closest("li")!;
+    await user.click(within(bicycleCard).getByRole("button", { name: "Count as required" }));
+    expect(within(bicycleCard).getByLabelText("Mark Bicycle complete")).toHaveAttribute(
+      "aria-checked",
+      "false",
+    );
+  });
 });

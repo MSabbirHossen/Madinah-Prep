@@ -1,5 +1,5 @@
 import { AlertTriangle, Check, Pencil, Trash2 } from "lucide-react";
-import { useState, type FormEvent } from "react";
+import { useState, type FormEvent, type MouseEvent } from "react";
 import { useTranslation } from "react-i18next";
 import { catalogCategories } from "../../data/catalog";
 import { useAppPreferences } from "../../hooks/useAppPreferences";
@@ -28,6 +28,30 @@ interface CustomRowProps {
 type ChecklistItemRowProps = CatalogRowProps | CustomRowProps;
 
 const REQUIREMENTS: Requirement[] = ["required", "conditional", "optional"];
+
+const INTERACTIVE_CARD_CLASS =
+  "print-avoid-break group flex h-full cursor-pointer flex-wrap items-start justify-between gap-3 rounded-xl border border-slate-200 bg-white p-4 transition-colors hover:border-blue-300 hover:bg-slate-50/60 dark:border-slate-800 dark:bg-slate-900 dark:hover:border-blue-700 dark:hover:bg-slate-800/40 print:gap-2 print:rounded-lg print:px-3 print:py-2";
+
+function checkboxButtonClass(checked: boolean): string {
+  return [
+    "mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded border transition-colors",
+    "focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600",
+    checked
+      ? "border-emerald-600 bg-emerald-600 text-white dark:border-emerald-500 dark:bg-emerald-500"
+      : "border-slate-400 bg-white group-hover:border-blue-500 dark:border-slate-600 dark:bg-slate-950",
+  ].join(" ");
+}
+
+function handleCardClick(event: MouseEvent<HTMLElement>, onToggle: () => void): void {
+  const target = event.target as HTMLElement | null;
+  if (target?.closest("button, a, input, select, textarea")) {
+    return;
+  }
+  if (typeof window !== "undefined" && window.getSelection?.()?.toString()) {
+    return;
+  }
+  onToggle();
+}
 
 function requirementBadgeClass(requirement: Requirement): string {
   if (requirement === "required") {
@@ -123,7 +147,10 @@ export function ChecklistItemRow(props: ChecklistItemRowProps) {
     }
 
     return (
-      <li className="print-avoid-break flex h-full flex-wrap items-start justify-between gap-3 rounded-xl border border-slate-200 bg-white p-4 dark:border-slate-800 dark:bg-slate-900 print:gap-2 print:rounded-lg print:px-3 print:py-2">
+      <li
+        onClick={(event) => handleCardClick(event, () => onToggle(item.id))}
+        className={INTERACTIVE_CARD_CLASS}
+      >
         <div className="flex min-w-0 flex-1 items-start gap-3">
           <button
             type="button"
@@ -135,13 +162,7 @@ export function ChecklistItemRow(props: ChecklistItemRowProps) {
                 : t("checklist.actions.markComplete", { name: item.name })
             }
             onClick={() => onToggle(item.id)}
-            className={[
-              "mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded border transition-colors",
-              "focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600",
-              item.completed
-                ? "border-emerald-600 bg-emerald-600 text-white dark:border-emerald-500 dark:bg-emerald-500"
-                : "border-slate-400 bg-white hover:border-blue-500 dark:border-slate-600 dark:bg-slate-950",
-            ].join(" ")}
+            className={checkboxButtonClass(item.completed)}
           >
             {item.completed && <Check className="h-3.5 w-3.5" aria-hidden="true" />}
           </button>
@@ -207,7 +228,10 @@ export function ChecklistItemRow(props: ChecklistItemRowProps) {
   );
 
   return (
-    <li className="print-avoid-break flex h-full flex-wrap items-start justify-between gap-3 rounded-xl border border-slate-200 bg-white p-4 dark:border-slate-800 dark:bg-slate-900 print:gap-2 print:rounded-lg print:px-3 print:py-2">
+    <li
+      onClick={(event) => handleCardClick(event, () => onToggle(item.id))}
+      className={INTERACTIVE_CARD_CLASS}
+    >
       <div className="flex min-w-0 flex-1 items-start gap-2.5">
         <button
           type="button"
@@ -219,13 +243,7 @@ export function ChecklistItemRow(props: ChecklistItemRowProps) {
               : t("checklist.actions.markComplete", { name: localizedName })
           }
           onClick={() => onToggle(item.id)}
-          className={[
-            "mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded border transition-colors",
-            "focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600",
-            completed
-              ? "border-emerald-600 bg-emerald-600 text-white dark:border-emerald-500 dark:bg-emerald-500"
-              : "border-slate-400 bg-white hover:border-blue-500 dark:border-slate-600 dark:bg-slate-950",
-          ].join(" ")}
+          className={checkboxButtonClass(completed)}
         >
           {completed && <Check className="h-3.5 w-3.5" aria-hidden="true" />}
         </button>
