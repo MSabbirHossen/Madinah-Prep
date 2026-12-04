@@ -82,6 +82,21 @@ describe("AppRoutes & Foundation Shell", () => {
     for (const [name, href] of expectedTiles) {
       expect(screen.getByRole("link", { name })).toHaveAttribute("href", href);
     }
+    expect(screen.getByRole("link", { name: "Connect with the developer" })).toHaveAttribute(
+      "href",
+      "/developer",
+    );
+    expect(
+      screen.getByText(
+        "Created by Md. Sabbir Hossen to help you prepare smoothly for your journey to Madinah and fulfill your dreams.",
+      ),
+    ).toBeInTheDocument();
+    expect(
+      screen.getByRole("img", { name: "QR code linking to the developer information page" }),
+    ).toBeInTheDocument();
+    expect(
+      screen.getByText("https://msabbirhossen.github.io/Madinah-Prep/developer"),
+    ).toBeInTheDocument();
     expect(container.querySelectorAll("main a svg")).toHaveLength(17);
   });
 

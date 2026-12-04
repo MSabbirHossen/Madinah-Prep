@@ -3,6 +3,8 @@ import { useTranslation } from "react-i18next";
 import { Link, NavLink, Outlet } from "react-router";
 import { useAppPreferences } from "../../hooks/useAppPreferences";
 import type { Language, ThemePreference } from "../../types";
+import { getDeveloperQrUrl } from "../../utils/developerUrl";
+import { QrCodeSvg } from "../shared/QrCodeSvg";
 
 const LANGUAGES: Language[] = ["en", "bn", "ar"];
 const THEMES: ThemePreference[] = ["system", "light", "dark"];
@@ -10,6 +12,7 @@ const THEMES: ThemePreference[] = ["system", "light", "dark"];
 export function AppLayout() {
   const { t } = useTranslation();
   const { language, theme, setLanguage, setTheme } = useAppPreferences();
+  const developerQrUrl = getDeveloperQrUrl();
 
   const navLinkClass = ({ isActive }: { isActive: boolean }) =>
     [
@@ -21,7 +24,7 @@ export function AppLayout() {
     ].join(" ");
 
   return (
-    <div className="flex min-h-screen flex-col overflow-x-clip bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100">
+    <div className="print-root flex min-h-screen flex-col overflow-x-clip bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100">
       <a
         href="#main-content"
         className="no-print sr-only focus:not-sr-only focus:fixed focus:start-4 focus:top-4 focus:z-50 focus:rounded-lg focus:bg-blue-600 focus:px-4 focus:py-2 focus:text-sm focus:font-medium focus:text-white focus:outline-2 focus:outline-offset-2 focus:outline-blue-600"
@@ -29,7 +32,7 @@ export function AppLayout() {
         {t("nav.skipToContent")}
       </a>
       <header className="no-print sticky top-0 z-40 border-b border-slate-200 bg-white/90 backdrop-blur dark:border-slate-800 dark:bg-slate-900/90">
-        <div className="mx-auto flex w-11/12 flex-wrap items-center justify-between gap-3 px-4 py-3 sm:px-6">
+        <div className="mx-auto flex w-11/12 flex-wrap items-center justify-between gap-3 px-4 py-2.5 sm:px-6">
           <Link
             to="/"
             className="flex min-w-0 items-center gap-3 rounded-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600"
@@ -107,20 +110,73 @@ export function AppLayout() {
         </div>
       </header>
 
-      <div className="hidden border-b border-slate-300 px-4 py-3 print:block">
-        <p className="text-base font-semibold text-slate-900">{t("app.name")}</p>
-        <p className="text-xs text-slate-600">{t("app.tagline")}</p>
+      <div className="hidden border-b-2 border-slate-300 px-4 pt-1 pb-3 print:block">
+        <div className="flex items-center justify-between gap-4">
+          <div className="flex items-center gap-2.5">
+            <span className="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-blue-600 text-white">
+              <Compass className="h-4 w-4" aria-hidden="true" />
+            </span>
+            <div>
+              <p className="text-lg font-bold tracking-tight text-slate-900">{t("app.name")}</p>
+              <p className="text-xs text-slate-600">{t("app.tagline")}</p>
+            </div>
+          </div>
+          <p className="text-xs font-medium text-slate-600">
+            {new Intl.DateTimeFormat(language, { dateStyle: "medium" }).format(new Date())}
+          </p>
+        </div>
       </div>
 
-      <main id="main-content" className="mx-auto w-11/12 flex-1 px-4 py-6 sm:px-6">
-        <Outlet />
-      </main>
+      <div className="print-page-table flex flex-1 flex-col">
+        <main
+          id="main-content"
+          className="print-page-body mx-auto w-11/12 flex-1 px-4 py-4 sm:px-6 print:mx-0 print:w-full print:px-0 print:py-0"
+        >
+          <div className="print-page-row contents">
+            <div className="print-page-cell contents print:px-4 print:py-4">
+              <Outlet />
+            </div>
+          </div>
+        </main>
 
-      <footer className="no-print border-t border-slate-200 bg-white px-4 py-4 text-xs text-slate-600 sm:px-6 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-400">
-        <div className="mx-auto w-11/12">
-          <p>{t("app.localPrivacyNote")}</p>
-        </div>
-      </footer>
+        <footer className="no-print border-t border-slate-200 bg-white px-4 py-2.5 text-xs text-slate-600 sm:px-6 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-400">
+          <div className="mx-auto flex w-11/12 flex-col gap-1 sm:flex-row sm:items-center sm:justify-between sm:gap-4">
+            <p>{t("app.localPrivacyNote")}</p>
+            <p className="shrink-0">
+              {t("app.developerConnectPrompt")}{" "}
+              <Link
+                to="/developer"
+                className="rounded font-medium text-blue-600 underline-offset-2 hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600 dark:text-blue-400"
+              >
+                {t("app.developerConnectLink")}
+              </Link>
+            </p>
+          </div>
+        </footer>
+
+        <footer
+          aria-label={t("printFooter.label")}
+          className="print-page-footer hidden print:text-slate-900"
+        >
+          <div className="print-page-row">
+            <div className="print-page-cell print:px-4 print:pt-4">
+              <div className="print-avoid-break flex items-center justify-between gap-4 rounded-xl border border-slate-300 bg-slate-50 px-4 py-3">
+                <div className="min-w-0 space-y-1 text-xs">
+                  <p className="text-sm font-semibold text-slate-900">{t("printFooter.heading")}</p>
+                  <p className="leading-relaxed text-slate-700">{t("printFooter.description")}</p>
+                  <p className="text-slate-600">{t("printFooter.scanText")}</p>
+                  <p className="font-mono text-[11px] break-all text-slate-600">{developerQrUrl}</p>
+                </div>
+                <QrCodeSvg
+                  value={developerQrUrl}
+                  label={t("printFooter.qrAlt")}
+                  className="h-20 w-20 shrink-0 rounded-lg border border-slate-300 bg-white p-1"
+                />
+              </div>
+            </div>
+          </div>
+        </footer>
+      </div>
     </div>
   );
 }

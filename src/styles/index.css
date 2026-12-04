@@ -47,11 +47,91 @@
     margin: 12mm;
   }
 
+  :root,
   html,
   body {
+    color-scheme: light !important;
     background: #ffffff !important;
     color: #0f172a !important;
-    font-size: 14px;
+    font-size: 13.5px;
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+
+  .dark * {
+    box-shadow: none !important;
+  }
+
+  .dark [class*="bg-slate-9"],
+  .dark [class*="bg-slate-8"] {
+    background-color: #ffffff !important;
+  }
+
+  .dark [class*="bg-slate-950"] {
+    background-color: #f8fafc !important;
+  }
+
+  .dark [class*="border-slate-8"],
+  .dark [class*="border-slate-7"],
+  .dark [class*="border-slate-6"] {
+    border-color: #cbd5e1 !important;
+  }
+
+  .dark [class*="border-amber-9"] {
+    border-color: #fcd34d !important;
+  }
+
+  .dark [class*="border-blue-9"] {
+    border-color: #93c5fd !important;
+  }
+
+  .dark [class*="text-slate-100"],
+  .dark [class*="text-slate-200"] {
+    color: #0f172a !important;
+  }
+
+  .dark [class*="text-slate-300"],
+  .dark [class*="text-slate-400"] {
+    color: #334155 !important;
+  }
+
+  .dark [class*="text-emerald-400"],
+  .dark [class*="text-emerald-300"] {
+    color: #065f46 !important;
+  }
+
+  .dark [class*="text-blue-300"],
+  .dark [class*="text-blue-400"] {
+    color: #1e40af !important;
+  }
+
+  .dark [class*="text-amber-200"],
+  .dark [class*="text-amber-300"] {
+    color: #92400e !important;
+  }
+
+  .dark [class*="text-rose-400"] {
+    color: #be123c !important;
+  }
+
+  .dark [class*="bg-blue-950"] {
+    background-color: #dbeafe !important;
+  }
+
+  .dark [class*="bg-emerald-950"] {
+    background-color: #d1fae5 !important;
+  }
+
+  .dark [class*="bg-amber-950"] {
+    background-color: #fffbeb !important;
+  }
+
+  [role="progressbar"] {
+    background-color: #e2e8f0 !important;
+  }
+
+  [role="progressbar"] > div {
+    background-color: #059669 !important;
   }
 
   .no-print {
@@ -59,6 +139,38 @@
   }
 
   .print-avoid-break {
+    break-inside: avoid;
+  }
+
+  .print-root {
+    display: block !important;
+    min-height: 0 !important;
+    overflow: visible !important;
+  }
+
+  .print-page-table {
+    display: table !important;
+    width: 100% !important;
+    table-layout: fixed;
+  }
+
+  .print-page-body {
+    display: table-row-group !important;
+    width: 100% !important;
+  }
+
+  .print-page-row {
+    display: table-row !important;
+  }
+
+  .print-page-cell {
+    display: table-cell !important;
+    width: 100%;
+    vertical-align: top;
+  }
+
+  .print-page-footer {
+    display: table-footer-group !important;
     break-inside: avoid;
   }
 }
