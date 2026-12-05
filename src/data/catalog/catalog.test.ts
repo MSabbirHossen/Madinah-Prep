@@ -74,4 +74,42 @@ describe("Catalog schema & traceability", () => {
     expect(catalogMeta.sourceDocument.pageCount).toBe(9);
     expect(catalogMeta.sourceNotes.baggage.page).toBe(9);
   });
+
+  it("marks cooking-affiliated items as conditional with localized notes", () => {
+    const cookingIds = [
+      "ele-rice-cooker",
+      "ele-electric-stove",
+      "food-maggi-masala",
+      "food-salt",
+      "food-fenugreek",
+      "food-rice",
+      "food-polao-rice",
+      "food-red-lentils",
+      "food-garam-masala",
+      "food-chili-powder",
+      "food-turmeric-powder",
+      "food-cumin-powder",
+      "food-mix-masala",
+      "food-coriander-powder",
+      "food-ginger-powder",
+      "food-garlic-powder",
+      "food-garlic",
+      "food-mustard-oil",
+      "food-dried-chili",
+      "food-onion-potato",
+      "food-soybean-oil",
+      "hh-curry-pan",
+      "hh-cooking-pot",
+      "hh-cutting-board",
+    ];
+
+    for (const id of cookingIds) {
+      const item = catalogItems.find((entry) => entry.id === id);
+      expect(item, `Missing cooking item: ${id}`).toBeDefined();
+      expect(item?.requirement).toBe("conditional");
+      expect(item?.note?.en).toContain("If you don't cook, this is unnecessary.");
+      expect(item?.note?.bn).toContain("আপনি যদি রান্না না করেন, তবে এটি অপ্রয়োজনীয়।");
+      expect(item?.note?.ar).toContain("إذا كنت لا تطبخ، فهذا غير ضروري.");
+    }
+  });
 });

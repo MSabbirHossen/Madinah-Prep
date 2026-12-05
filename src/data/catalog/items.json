@@ -1087,11 +1087,11 @@
       "ar": "طباخة أرز كهربائية"
     },
     "note": {
-      "bn": "গিয়ে কিনতে হবে",
-      "en": "To be purchased upon arrival",
-      "ar": "تُشترى بعد الوصول"
+      "bn": "গিয়ে কিনতে হবে। আপনি যদি রান্না না করেন, তবে এটি অপ্রয়োজনীয়।",
+      "en": "To be purchased upon arrival. If you don't cook, this is unnecessary.",
+      "ar": "تُشترى بعد الوصول. إذا كنت لا تطبخ، فهذا غير ضروري."
     },
-    "requirement": "required",
+    "requirement": "conditional",
     "purchaseLocation": "saudi-arabia",
     "source": {
       "originalText": "–রাইস কুকার | –রাইস কুকার (গিয়ে কিনতে হবে) SA",
@@ -1109,11 +1109,11 @@
       "ar": "موقد كهربائي"
     },
     "note": {
-      "bn": "গিয়ে কিনতে হবে",
-      "en": "To be purchased upon arrival",
-      "ar": "يُشترى بعد الوصول"
+      "bn": "গিয়ে কিনতে হবে। আপনি যদি রান্না না করেন, তবে এটি অপ্রয়োজনীয়।",
+      "en": "To be purchased upon arrival. If you don't cook, this is unnecessary.",
+      "ar": "يُشترى بعد الوصول. إذا كنت لا تطبخ، فهذا غير ضروري."
     },
-    "requirement": "required",
+    "requirement": "conditional",
     "purchaseLocation": "saudi-arabia",
     "source": {
       "originalText": "–ইলেকট্রিক চুলা | –ইলেকট্রিক চুলা (গিয়ে কিনতে হবে) SA",
@@ -1301,7 +1301,12 @@
       "en": "3 dozen (needs review)",
       "ar": "3 دزينات (قيد المراجعة)"
     },
-    "requirement": "required",
+    "note": {
+      "bn": "আপনি যদি রান্না না করেন, তবে এটি অপ্রয়োজনীয়।",
+      "en": "If you don't cook, this is unnecessary.",
+      "ar": "إذا كنت لا تطبخ، فهذا غير ضروري."
+    },
+    "requirement": "conditional",
     "purchaseLocation": "before-travel",
     "source": {
       "originalText": "– ম্যাগি মসলা ৩ ডজন",
@@ -1345,7 +1350,12 @@
       "en": "1 (unit unspecified)",
       "ar": "1 (الوحدة غير محددة)"
     },
-    "requirement": "required",
+    "note": {
+      "bn": "আপনি যদি রান্না না করেন, তবে এটি অপ্রয়োজনীয়।",
+      "en": "If you don't cook, this is unnecessary.",
+      "ar": "إذا كنت لا تطبخ، فهذا غير ضروري."
+    },
+    "requirement": "conditional",
     "purchaseLocation": "undetermined",
     "source": {
       "originalText": "– লবণ ১",
@@ -1367,7 +1377,12 @@
       "en": "100 g",
       "ar": "100 جم"
     },
-    "requirement": "required",
+    "note": {
+      "bn": "আপনি যদি রান্না না করেন, তবে এটি অপ্রয়োজনীয়।",
+      "en": "If you don't cook, this is unnecessary.",
+      "ar": "إذا كنت لا تطبخ، فهذا غير ضروري."
+    },
+    "requirement": "conditional",
     "purchaseLocation": "before-travel",
     "source": {
       "originalText": "– মেথি : ১০০g",
@@ -1384,7 +1399,12 @@
       "en": "Rice",
       "ar": "أرز"
     },
-    "requirement": "required",
+    "note": {
+      "bn": "আপনি যদি রান্না না করেন, তবে এটি অপ্রয়োজনীয়।",
+      "en": "If you don't cook, this is unnecessary.",
+      "ar": "إذا كنت لا تطبخ، فهذا غير ضروري."
+    },
+    "requirement": "conditional",
     "purchaseLocation": "undetermined",
     "source": {
       "originalText": "–চাউল",
@@ -1401,7 +1421,12 @@
       "en": "Aromatic / Polao rice",
       "ar": "أرز بسمتي / أرز للطبخ الخاص"
     },
-    "requirement": "required",
+    "note": {
+      "bn": "আপনি যদি রান্না না করেন, তবে এটি অপ্রয়োজনীয়।",
+      "en": "If you don't cook, this is unnecessary.",
+      "ar": "إذا كنت لا تطبخ، فهذا غير ضروري."
+    },
+    "requirement": "conditional",
     "purchaseLocation": "before-travel",
     "source": {
       "originalText": "–পোলাওর চাল",
@@ -1418,7 +1443,12 @@
       "en": "Red lentils (Masoor dal)",
       "ar": "عدس أحمر"
     },
-    "requirement": "required",
+    "note": {
+      "bn": "আপনি যদি রান্না না করেন, তবে এটি অপ্রয়োজনীয়।",
+      "en": "If you don't cook, this is unnecessary.",
+      "ar": "إذا كنت لا تطبخ، فهذا غير ضروري."
+    },
+    "requirement": "conditional",
     "purchaseLocation": "before-travel",
     "source": {
       "originalText": "–মশুর ডাল",
@@ -1452,7 +1482,12 @@
       "en": "Whole spices / Garam masala (cardamom, cinnamon, bay leaf, cloves, black pepper)",
       "ar": "بهارات صحيحة (هيل، قرفة، ورق غار، قرنفل، فلفل أسود)"
     },
-    "requirement": "required",
+    "note": {
+      "bn": "আপনি যদি রান্না না করেন, তবে এটি অপ্রয়োজনীয়।",
+      "en": "If you don't cook, this is unnecessary.",
+      "ar": "إذا كنت لا تطبخ، فهذا غير ضروري."
+    },
+    "requirement": "conditional",
     "purchaseLocation": "before-travel",
     "source": {
       "originalText": "–গরম মশলা (এলাচি, দারুচিনি, তেজপাতা, লং, গোল মরিচ)",
@@ -1474,7 +1509,12 @@
       "en": "1 (unit unspecified)",
       "ar": "1 (الوحدة غير محددة)"
     },
-    "requirement": "required",
+    "note": {
+      "bn": "আপনি যদি রান্না না করেন, তবে এটি অপ্রয়োজনীয়।",
+      "en": "If you don't cook, this is unnecessary.",
+      "ar": "إذا كنت لا تطبخ، فهذا غير ضروري."
+    },
+    "requirement": "conditional",
     "purchaseLocation": "before-travel",
     "source": {
       "originalText": "–মরিচের গুঁড়া ১",
@@ -1491,7 +1531,12 @@
       "en": "Turmeric powder",
       "ar": "كركم مطحون"
     },
-    "requirement": "required",
+    "note": {
+      "bn": "আপনি যদি রান্না না করেন, তবে এটি অপ্রয়োজনীয়।",
+      "en": "If you don't cook, this is unnecessary.",
+      "ar": "إذا كنت لا تطبخ، فهذا غير ضروري."
+    },
+    "requirement": "conditional",
     "purchaseLocation": "before-travel",
     "source": {
       "originalText": "–হলুদের গুঁড়া",
@@ -1508,7 +1553,12 @@
       "en": "Cumin powder",
       "ar": "كمون مطحون"
     },
-    "requirement": "required",
+    "note": {
+      "bn": "আপনি যদি রান্না না করেন, তবে এটি অপ্রয়োজনীয়।",
+      "en": "If you don't cook, this is unnecessary.",
+      "ar": "إذا كنت لا تطبخ، فهذا غير ضروري."
+    },
+    "requirement": "conditional",
     "purchaseLocation": "before-travel",
     "source": {
       "originalText": "–জিরার গুঁড়া",
@@ -1525,7 +1575,12 @@
       "en": "Mixed spice powder",
       "ar": "بهارات مشكلة"
     },
-    "requirement": "required",
+    "note": {
+      "bn": "আপনি যদি রান্না না করেন, তবে এটি অপ্রয়োজনীয়।",
+      "en": "If you don't cook, this is unnecessary.",
+      "ar": "إذا كنت لا تطبخ، فهذا غير ضروري."
+    },
+    "requirement": "conditional",
     "purchaseLocation": "before-travel",
     "source": {
       "originalText": "–মিক্স মসলা",
@@ -1542,7 +1597,12 @@
       "en": "Coriander powder",
       "ar": "كزبرة مطحونة"
     },
-    "requirement": "required",
+    "note": {
+      "bn": "আপনি যদি রান্না না করেন, তবে এটি অপ্রয়োজনীয়।",
+      "en": "If you don't cook, this is unnecessary.",
+      "ar": "إذا كنت لا تطبخ، فهذا غير ضروري."
+    },
+    "requirement": "conditional",
     "purchaseLocation": "before-travel",
     "source": {
       "originalText": "–ধনিয়ার গুঁড়া",
@@ -1559,7 +1619,12 @@
       "en": "Ginger powder",
       "ar": "زنجبيل مطحون"
     },
-    "requirement": "required",
+    "note": {
+      "bn": "আপনি যদি রান্না না করেন, তবে এটি অপ্রয়োজনীয়।",
+      "en": "If you don't cook, this is unnecessary.",
+      "ar": "إذا كنت لا تطبخ، فهذا غير ضروري."
+    },
+    "requirement": "conditional",
     "purchaseLocation": "before-travel",
     "source": {
       "originalText": "–আদা গুঁড়া",
@@ -1576,7 +1641,12 @@
       "en": "Garlic powder",
       "ar": "ثوم مطحون"
     },
-    "requirement": "required",
+    "note": {
+      "bn": "আপনি যদি রান্না না করেন, তবে এটি অপ্রয়োজনীয়।",
+      "en": "If you don't cook, this is unnecessary.",
+      "ar": "إذا كنت لا تطبخ، فهذا غير ضروري."
+    },
+    "requirement": "conditional",
     "purchaseLocation": "before-travel",
     "source": {
       "originalText": "–রসুন গুঁড়া",
@@ -1593,7 +1663,12 @@
       "en": "Garlic",
       "ar": "ثوم"
     },
-    "requirement": "required",
+    "note": {
+      "bn": "আপনি যদি রান্না না করেন, তবে এটি অপ্রয়োজনীয়।",
+      "en": "If you don't cook, this is unnecessary.",
+      "ar": "إذا كنت لا تطبخ، فهذا غير ضروري."
+    },
+    "requirement": "conditional",
     "purchaseLocation": "undetermined",
     "source": {
       "originalText": "–রসুন",
@@ -1667,11 +1742,11 @@
       "ar": "2 كجم"
     },
     "note": {
-      "bn": "মূল তালিকা অনুযায়ী তেল চেকড লাগেজে নিতে হবে",
-      "en": "Source note advises packing oils in checked luggage (verify airline rules)",
-      "ar": "تشير الملاحظة الأصلية إلى وضع الزيوت في الأمتعة المسجلة (تحقق من قواعد الطيران)"
+      "bn": "মূল তালিকা অনুযায়ী তেল চেকড লাগেজে নিতে হবে। আপনি যদি রান্না না করেন, তবে এটি অপ্রয়োজনীয়।",
+      "en": "Source note advises packing oils in checked luggage (verify airline rules). If you don't cook, this is unnecessary.",
+      "ar": "تشير الملاحظة الأصلية إلى وضع الزيوت في الأمتعة المسجلة (تحقق من قواعد الطيران). إذا كنت لا تطبخ، فهذا غير ضروري."
     },
-    "requirement": "required",
+    "requirement": "conditional",
     "purchaseLocation": "before-travel",
     "source": {
       "originalText": "–সরিষার তেল ২কেজি H",
@@ -1688,7 +1763,12 @@
       "en": "Dried red chilies",
       "ar": "فلفل أحمر مجفف"
     },
-    "requirement": "required",
+    "note": {
+      "bn": "আপনি যদি রান্না না করেন, তবে এটি অপ্রয়োজনীয়।",
+      "en": "If you don't cook, this is unnecessary.",
+      "ar": "إذا كنت لا تطبخ، فهذا غير ضروري."
+    },
+    "requirement": "conditional",
     "purchaseLocation": "before-travel",
     "source": {
       "originalText": "–শুকনো মরিচ H",
@@ -1706,11 +1786,11 @@
       "ar": "بصل وبطاطس"
     },
     "note": {
-      "bn": "দাম কম (সৌদি আরবে)",
-      "en": "Lower price in Saudi Arabia",
-      "ar": "سعرها مناسب في السعودية"
+      "bn": "দাম কম (সৌদি আরবে)। আপনি যদি রান্না না করেন, তবে এটি অপ্রয়োজনীয়।",
+      "en": "Lower price in Saudi Arabia. If you don't cook, this is unnecessary.",
+      "ar": "سعرها مناسب في السعودية. إذا كنت لا تطبخ، فهذا غير ضروري."
     },
-    "requirement": "required",
+    "requirement": "conditional",
     "purchaseLocation": "saudi-arabia",
     "source": {
       "originalText": "–পেঁয়াজ আলু (দাম কম) SA",
@@ -1749,7 +1829,12 @@
       "en": "Soybean / cooking oil",
       "ar": "زيت طبخ (صويا)"
     },
-    "requirement": "required",
+    "note": {
+      "bn": "আপনি যদি রান্না না করেন, তবে এটি অপ্রয়োজনীয়।",
+      "en": "If you don't cook, this is unnecessary.",
+      "ar": "إذا كنت لا تطبخ، فهذا غير ضروري."
+    },
+    "requirement": "conditional",
     "purchaseLocation": "saudi-arabia",
     "source": {
       "originalText": "–সয়াবিন তেল SA",
@@ -2078,7 +2163,12 @@
       "en": "Cooking pan / wok (Karai)",
       "ar": "مقلاة عميقة للطبخ"
     },
-    "requirement": "required",
+    "note": {
+      "bn": "আপনি যদি রান্না না করেন, তবে এটি অপ্রয়োজনীয়।",
+      "en": "If you don't cook, this is unnecessary.",
+      "ar": "إذا كنت لا تطبخ، فهذا غير ضروري."
+    },
+    "requirement": "conditional",
     "purchaseLocation": "saudi-arabia",
     "source": {
       "originalText": "–তরকারির কড়াই",
@@ -2095,7 +2185,12 @@
       "en": "Large cooking pot",
       "ar": "قدر طبخ كبير"
     },
-    "requirement": "required",
+    "note": {
+      "bn": "আপনি যদি রান্না না করেন, তবে এটি অপ্রয়োজনীয়।",
+      "en": "If you don't cook, this is unnecessary.",
+      "ar": "إذا كنت لا تطبخ، فهذا غير ضروري."
+    },
+    "requirement": "conditional",
     "purchaseLocation": "saudi-arabia",
     "source": {
       "originalText": "–রান্নার বড় পাতিল",
@@ -2297,7 +2392,12 @@
       "en": "তরকারি কাটার পাত [Needs review]",
       "ar": "তরকারি কাটার পাত [قيد المراجعة]"
     },
-    "requirement": "required",
+    "note": {
+      "bn": "আপনি যদি রান্না না করেন, তবে এটি অপ্রয়োজনীয়।",
+      "en": "If you don't cook, this is unnecessary.",
+      "ar": "إذا كنت لا تطبخ، فهذا غير ضروري."
+    },
+    "requirement": "conditional",
     "purchaseLocation": "saudi-arabia",
     "source": {
       "originalText": "–তরকারি কাটার পাত",
